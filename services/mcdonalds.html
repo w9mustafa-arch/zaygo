@@ -45,7 +45,7 @@
     html,body{background-color:#090b0f;color:#f5f7fa}
   </style>
   <link rel="stylesheet" href="../css/styles.css?v=26">
-  <link rel="stylesheet" href="../css/service-page.css?v=2">
+  <link rel="stylesheet" href="../css/service-page.css?v=4">
 
   <!-- Structured Data (BreadcrumbList + Service + FAQPage) -->
   <script type="application/ld+json">
@@ -227,55 +227,79 @@
           data-i18n-aria="a11y.openMenu"
           aria-label="Ouvrir le menu"
         >
-          <span class="menu-toggle-lines" aria-hidden="true">
-            <span class="menu-line menu-line--top"></span>
-            <span class="menu-line menu-line--mid"></span>
-            <span class="menu-line menu-line--bot"></span>
+          <span class="menu-bars" aria-hidden="true">
+            <span class="menu-bar menu-bar--top"></span>
+            <span class="menu-bar menu-bar--mid"></span>
+            <span class="menu-bar menu-bar--bot"></span>
           </span>
         </button>
       </div>
     </div>
   </header>
 
-  <!-- Mobile Navigation Drawer -->
+  <!-- Full-Screen Kinetic Mobile Drawer -->
   <div id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
-    <nav class="drawer-nav" data-i18n-aria="a11y.mainNav" aria-label="Navigation principale">
-      <a href="../index.html" class="drawer-link">
-        <span class="drawer-link-num" aria-hidden="true">01</span>
-        <span data-i18n="nav.home">Accueil</span>
-      </a>
-      <a href="../index.html#services" class="drawer-link">
-        <span class="drawer-link-num" aria-hidden="true">02</span>
-        <span data-i18n="nav.services">Services</span>
-      </a>
-      <a href="#comment-ca-marche" class="drawer-link">
-        <span class="drawer-link-num" aria-hidden="true">03</span>
-        <span data-i18n="nav.howItWorks">Comment ça marche</span>
-      </a>
-      <a href="../index.html#avis" class="drawer-link">
-        <span class="drawer-link-num" aria-hidden="true">04</span>
-        <span data-i18n="nav.reviews">Avis</span>
-      </a>
-      <a href="#faq" class="drawer-link">
-        <span class="drawer-link-num" aria-hidden="true">05</span>
-        <span data-i18n="nav.faq">FAQ</span>
-      </a>
-    </nav>
+    <div class="mobile-drawer-backdrop" data-close-drawer></div>
+    <div class="mobile-drawer-deck" aria-hidden="true">
+      <div class="mobile-drawer-layer mobile-drawer-layer--accent"></div>
+      <div class="mobile-drawer-layer mobile-drawer-layer--surface"></div>
+    </div>
 
-    <div class="drawer-footer">
-      <a
-        id="drawer-whatsapp-btn"
-        href="https://wa.me/212600000000"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="btn btn--whatsapp btn--full"
-        data-wa-message-key="servicePages.mcdonalds.heroWaMsg"
-      >
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
-        </svg>
-        <span data-i18n="servicePages.mcdonalds.heroCta">Commander McDonald’s sur WhatsApp</span>
-      </a>
+    <div class="mobile-drawer-sheet">
+      <nav class="mobile-drawer-links" data-i18n-aria="a11y.mainNav" aria-label="Navigation principale">
+        <a href="../index.html" class="drawer-link" style="--i: 0">
+          <span class="drawer-link-num">01</span>
+          <span class="drawer-link-text" data-i18n="nav.home">Accueil</span>
+          <svg class="drawer-link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+          </svg>
+        </a>
+        <a href="../index.html#services" class="drawer-link" style="--i: 1">
+          <span class="drawer-link-num">02</span>
+          <span class="drawer-link-text" data-i18n="nav.services">Services</span>
+          <svg class="drawer-link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+          </svg>
+        </a>
+        <a href="#comment-ca-marche" class="drawer-link" style="--i: 2">
+          <span class="drawer-link-num">03</span>
+          <span class="drawer-link-text" data-i18n="nav.howItWorks">Comment ça marche</span>
+          <svg class="drawer-link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+          </svg>
+        </a>
+        <a href="../index.html#avis" class="drawer-link" style="--i: 3">
+          <span class="drawer-link-num">04</span>
+          <span class="drawer-link-text" data-i18n="nav.reviews">Avis</span>
+          <svg class="drawer-link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+          </svg>
+        </a>
+        <a href="#faq" class="drawer-link" style="--i: 4">
+          <span class="drawer-link-num">05</span>
+          <span class="drawer-link-text" data-i18n="nav.faq">FAQ</span>
+          <svg class="drawer-link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
+          </svg>
+        </a>
+      </nav>
+
+      <div class="mobile-drawer-footer">
+        <a
+          id="drawer-whatsapp-btn"
+          href="https://wa.me/212600000000"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn btn--whatsapp btn--lg btn--full"
+          data-wa-message-key="servicePages.mcdonalds.heroWaMsg"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+          </svg>
+          <span data-i18n="servicePages.mcdonalds.heroCta">Commander sur WhatsApp</span>
+        </a>
+        <p class="mobile-drawer-meta" data-i18n="hero.kicker">Marrakech • Livraison 24h/24</p>
+      </div>
     </div>
   </div>
 
@@ -315,10 +339,10 @@
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
                 </svg>
-                <span data-i18n="servicePages.mcdonalds.heroCta">Commander McDonald’s sur WhatsApp</span>
+                <span data-i18n="servicePages.mcdonalds.heroCta">Commander sur WhatsApp</span>
               </a>
               <a href="#menus-populaires" class="btn btn--ghost btn--lg" data-i18n="serviceCommon.viewPopularBtn">
-                Voir les menus populaires
+                Menus populaires
               </a>
             </div>
 
@@ -490,29 +514,29 @@
           </p>
         </div>
 
-        <ol class="steps-grid">
-          <li class="step-card reveal">
-            <span class="step-number">01</span>
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <p class="step-num">01</p>
             <h3 class="step-title" data-i18n="servicePages.mcdonalds.s1Title">Envoyez votre menu sur WhatsApp</h3>
             <p class="step-desc" data-i18n="servicePages.mcdonalds.s1Desc">
               Précisez vos menus, sauces, boissons et votre adresse (maison, hôtel ou riad) en un seul message.
             </p>
-          </li>
-          <li class="step-card reveal">
-            <span class="step-number">02</span>
+          </article>
+          <article class="step-card reveal">
+            <p class="step-num">02</p>
             <h3 class="step-title" data-i18n="servicePages.mcdonalds.s2Title">Achat immédiat au comptoir</h3>
             <p class="step-desc" data-i18n="servicePages.mcdonalds.s2Desc">
               Votre coursier Zaygo commande directement au McDonald’s le plus proche à Marrakech et récupère le ticket officiel.
             </p>
-          </li>
-          <li class="step-card reveal">
-            <span class="step-number">03</span>
+          </article>
+          <article class="step-card reveal">
+            <p class="step-num">03</p>
             <h3 class="step-title" data-i18n="servicePages.mcdonalds.s3Title">Livré chaud chez vous en &lt; 45 min</h3>
             <p class="step-desc" data-i18n="servicePages.mcdonalds.s3Desc">
               Votre repas arrive chaud en sac isotherme. Vous réglez le montant exact du ticket + les frais de livraison Zaygo.
             </p>
-          </li>
-        </ol>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -650,7 +674,7 @@
       <div class="container">
         <div class="section-header section-header--left reveal">
           <span class="eyebrow" data-i18n="serviceCommon.otherEyebrow">Autres services</span>
-          <h2 class="section-title" data-i18n="serviceCommon.otherTitle">Besoin d’autre chose à Marrakech ?</h2>
+          <h2 class="section-title" data-i18n="serviceCommon.otherTitle">Besoin d’autre chose à Marrakech&nbsp;?</h2>
           <p class="section-subtitle" data-i18n="serviceCommon.otherSubtitle">
             Découvrez tous nos services de livraison express disponibles 24h/24.
           </p>
@@ -723,7 +747,7 @@
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
               </svg>
-              <span data-i18n="servicePages.mcdonalds.heroCta">Commander McDonald’s sur WhatsApp</span>
+              <span data-i18n="servicePages.mcdonalds.heroCta">Commander sur WhatsApp</span>
             </a>
           </div>
         </div>
@@ -797,7 +821,7 @@
   </footer>
 
   <script src="../js/i18n.js?v=21" defer></script>
-  <script src="../js/service-i18n.js?v=1" defer></script>
+  <script src="../js/service-i18n.js?v=2" defer></script>
   <script src="../js/main.js?v=17" defer></script>
 </body>
 </html>
