@@ -141,14 +141,26 @@
       if (val !== null) el.setAttribute('alt', val);
     });
 
-    document.querySelectorAll('.lang-btn').forEach((btn) => {
+    const currentCode = document.getElementById('lang-current-code');
+    if (currentCode) {
+      currentCode.textContent = state.lang.toUpperCase();
+    }
+
+    document.querySelectorAll('.lang-option').forEach((btn) => {
       const active = btn.dataset.lang === state.lang;
       btn.classList.toggle('is-active', active);
-      btn.setAttribute('aria-pressed', String(active));
+      btn.setAttribute('aria-checked', String(active));
     });
 
     syncContactLinks();
     updateEstimatorUI();
+  }
+
+  function closeLangDropdown() {
+    const dropdown = document.getElementById('lang-dropdown');
+    const trigger = document.getElementById('lang-trigger');
+    if (dropdown) dropdown.classList.remove('is-open');
+    if (trigger) trigger.setAttribute('aria-expanded', 'false');
   }
 
   function initHeader() {
@@ -164,6 +176,7 @@
 
     if (toggle && drawer) {
       const setOpen = (open) => {
+        if (open) closeLangDropdown();
         drawer.classList.toggle('is-open', open);
         drawer.setAttribute('aria-hidden', String(!open));
         header?.classList.toggle('is-menu-open', open);
@@ -196,6 +209,9 @@
   }
 
   function initLanguageSwitcher() {
+    const dropdown = document.getElementById('lang-dropdown');
+    const trigger = document.getElementById('lang-trigger');
+
     let saved = DEFAULT_LANG;
     try {
       const stored = localStorage.getItem(STORAGE_KEY);
@@ -204,9 +220,32 @@
       // Ignore storage errors
     }
 
-    document.querySelectorAll('.lang-btn').forEach((btn) => {
+    if (dropdown && trigger) {
+      trigger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const willOpen = !dropdown.classList.contains('is-open');
+        dropdown.classList.toggle('is-open', willOpen);
+        trigger.setAttribute('aria-expanded', String(willOpen));
+      });
+
+      document.addEventListener('click', (e) => {
+        if (dropdown.classList.contains('is-open') && !dropdown.contains(e.target)) {
+          closeLangDropdown();
+        }
+      });
+
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && dropdown.classList.contains('is-open')) {
+          closeLangDropdown();
+          trigger.focus();
+        }
+      });
+    }
+
+    document.querySelectorAll('.lang-option').forEach((btn) => {
       btn.addEventListener('click', () => {
         applyTranslations(btn.dataset.lang);
+        closeLangDropdown();
       });
     });
 
