@@ -67,7 +67,7 @@ window.ZAYGO_I18N = {
       stat4Label: 'Marrakech'
     },
     services: {
-      eyebrow: 'Livraison Marrakech • 24h/24',
+      eyebrow: 'Nos services',
       title: 'Votre livraison à Marrakech, en un message',
       subtitle:
         'Fast-food chaud, courses, pharmacie de garde ou fleurs : un coursier achète sur place et vous livre en moins de 45 min.',
@@ -248,7 +248,7 @@ window.ZAYGO_I18N = {
       stat4Label: 'Marrakech'
     },
     services: {
-      eyebrow: 'Marrakech Delivery • 24/7',
+      eyebrow: 'Our services',
       title: 'Marrakech delivery, just one message away',
       subtitle:
         'Hot fast food, groceries, on-duty pharmacy, or flowers — a courier buys in person and delivers in under 45 min.',
