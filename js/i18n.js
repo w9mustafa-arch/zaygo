@@ -52,8 +52,9 @@ window.ZAYGO_I18N = {
       heroImgAlt: 'Coursier Zaygo à moto livrant une commande à Marrakech la nuit'
     },
     proof: {
-      stat1Num: '24h',
-      stat1Unit: '/24',
+      stat1NumA: '24',
+      stat1Sep: 'h/',
+      stat1NumB: '24',
       stat1Label: 'Disponible',
       stat2Num: '45',
       stat2Unit: 'min',
@@ -243,8 +244,9 @@ window.ZAYGO_I18N = {
       heroImgAlt: 'Zaygo delivery courier riding a matte-black scooter through Marrakech at night'
     },
     proof: {
-      stat1Num: '24',
-      stat1Unit: '/7',
+      stat1NumA: '24',
+      stat1Sep: '/',
+      stat1NumB: '7',
       stat1Label: 'Available',
       stat2Num: '45',
       stat2Unit: 'min',
