@@ -817,10 +817,6 @@ section[id] {
   font-variant-numeric: tabular-nums;
 }
 
-.hero-metric-unit {
-  color: var(--accent);
-}
-
 .hero-metric-label {
   font-size: 0.88rem;
   font-weight: 400;
