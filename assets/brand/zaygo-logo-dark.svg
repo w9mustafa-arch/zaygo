@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 64" fill="none" role="img" aria-label="ZAYGO">
+  <!-- ZAYGO Brand Mark (White + Signal Orange Dot) -->
+  <g transform="translate(0, 4) scale(0.875)">
+    <path d="M16.5 16.5 H47.5 L16.5 47.5" stroke="#f5f7fa" stroke-width="14.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="47.5" cy="47.5" r="7.8" fill="#ff621f"/>
+  </g>
+  <!-- ZAYGO Rounded Harmony ALL-CAPS Wordmark -->
+  <g transform="translate(64, 10)">
+    <path d="M8 10.5 H33 L8 33.5 H33" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M43 33.5 L55.5 10.5 L68 33.5" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M48.5 26 H62.5" stroke="#f5f7fa" stroke-width="6.2" stroke-linecap="round"/>
+    <path d="M75.5 10.5 L87.5 23 L99.5 10.5" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M87.5 23 V33.5" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round"/>
+    <path d="M132.5 14 A12 12 0 1 0 135.5 22.5 H124" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="162" cy="22" r="12" stroke="#f5f7fa" stroke-width="6.8"/>
+  </g>
+</svg>

@@ -1,0 +1,27 @@
+{
+  "name": "ZAYGO — Livraison Express Marrakech",
+  "short_name": "ZAYGO",
+  "description": "Service de livraison personnelle 24h/24 à Marrakech : restaurants, pharmacie, supermarchés, colis, fleurs et achats sur mesure.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090b0f",
+  "theme_color": "#090b0f",
+  "icons": [
+    {
+      "src": "assets/brand/zaygo-icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

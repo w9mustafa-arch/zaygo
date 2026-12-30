@@ -1,0 +1,7 @@
+# Local agent skills (excluded from production site deployment)
+.agents/
+skills-lock.json
+
+# OS / Editor artifacts
+.DS_Store
+Thumbs.db

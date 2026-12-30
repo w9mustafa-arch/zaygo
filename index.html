@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZAYGO — Livraison express à la demande | On achète, on vous livre</title>
+  <meta name="description" content="ZAYGO achète et livre ce dont vous avez besoin jusqu’à votre porte : restaurants (McDonald’s, KFC, Pizza Hut), pharmacie, colis, supermarchés (Marjane, BIM, Carrefour) et fleurs.">
+  <meta name="theme-color" content="#090b0f">
+  <link rel="icon" type="image/svg+xml" href="assets/brand/zaygo-icon.svg">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/brand/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/brand/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="a11y.skipToContent">Aller au contenu principal</a>
+
+  <!-- Header -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" id="brand-home-link" aria-label="ZAYGO">
+        <svg class="brand-icon-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path d="M16.5 16.5 H47.5 L16.5 47.5" stroke="#f5f7fa" stroke-width="14.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="47.5" cy="47.5" r="7.8" fill="#ff621f"/>
+        </svg>
+        <svg class="brand-wordmark-svg" viewBox="0 0 188 44" fill="none" aria-hidden="true">
+          <path d="M8 10.5 H33 L8 33.5 H33" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M43 33.5 L55.5 10.5 L68 33.5" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M48.5 26 H62.5" stroke="#f5f7fa" stroke-width="6.2" stroke-linecap="round"/>
+          <path d="M75.5 10.5 L87.5 23 L99.5 10.5" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M87.5 23 V33.5" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round"/>
+          <path d="M132.5 14 A12 12 0 1 0 135.5 22.5 H124" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="162" cy="22" r="12" stroke="#f5f7fa" stroke-width="6.8"/>
+        </svg>
+        <span class="sr-only">ZAYGO</span>
+      </a>
+
+      <nav class="primary-nav" data-i18n-aria="a11y.mainNav" aria-label="Navigation principale">
+        <a href="#top" class="nav-link" aria-current="page" data-i18n="nav.home">Accueil</a>
+        <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
+        <a href="#comment-ca-marche" class="nav-link" data-i18n="nav.howItWorks">Comment ça marche</a>
+        <a href="#tarifs" class="nav-link" data-i18n="nav.pricing">Tarifs</a>
+        <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" data-i18n-aria="a11y.languageSwitch" aria-label="Changer de langue">
+          <button type="button" id="lang-fr" class="lang-btn is-active" data-lang="fr" aria-pressed="true">FR</button>
+          <button type="button" id="lang-en" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button type="button" id="header-order-cta" class="btn btn--primary btn--sm header-cta" data-open-order data-i18n="nav.orderNow">Commander</button>
+
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria="a11y.openMenu" aria-label="Ouvrir le menu">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-drawer" class="mobile-drawer">
+      <div class="container">
+        <div class="mobile-drawer-links">
+          <a href="#top" class="nav-link" data-i18n="nav.home">Accueil</a>
+          <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
+          <a href="#comment-ca-marche" class="nav-link" data-i18n="nav.howItWorks">Comment ça marche</a>
+          <a href="#tarifs" class="nav-link" data-i18n="nav.pricing">Tarifs</a>
+          <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
+        </div>
+        <button type="button" class="btn btn--primary btn--full" data-open-order data-i18n="nav.orderNow">Commander</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Full-Bleed Unified Hero -->
+    <section id="top" class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img
+          src="assets/images/hero-rider-bg.jpg"
+          data-i18n-alt="hero.heroImgAlt"
+          alt="Coursier Zaygo à moto livrant une commande à Marrakech la nuit"
+          width="1408"
+          height="768"
+          fetchpriority="high"
+        >
+      </div>
+      <div class="hero-scrim" aria-hidden="true"></div>
+
+      <div class="hero-main">
+        <div class="container">
+          <div class="hero-content">
+            <p class="hero-kicker" data-i18n="hero.kicker">Marrakech • Livraison 24h/24</p>
+            <h1 class="hero-title" data-i18n="hero.title">Livraison rapide, partout à Marrakech!</h1>
+            <p class="hero-lead" data-i18n="hero.lead">
+              Repas, courses, pharmacie, fleurs et bien plus encore. Profitez d’une livraison en moins de 45 minutes, de jour comme de nuit, partout à Marrakech.
+            </p>
+
+            <div class="hero-actions">
+              <a
+                id="hero-whatsapp-btn"
+                href="https://wa.me/212600000000"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn--whatsapp btn--lg"
+              >
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+                </svg>
+                <span data-i18n="hero.whatsappBtn">Commander sur WhatsApp</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-metrics-wrap">
+        <div class="container">
+          <div class="hero-metrics" role="region" data-i18n-aria="a11y.keyMetrics" aria-label="Chiffres clés">
+            <div class="hero-metric">
+              <span class="hero-metric-value" data-i18n="proof.stat1Val">24h/24</span>
+              <span class="hero-metric-label" data-i18n="proof.stat1Label">Disponible jour et nuit</span>
+            </div>
+            <div class="hero-metric">
+              <span class="hero-metric-value" data-i18n="proof.stat2Val">45 min</span>
+              <span class="hero-metric-label" data-i18n="proof.stat2Label">Livraison rapide</span>
+            </div>
+            <div class="hero-metric">
+              <span class="hero-metric-value" data-i18n="proof.stat3Val">6+</span>
+              <span class="hero-metric-label" data-i18n="proof.stat3Label">Services à votre disposition</span>
+            </div>
+            <div class="hero-metric">
+              <span class="hero-metric-value" data-i18n="proof.stat4Val">Marrakech</span>
+              <span class="hero-metric-label" data-i18n="proof.stat4Label">Votre ville, notre zone de livraison</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Core Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="eyebrow" data-i18n="services.eyebrow">Nos services</span>
+            <h2 class="section-title" data-i18n="services.title">Tout ce dont vous avez besoin, acheté et livré chez vous</h2>
+          </div>
+          <p class="section-subtitle" data-i18n="services.subtitle">
+            Pas besoin de multiplier les applications. Indiquez le magasin, le restaurant ou l’article souhaité : votre coursier fait l’achat sur place et vous l’apporte.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- 1. Restaurants -->
+          <article class="service-card reveal">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+                  </svg>
+                </span>
+                <span class="service-tag" data-i18n="services.foodTag">Repas chauds</span>
+              </div>
+              <h3 class="service-title" style="margin-top: 1.1rem;" data-i18n="services.foodTitle">Restaurants &amp; Fast-Food</h3>
+              <p class="service-desc" data-i18n="services.foodDesc">
+                Commandez dans les grandes enseignes ou vos adresses locales préférées. Livraison rapide en sac isotherme pour garder vos plats chauds.
+              </p>
+              <div class="service-examples">
+                <span class="example-pill" data-i18n="services.foodEx1">McDonald’s</span>
+                <span class="example-pill" data-i18n="services.foodEx2">KFC</span>
+                <span class="example-pill" data-i18n="services.foodEx3">Pizza Hut</span>
+                <span class="example-pill" data-i18n="services.foodEx4">Restaurants locaux</span>
+              </div>
+            </div>
+            <button type="button" class="service-action" data-select-service="food">
+              <span data-i18n="services.orderAction">Commander ici</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </button>
+          </article>
+
+          <!-- 2. Supermarchés -->
+          <article class="service-card reveal">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/>
+                  </svg>
+                </span>
+                <span class="service-tag" data-i18n="services.groceriesTag">Courses du jour</span>
+              </div>
+              <h3 class="service-title" style="margin-top: 1.1rem;" data-i18n="services.groceriesTitle">Supermarchés &amp; Magasins</h3>
+              <p class="service-desc" data-i18n="services.groceriesDesc">
+                Envoyez votre liste de courses : nos coursiers font vos achats en magasin selon vos préférences et vous remettent le ticket exact.
+              </p>
+              <div class="service-examples">
+                <span class="example-pill" data-i18n="services.groceriesEx1">Marjane</span>
+                <span class="example-pill" data-i18n="services.groceriesEx2">BIM</span>
+                <span class="example-pill" data-i18n="services.groceriesEx3">Carrefour</span>
+                <span class="example-pill" data-i18n="services.groceriesEx4">Épicerie</span>
+              </div>
+            </div>
+            <button type="button" class="service-action" data-select-service="groceries">
+              <span data-i18n="services.orderAction">Commander ici</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </button>
+          </article>
+
+          <!-- 3. Pharmacie -->
+          <article class="service-card reveal">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 6v12"/><path d="M6 12h12"/><rect x="3" y="3" width="18" height="18" rx="3"/>
+                  </svg>
+                </span>
+                <span class="service-tag" data-i18n="services.pharmacyTag">Prioritaire</span>
+              </div>
+              <h3 class="service-title" style="margin-top: 1.1rem;" data-i18n="services.pharmacyTitle">Pharmacie &amp; Santé</h3>
+              <p class="service-desc" data-i18n="services.pharmacyDesc">
+                Médicaments, parapharmacie et fournitures médicales récupérés en pharmacie de quartier ou de garde, avec soin et discrétion.
+              </p>
+              <div class="service-examples">
+                <span class="example-pill" data-i18n="services.pharmacyEx1">Médicaments</span>
+                <span class="example-pill" data-i18n="services.pharmacyEx2">Parapharmacie</span>
+                <span class="example-pill" data-i18n="services.pharmacyEx3">Matériel médical</span>
+              </div>
+            </div>
+            <button type="button" class="service-action" data-select-service="pharmacy">
+              <span data-i18n="services.orderAction">Commander ici</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </button>
+          </article>
+
+          <!-- 4. Colis -->
+          <article class="service-card reveal">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="m16.5 9.4-9-5.19"/><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.29 7 12 12 20.71 7"/><line x1="12" y1="22" x2="12" y2="12"/>
+                  </svg>
+                </span>
+                <span class="service-tag" data-i18n="services.parcelsTag">Point à point</span>
+              </div>
+              <h3 class="service-title" style="margin-top: 1.1rem;" data-i18n="services.parcelsTitle">Colis &amp; Coursier Express</h3>
+              <p class="service-desc" data-i18n="services.parcelsDesc">
+                Envoi ou récupération rapide de colis, documents importants, clés oubliées ou achats entre deux adresses à Marrakech.
+              </p>
+              <div class="service-examples">
+                <span class="example-pill" data-i18n="services.parcelsEx1">Colis urbains</span>
+                <span class="example-pill" data-i18n="services.parcelsEx2">Documents</span>
+                <span class="example-pill" data-i18n="services.parcelsEx3">Clés &amp; objets</span>
+              </div>
+            </div>
+            <button type="button" class="service-action" data-select-service="parcels">
+              <span data-i18n="services.orderAction">Commander ici</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </button>
+          </article>
+
+          <!-- 5. Fleurs -->
+          <article class="service-card reveal">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="3"/><path d="M12 2a3 3 0 0 0-3 3c0 1.4.8 2.6 2 3.2A3.5 3.5 0 0 0 5 12a3 3 0 0 0 3 3c1.2 0 2.3-.7 2.8-1.7A3 3 0 0 0 12 22a3 3 0 0 0 3-3c0-1.4-.8-2.6-2-3.2A3.5 3.5 0 0 0 19 12a3 3 0 0 0-3-3c-1.2 0-2.3.7-2.8 1.7A3 3 0 0 0 12 2Z"/>
+                  </svg>
+                </span>
+                <span class="service-tag" data-i18n="services.flowersTag">Attention soignée</span>
+              </div>
+              <h3 class="service-title" style="margin-top: 1.1rem;" data-i18n="services.flowersTitle">Fleurs &amp; Cadeaux</h3>
+              <p class="service-desc" data-i18n="services.flowersDesc">
+                Bouquets frais, compositions florales et cadeaux livrés à temps pour vos anniversaires, fêtes ou surprises de dernière minute.
+              </p>
+              <div class="service-examples">
+                <span class="example-pill" data-i18n="services.flowersEx1">Bouquets frais</span>
+                <span class="example-pill" data-i18n="services.flowersEx2">Plantes</span>
+                <span class="example-pill" data-i18n="services.flowersEx3">Coffrets cadeaux</span>
+              </div>
+            </div>
+            <button type="button" class="service-action" data-select-service="flowers">
+              <span data-i18n="services.orderAction">Commander ici</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </button>
+          </article>
+
+          <!-- 6. Achats sur mesure -->
+          <article class="service-card reveal">
+            <div>
+              <div class="service-top">
+                <span class="service-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/>
+                  </svg>
+                </span>
+                <span class="service-tag" data-i18n="services.customTag">Sur mesure</span>
+              </div>
+              <h3 class="service-title" style="margin-top: 1.1rem;" data-i18n="services.customTitle">Achats &amp; Courses sur mesure</h3>
+              <p class="service-desc" data-i18n="services.customDesc">
+                Boulangerie, pâtisserie, accessoires tech, papeterie ou boutique précise : décrivez ce qu’il vous faut, votre coursier l’achète pour vous.
+              </p>
+              <div class="service-examples">
+                <span class="example-pill" data-i18n="services.customEx1">Pâtisserie</span>
+                <span class="example-pill" data-i18n="services.customEx2">Boutiques</span>
+                <span class="example-pill" data-i18n="services.customEx3">Urgences 24h/24</span>
+              </div>
+            </div>
+            <button type="button" class="service-action" data-select-service="custom">
+              <span data-i18n="services.orderAction">Commander ici</span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
+              </svg>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal Shopper / Concierge Value -->
+    <section class="section section--tinted">
+      <div class="container concierge-grid">
+        <div class="showcase-frame reveal">
+          <img
+            src="assets/images/service-spread.jpg"
+            data-i18n-alt="concierge.imgAlt"
+            alt="Assortiment de livraisons Zaygo sur pierre sombre : sac repas, pochette pharmacie, colis scellé et bouquet de fleurs"
+            width="1280"
+            height="720"
+            loading="lazy"
+          >
+        </div>
+
+        <div class="reveal">
+          <span class="eyebrow" data-i18n="concierge.eyebrow">Notre modèle</span>
+          <h2 class="section-title" data-i18n="concierge.title">Un acheteur personnel dédié à chaque commande</h2>
+          <p class="section-subtitle" data-i18n="concierge.subtitle">
+            Contrairement aux plateformes limitées à un catalogue fermé, Zaygo achète exactement ce que vous demandez dans l’enseigne de votre choix.
+          </p>
+
+          <ul class="concierge-points">
+            <li>
+              <span class="point-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="point-title" data-i18n="concierge.p1Title">Achat sur mesure sans catalogue bloqué</h3>
+                <p class="point-text" data-i18n="concierge.p1Text">Précisez la marque, la taille ou l’alternative souhaitée. En cas de rupture, le coursier vous appelle avant d’acheter.</p>
+              </div>
+            </li>
+            <li>
+              <span class="point-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"/><path d="M8 7h8"/><path d="M8 11h8"/><path d="M8 15h5"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="point-title" data-i18n="concierge.p2Title">Transparence totale sur le prix en magasin</h3>
+                <p class="point-text" data-i18n="concierge.p2Text">Vous réglez le montant réel affiché sur le ticket de caisse du magasin, plus uniquement les frais de livraison Zaygo.</p>
+              </div>
+            </li>
+            <li>
+              <span class="point-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+                </svg>
+              </span>
+              <div>
+                <h3 class="point-title" data-i18n="concierge.p3Title">Livraison directe jusqu’à votre adresse</h3>
+                <p class="point-text" data-i18n="concierge.p3Text">Remise en main propre à domicile, au bureau ou chez un proche avec confirmation immédiate.</p>
+              </div>
+            </li>
+          </ul>
+
+          <button type="button" class="btn btn--primary" data-open-order data-i18n="concierge.cta">Lancer une demande</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works -->
+    <section id="comment-ca-marche" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="steps.eyebrow">Comment ça marche</span>
+          <h2 class="section-title" data-i18n="steps.title">Commandé en 3 étapes simples</h2>
+          <p class="section-subtitle" data-i18n="steps.subtitle">Un parcours rapide conçu pour aller droit au but, sans friction.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card reveal">
+            <p class="step-num">01</p>
+            <h3 class="step-title" data-i18n="steps.s1Title">Décrivez votre besoin</h3>
+            <p class="step-desc" data-i18n="steps.s1Desc">
+              Choisissez la catégorie (restaurant, pharmacie, supermarché, colis ou fleurs), notez vos articles et indiquez votre adresse.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <p class="step-num">02</p>
+            <h3 class="step-title" data-i18n="steps.s2Title">Votre coursier achète pour vous</h3>
+            <p class="step-desc" data-i18n="steps.s2Desc">
+              Un livreur Zaygo se rend au point d’achat choisi, règle votre commande sur place et récupère le ticket de caisse officiel.
+            </p>
+          </article>
+
+          <article class="step-card reveal">
+            <p class="step-num">03</p>
+            <h3 class="step-title" data-i18n="steps.s3Title">Livré à votre porte</h3>
+            <p class="step-desc" data-i18n="steps.s3Desc">
+              Recevez votre commande directement à votre adresse et payez simplement à la livraison, en toute transparence.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fee Estimator -->
+    <section id="tarifs" class="section section--tinted">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="estimator.eyebrow">Estimation rapide</span>
+          <h2 class="section-title" data-i18n="estimator.title">Estimez vos frais de livraison en un clic</h2>
+          <p class="section-subtitle" data-i18n="estimator.subtitle">Tarification claire selon le type de course et la distance en ville. Aucun frais caché.</p>
+        </div>
+
+        <div class="estimator-shell reveal">
+          <div class="estimator-controls">
+            <div class="field">
+              <label for="estimator-category" class="field-label" data-i18n="estimator.categoryLabel">Catégorie de service</label>
+              <select id="estimator-category" class="input-control">
+                <option value="food" data-i18n="hero.catFood">Restaurants</option>
+                <option value="pharmacy" data-i18n="hero.catPharmacy">Pharmacie</option>
+                <option value="groceries" data-i18n="hero.catGroceries">Supermarchés</option>
+                <option value="parcels" data-i18n="hero.catParcels">Colis</option>
+                <option value="flowers" data-i18n="hero.catFlowers">Fleurs</option>
+                <option value="custom" data-i18n="hero.catCustom">Sur mesure</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <span class="field-label" data-i18n="estimator.distanceLabel">Distance estimée</span>
+              <div class="distance-options" role="group" data-i18n-aria="a11y.distanceGroup" aria-label="Distance estimée">
+                <button type="button" class="segment-btn is-active" data-distance="near" aria-pressed="true" data-i18n="estimator.distNear">Proche (&lt; 3 km)</button>
+                <button type="button" class="segment-btn" data-distance="mid" aria-pressed="false" data-i18n="estimator.distMid">Centre-ville (3–6 km)</button>
+                <button type="button" class="segment-btn" data-distance="far" aria-pressed="false" data-i18n="estimator.distFar">Étendue (6–10 km)</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="estimator-summary" aria-live="polite">
+            <div>
+              <div class="estimate-row">
+                <span class="field-label" data-i18n="estimator.feeLabel">Frais de livraison estimés</span>
+                <span id="estimate-fee-value" class="estimate-price">15 MAD</span>
+              </div>
+              <div class="estimate-meta" style="margin-top: 1rem;">
+                <div class="estimate-meta-line">
+                  <span data-i18n="estimator.etaRow">Temps estimé</span>
+                  <strong id="estimate-eta-value">25 – 40 min</strong>
+                </div>
+                <div class="estimate-meta-line">
+                  <span data-i18n="estimator.receiptRow">Prix des articles</span>
+                  <strong data-i18n="estimator.receiptVal">Selon ticket réel</strong>
+                </div>
+                <div class="estimate-meta-line">
+                  <span data-i18n="estimator.paymentRow">Paiement</span>
+                  <strong data-i18n="estimator.paymentVal">À la livraison (espèces / virement)</strong>
+                </div>
+              </div>
+            </div>
+
+            <button type="button" id="use-estimate-btn" class="btn btn--primary btn--full" data-i18n="estimator.useEstimateBtn">
+              Utiliser cette estimation
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="faq.eyebrow">Questions fréquentes</span>
+          <h2 class="section-title" data-i18n="faq.title">Tout savoir avant votre première commande</h2>
+        </div>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1">
+              <span data-i18n="faq.q1">Comment fonctionne le paiement des articles achetés par le coursier ?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </button>
+            <div id="faq-panel-1" class="faq-panel">
+              <p data-i18n="faq.a1">Le coursier avance ou règle l’achat au restaurant, à la pharmacie ou au supermarché et vous remet le ticket de caisse original. À la livraison, vous payez simplement le total du ticket plus les frais de livraison Zaygo.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
+              <span data-i18n="faq.q2">Pouvez-vous livrer des médicaments qui nécessitent une ordonnance ?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </button>
+            <div id="faq-panel-2" class="faq-panel" hidden>
+              <p data-i18n="faq.a2">Oui. Pour tout médicament soumis à ordonnance, il suffit de transmettre une photo claire de l’ordonnance (ou de la remettre au coursier avant passage en pharmacie) afin de respecter la réglementation.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
+              <span data-i18n="faq.q3">Et si un produit chez Marjane, BIM ou Carrefour n’est pas disponible ?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </button>
+            <div id="faq-panel-3" class="faq-panel" hidden>
+              <p data-i18n="faq.a3">Votre coursier vous contacte immédiatement par téléphone ou message depuis le rayon pour vous proposer un produit équivalent ou retirer l’article de votre liste.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4">
+              <span data-i18n="faq.q4">Quels sont vos horaires de livraison ?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </button>
+            <div id="faq-panel-4" class="faq-panel" hidden>
+              <p data-i18n="faq.a4">Zaygo est disponible 24h/24 et 7j/7 partout à Marrakech, de jour comme de nuit, y compris les week-ends et jours fériés pour vos repas, courses urgentes et pharmacies de garde.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="cta-band reveal">
+          <div class="cta-band-copy">
+            <span class="eyebrow" data-i18n="cta.eyebrow">Prêt à gagner du temps ?</span>
+            <h2 class="cta-band-title" data-i18n="cta.title">Confiez votre prochaine course à Zaygo.</h2>
+            <p class="section-subtitle" data-i18n="cta.subtitle">
+              Décrivez ce dont vous avez besoin maintenant — nous préparons votre prise en charge immédiatement.
+            </p>
+          </div>
+          <div class="cta-band-actions">
+            <a id="cta-whatsapp-btn" href="https://wa.me/212600000000" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--lg">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+              </svg>
+              <span data-i18n="hero.whatsappBtn">Commander sur WhatsApp</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#top" class="brand-logo" aria-label="ZAYGO">
+            <svg class="brand-icon-svg" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <path d="M16.5 16.5 H47.5 L16.5 47.5" stroke="#f5f7fa" stroke-width="14.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="47.5" cy="47.5" r="7.8" fill="#ff621f"/>
+            </svg>
+            <svg class="brand-wordmark-svg" viewBox="0 0 188 44" fill="none" aria-hidden="true">
+              <path d="M8 10.5 H33 L8 33.5 H33" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M43 33.5 L55.5 10.5 L68 33.5" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M48.5 26 H62.5" stroke="#f5f7fa" stroke-width="6.2" stroke-linecap="round"/>
+              <path d="M75.5 10.5 L87.5 23 L99.5 10.5" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M87.5 23 V33.5" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round"/>
+              <path d="M132.5 14 A12 12 0 1 0 135.5 22.5 H124" stroke="#f5f7fa" stroke-width="6.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="162" cy="22" r="12" stroke="#f5f7fa" stroke-width="6.8"/>
+            </svg>
+            <span class="sr-only">ZAYGO</span>
+          </a>
+          <p class="footer-tagline" data-i18n="footer.tagline">
+            Service de livraison personnelle 24h/24 à Marrakech : restaurants, pharmacie, supermarchés, colis, fleurs et achats sur mesure.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.colServices">Services</h3>
+          <ul class="footer-links">
+            <li><a href="#services" data-i18n="hero.catFood">Restaurants</a></li>
+            <li><a href="#services" data-i18n="hero.catPharmacy">Pharmacie</a></li>
+            <li><a href="#services" data-i18n="hero.catGroceries">Supermarchés</a></li>
+            <li><a href="#services" data-i18n="hero.catParcels">Colis</a></li>
+            <li><a href="#services" data-i18n="hero.catFlowers">Fleurs</a></li>
+            <li><a href="#services" data-i18n="hero.catCustom">Sur mesure</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.colCompany">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#top" data-i18n="nav.home">Accueil</a></li>
+            <li><a href="#comment-ca-marche" data-i18n="nav.howItWorks">Comment ça marche</a></li>
+            <li><a href="#tarifs" data-i18n="nav.pricing">Tarifs</a></li>
+            <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.colContact">Contact &amp; Horaires</h3>
+          <ul class="footer-links">
+            <li><a href="#top" data-i18n="footer.hours">24h/24 — Disponible jour et nuit</a></li>
+            <li><a href="#top" data-i18n="footer.city">Marrakech • Maroc</a></li>
+            <li><a id="footer-whatsapp-link" href="https://wa.me/212600000000" target="_blank" rel="noopener noreferrer">WhatsApp : +212 6 00 00 00 00</a></li>
+            <li><a href="mailto:contact@zaygo.ma">contact@zaygo.ma</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footer.rights">© 2026 Zaygo. Tous droits réservés.</span>
+        <span data-i18n="footer.langNote">Disponible en Français &amp; English</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Quick WhatsApp Order Modal -->
+  <div id="order-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <h2 id="modal-title" style="font-size: 1.35rem; margin-bottom: 0.35rem;" data-i18n="modal.title">Commander rapidement</h2>
+          <p id="modal-subtitle" style="font-size: 0.92rem; color: var(--text-secondary);" data-i18n="modal.subtitle">
+            Précisez votre demande puis envoyez-la directement sur WhatsApp à un coursier Zaygo.
+          </p>
+        </div>
+        <button type="button" id="modal-close" class="modal-close" data-i18n-aria="a11y.closeModal" aria-label="Fermer la fenêtre">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <form id="modal-order-form" class="modal-form" novalidate>
+        <div class="category-chips" role="group" data-i18n-aria="a11y.categoriesGroup" aria-label="Catégories de livraison">
+          <button type="button" class="chip is-selected" data-category="food" aria-pressed="true" data-i18n="hero.catFood">Restaurants</button>
+          <button type="button" class="chip" data-category="pharmacy" aria-pressed="false" data-i18n="hero.catPharmacy">Pharmacie</button>
+          <button type="button" class="chip" data-category="groceries" aria-pressed="false" data-i18n="hero.catGroceries">Supermarchés</button>
+          <button type="button" class="chip" data-category="parcels" aria-pressed="false" data-i18n="hero.catParcels">Colis</button>
+          <button type="button" class="chip" data-category="flowers" aria-pressed="false" data-i18n="hero.catFlowers">Fleurs</button>
+          <button type="button" class="chip" data-category="custom" aria-pressed="false" data-i18n="hero.catCustom">Sur mesure</button>
+        </div>
+
+        <div class="field">
+          <label for="order-item-input" class="field-label" data-i18n="hero.itemLabel">Votre commande</label>
+          <input
+            id="order-item-input"
+            name="orderItem"
+            type="text"
+            class="input-control"
+            data-i18n-placeholder="hero.itemPlaceholder"
+            placeholder="Ex : Menu Big Mac McDonald’s, Doliprane, courses Marjane..."
+            autocomplete="off"
+          >
+          <span id="order-item-error" class="field-error" role="alert"></span>
+        </div>
+
+        <div class="field">
+          <label for="order-address-input" class="field-label" data-i18n="hero.addressLabel">Adresse de livraison</label>
+          <input
+            id="order-address-input"
+            name="deliveryAddress"
+            type="text"
+            class="input-control"
+            data-i18n-placeholder="hero.addressPlaceholder"
+            placeholder="Quartier (Guéliz, Hivernage, Massira...), rue ou repère"
+            autocomplete="street-address"
+          >
+          <span id="order-address-error" class="field-error" role="alert"></span>
+        </div>
+
+        <div class="modal-summary" style="margin-bottom: 0.25rem;">
+          <div class="modal-row">
+            <span data-i18n="modal.fee">Frais estimés</span>
+            <strong id="modal-fee-val">15 MAD</strong>
+          </div>
+          <div class="modal-row">
+            <span data-i18n="modal.eta">Délai estimé</span>
+            <strong id="modal-eta-val">25 – 40 min</strong>
+          </div>
+        </div>
+
+        <div class="modal-actions">
+          <button type="submit" id="modal-whatsapp-submit" class="btn btn--whatsapp btn--full">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+            </svg>
+            <span data-i18n="modal.sendWhatsappBtn">Envoyer sur WhatsApp</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>
