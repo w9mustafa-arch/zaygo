@@ -48,7 +48,7 @@
     .hero-bg{background:#090b0f url("data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAAAQCgCdASpAACQAPpE8l0klo6IhN/qtULASCWUAvgQ4RSjGYEfDw7iQu2H1RrP/q/0R3TwGILnF20u/Z7knrskE+iS9ImgixDU8BnsA6t4m/7gFQoCMGtvzAAD++jobZ4GAh14j9yR7RmdC/KevPNWBcvgcbf6DfEuu1r1dBg0iTk3LOOfb0tYOQtDwqrV98dG+Wqh4A/Q9dHrfQ4cZTs6/upFK+XdY/yxtPJ6eRPVMKf/FwBuOA/OH1tPv4mf1aaKv4Rpzcfy5b1ZTgxmuXE7cpe23hUGRYhJMB80qQ1ygsSxXCxZEWjP3KPTQeoZ8wdxZsGmvOzyQpYBnpp3G7ArnSFAAAA==") 72% center/cover no-repeat}
     @media (max-width:768px){.hero-bg{background-position:76% 32%}}
   </style>
-  <link rel="stylesheet" href="css/styles.css?v=25">
+  <link rel="stylesheet" href="css/styles.css?v=26">
 
   <!-- Structured Data (Schema.org JSON-LD) -->
   <script type="application/ld+json">
@@ -172,6 +172,14 @@
             "acceptedAnswer": {
               "@type": "Answer",
               "text": "Le coursier avance ou règle l’achat au restaurant, à la pharmacie ou au supermarché et vous remet le ticket de caisse original. À la livraison, vous payez simplement le total du ticket plus les frais de livraison Zaygo."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Livrez-vous dans les riads de la Médina, hôtels et villas à Marrakech ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Oui. Nos coursiers livrent directement à votre riad dans la Médina, à la réception de votre hôtel ou à votre villa (Guéliz, Hivernage, Palmeraie, Majorelle…), sans application ni carte marocaine : un message sur WhatsApp suffit."
             }
           },
           {
@@ -843,12 +851,23 @@
               </span>
               <div>
                 <h3 class="point-title" data-i18n="concierge.p3Title">Livraison directe jusqu’à votre adresse</h3>
-                <p class="point-text" data-i18n="concierge.p3Text">Remise en main propre à domicile, au bureau ou chez un proche avec confirmation immédiate.</p>
+                <p class="point-text" data-i18n="concierge.p3Text">Remise en main propre à domicile, au bureau, à votre hôtel ou votre riad partout à Marrakech, 24h/24.</p>
               </div>
             </li>
           </ul>
 
-          <button type="button" class="btn btn--primary" data-open-order data-i18n="concierge.cta">Lancer une demande</button>
+          <a
+            id="concierge-whatsapp-btn"
+            href="https://wa.me/212600000000"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--whatsapp"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+            </svg>
+            <span data-i18n="hero.whatsappBtn">Commander sur WhatsApp</span>
+          </a>
         </div>
       </div>
     </section>
@@ -1044,10 +1063,19 @@
 
     <!-- FAQ -->
     <section id="faq" class="section">
-      <div class="container">
-        <div class="section-header reveal">
+      <div class="container faq-layout">
+        <div class="faq-intro reveal">
           <span class="eyebrow" data-i18n="faq.eyebrow">Questions fréquentes</span>
           <h2 class="section-title" data-i18n="faq.title">Tout savoir avant votre première commande</h2>
+          <p class="section-subtitle" data-i18n="faq.subtitle">
+            Une question précise sur votre quartier, votre riad ou une commande urgente ? Écrivez-nous directement sur WhatsApp.
+          </p>
+          <a id="faq-whatsapp-link" href="https://wa.me/212600000000" target="_blank" rel="noopener noreferrer" class="faq-help-link">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+            </svg>
+            <span data-i18n="faq.helpLink">Poser une question sur WhatsApp</span>
+          </a>
         </div>
 
         <div class="faq-list reveal">
@@ -1065,37 +1093,49 @@
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
-              <span data-i18n="faq.q2">Pouvez-vous livrer des médicaments qui nécessitent une ordonnance ?</span>
+              <span data-i18n="faq.q2">Livrez-vous dans les riads de la Médina, hôtels et villas à Marrakech ?</span>
               <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="m6 9 6 6 6-6"/>
               </svg>
             </button>
             <div id="faq-panel-2" class="faq-panel" hidden>
-              <p data-i18n="faq.a2">Oui. Pour tout médicament soumis à ordonnance, il suffit de transmettre une photo claire de l’ordonnance (ou de la remettre au coursier avant passage en pharmacie) afin de respecter la réglementation.</p>
+              <p data-i18n="faq.a2">Oui. Nos coursiers livrent directement à votre riad dans la Médina, à la réception de votre hôtel ou à votre villa (Guéliz, Hivernage, Palmeraie, Majorelle…), sans application ni carte marocaine : un message sur WhatsApp suffit.</p>
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
-              <span data-i18n="faq.q3">Et si un produit chez Marjane, BIM ou Carrefour n’est pas disponible ?</span>
+              <span data-i18n="faq.q3">Pouvez-vous livrer des médicaments qui nécessitent une ordonnance ?</span>
               <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="m6 9 6 6 6-6"/>
               </svg>
             </button>
             <div id="faq-panel-3" class="faq-panel" hidden>
-              <p data-i18n="faq.a3">Votre coursier vous contacte immédiatement par téléphone ou message depuis le rayon pour vous proposer un produit équivalent ou retirer l’article de votre liste.</p>
+              <p data-i18n="faq.a3">Oui. Pour tout médicament soumis à ordonnance, il suffit de transmettre une photo claire de l’ordonnance (ou de la remettre au coursier avant passage en pharmacie) afin de respecter la réglementation.</p>
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4">
-              <span data-i18n="faq.q4">Quels sont vos horaires de livraison ?</span>
+              <span data-i18n="faq.q4">Et si un produit chez Marjane, BIM ou Carrefour n’est pas disponible ?</span>
               <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="m6 9 6 6 6-6"/>
               </svg>
             </button>
             <div id="faq-panel-4" class="faq-panel" hidden>
-              <p data-i18n="faq.a4">Zaygo est disponible 24h/24 et 7j/7 partout à Marrakech, de jour comme de nuit, y compris les week-ends et jours fériés pour vos repas, courses urgentes et pharmacies de garde.</p>
+              <p data-i18n="faq.a4">Votre coursier vous contacte immédiatement par téléphone ou message depuis le rayon pour vous proposer un produit équivalent ou retirer l’article de votre liste.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5">
+              <span data-i18n="faq.q5">Quels sont vos horaires de livraison ?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m6 9 6 6 6-6"/>
+              </svg>
+            </button>
+            <div id="faq-panel-5" class="faq-panel" hidden>
+              <p data-i18n="faq.a5">Zaygo est disponible 24h/24 et 7j/7 partout à Marrakech, de jour comme de nuit, y compris les week-ends et jours fériés pour vos repas, courses urgentes et pharmacies de garde.</p>
             </div>
           </div>
         </div>
@@ -1110,7 +1150,7 @@
             <span class="eyebrow" data-i18n="cta.eyebrow">Prêt à gagner du temps ?</span>
             <h2 class="cta-band-title" data-i18n="cta.title">Confiez votre prochaine course à Zaygo.</h2>
             <p class="section-subtitle" data-i18n="cta.subtitle">
-              Décrivez ce dont vous avez besoin maintenant — nous préparons votre prise en charge immédiatement.
+              Un simple message sur WhatsApp suffit — votre coursier part immédiatement, 24h/24 à Marrakech.
             </p>
           </div>
           <div class="cta-band-actions">
@@ -1147,19 +1187,19 @@
             <span class="sr-only">ZAYGO</span>
           </a>
           <p class="footer-tagline" data-i18n="footer.tagline">
-            Service de livraison personnelle 24h/24 à Marrakech : restaurants, pharmacie, supermarchés, colis, fleurs et achats sur mesure.
+            Livraison express 24h/24 à Marrakech : McDonald’s, KFC, Pizza Hut, courses, pharmacie et fleurs — livrés à domicile, à l’hôtel ou au riad.
           </p>
         </div>
 
         <div>
           <h3 class="footer-heading" data-i18n="footer.colServices">Services</h3>
           <ul class="footer-links">
-            <li><a href="#services" data-i18n="hero.catFood">Restaurants</a></li>
-            <li><a href="#services" data-i18n="hero.catPharmacy">Pharmacie</a></li>
-            <li><a href="#services" data-i18n="hero.catGroceries">Supermarchés</a></li>
-            <li><a href="#services" data-i18n="hero.catParcels">Colis</a></li>
-            <li><a href="#services" data-i18n="hero.catFlowers">Fleurs</a></li>
-            <li><a href="#services" data-i18n="hero.catCustom">Sur mesure</a></li>
+            <li><a href="#services" data-i18n="services.mcdonaldsTitle">McDonald’s</a></li>
+            <li><a href="#services" data-i18n="services.kfcTitle">KFC</a></li>
+            <li><a href="#services" data-i18n="services.pizzahutTitle">Pizza Hut</a></li>
+            <li><a href="#services" data-i18n="services.groceriesTitle">Courses</a></li>
+            <li><a href="#services" data-i18n="services.pharmacyTitle">Pharmacie</a></li>
+            <li><a href="#services" data-i18n="services.flowersTitle">Fleurs</a></li>
           </ul>
         </div>
 
@@ -1176,8 +1216,8 @@
         <div>
           <h3 class="footer-heading" data-i18n="footer.colContact">Contact &amp; Horaires</h3>
           <ul class="footer-links">
-            <li><a href="#top" data-i18n="footer.hours">24h/24 — Disponible jour et nuit</a></li>
-            <li><a href="#top" data-i18n="footer.city">Marrakech • Maroc</a></li>
+            <li><span class="footer-info-item" data-i18n="footer.hours">24h/24 — Disponible jour et nuit</span></li>
+            <li><span class="footer-info-item" data-i18n="footer.city">Marrakech • Maroc</span></li>
             <li><a id="footer-whatsapp-link" href="https://wa.me/212600000000" target="_blank" rel="noopener noreferrer">WhatsApp : +212 6 00 00 00 00</a></li>
             <li><a href="mailto:contact@zaygo.ma">contact@zaygo.ma</a></li>
           </ul>
@@ -1269,7 +1309,7 @@
     </div>
   </div>
 
-  <script src="js/i18n.js?v=20" defer></script>
-  <script src="js/main.js?v=15" defer></script>
+  <script src="js/i18n.js?v=21" defer></script>
+  <script src="js/main.js?v=16" defer></script>
 </body>
 </html>

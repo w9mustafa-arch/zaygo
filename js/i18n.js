@@ -118,8 +118,8 @@ window.ZAYGO_I18N = {
       p2Title: 'Transparence totale sur le prix en magasin',
       p2Text: 'Vous réglez le montant réel affiché sur le ticket de caisse du magasin, plus uniquement les frais de livraison Zaygo.',
       p3Title: 'Livraison directe jusqu’à votre adresse',
-      p3Text: 'Remise en main propre à domicile, au bureau ou chez un proche partout à Marrakech, de jour comme de nuit.',
-      cta: 'Lancer une demande'
+      p3Text: 'Remise en main propre à domicile, au bureau, à votre hôtel ou votre riad partout à Marrakech, 24h/24.',
+      cta: 'Commander sur WhatsApp'
     },
     steps: {
       eyebrow: 'Comment ça marche',
@@ -158,22 +158,26 @@ window.ZAYGO_I18N = {
     faq: {
       eyebrow: 'Questions fréquentes',
       title: 'Tout savoir avant votre première commande',
+      subtitle: 'Une question précise sur votre quartier, votre riad ou une commande urgente ? Écrivez-nous directement sur WhatsApp.',
+      helpLink: 'Poser une question sur WhatsApp',
       q1: 'Comment fonctionne le paiement des articles achetés par le coursier ?',
       a1: 'Le coursier avance ou règle l’achat au restaurant, à la pharmacie ou au supermarché et vous remet le ticket de caisse original. À la livraison, vous payez simplement le total du ticket plus les frais de livraison Zaygo.',
-      q2: 'Pouvez-vous livrer des médicaments qui nécessitent une ordonnance ?',
-      a2: 'Oui. Pour tout médicament soumis à ordonnance, il suffit de transmettre une photo claire de l’ordonnance (ou de la remettre au coursier avant passage en pharmacie) afin de respecter la réglementation.',
-      q3: 'Et si un produit chez Marjane, BIM ou Carrefour n’est pas disponible ?',
-      a3: 'Votre coursier vous contacte immédiatement par téléphone ou message depuis le rayon pour vous proposer un produit équivalent ou retirer l’article de votre liste.',
-      q4: 'Quels sont vos horaires de livraison ?',
-      a4: 'Zaygo est disponible 24h/24 et 7j/7 partout à Marrakech, de jour comme de nuit, y compris les week-ends et jours fériés pour vos repas, courses urgentes et pharmacies de garde.'
+      q2: 'Livrez-vous dans les riads de la Médina, hôtels et villas à Marrakech ?',
+      a2: 'Oui. Nos coursiers livrent directement à votre riad dans la Médina, à la réception de votre hôtel ou à votre villa (Guéliz, Hivernage, Palmeraie, Majorelle…), sans application ni carte marocaine : un message sur WhatsApp suffit.',
+      q3: 'Pouvez-vous livrer des médicaments qui nécessitent une ordonnance ?',
+      a3: 'Oui. Pour tout médicament soumis à ordonnance, il suffit de transmettre une photo claire de l’ordonnance (ou de la remettre au coursier avant passage en pharmacie) afin de respecter la réglementation.',
+      q4: 'Et si un produit chez Marjane, BIM ou Carrefour n’est pas disponible ?',
+      a4: 'Votre coursier vous contacte immédiatement par téléphone ou message depuis le rayon pour vous proposer un produit équivalent ou retirer l’article de votre liste.',
+      q5: 'Quels sont vos horaires de livraison ?',
+      a5: 'Zaygo est disponible 24h/24 et 7j/7 partout à Marrakech, de jour comme de nuit, y compris les week-ends et jours fériés pour vos repas, courses urgentes et pharmacies de garde.'
     },
     cta: {
       eyebrow: 'Prêt à gagner du temps ?',
       title: 'Confiez votre prochaine course à Zaygo.',
-      subtitle: 'Décrivez ce dont vous avez besoin maintenant — nous préparons votre prise en charge immédiatement, 24h/24 à Marrakech.'
+      subtitle: 'Un simple message sur WhatsApp suffit — votre coursier part immédiatement, 24h/24 à Marrakech.'
     },
     footer: {
-      tagline: 'Service de livraison personnelle 24h/24 à Marrakech : restaurants, pharmacie, supermarchés, colis, fleurs et achats sur mesure.',
+      tagline: 'Livraison express 24h/24 à Marrakech : McDonald’s, KFC, Pizza Hut, courses, pharmacie et fleurs — livrés à domicile, à l’hôtel ou au riad.',
       colServices: 'Services',
       colCompany: 'Navigation',
       colContact: 'Contact & Horaires',
@@ -306,8 +310,8 @@ window.ZAYGO_I18N = {
       p2Title: 'Full receipt transparency',
       p2Text: 'You pay the exact store receipt price for your items plus a clear, upfront Zaygo delivery fee.',
       p3Title: 'Direct doorstep handoff',
-      p3Text: 'Delivered directly to your home, office, or recipient anywhere in Marrakech, day or night.',
-      cta: 'Start a request'
+      p3Text: 'Delivered directly to your home, office, hotel, or riad anywhere in Marrakech, 24/7.',
+      cta: 'Order on WhatsApp'
     },
     steps: {
       eyebrow: 'How it works',
@@ -346,22 +350,26 @@ window.ZAYGO_I18N = {
     faq: {
       eyebrow: 'Frequently asked questions',
       title: 'Everything to know before your first delivery',
+      subtitle: 'Have a specific question about your neighborhood, riad, or urgent order? Message us directly on WhatsApp.',
+      helpLink: 'Ask a question on WhatsApp',
       q1: 'How do I pay for the items my courier buys?',
       a1: 'Your courier pays for the order at the restaurant, pharmacy, or supermarket and brings you the original store receipt. On delivery, you pay the exact receipt total plus the Zaygo delivery fee.',
-      q2: 'Can you deliver prescription medication from a pharmacy?',
-      a2: 'Yes. For prescription-only medicines, simply share a clear photo of the prescription (or hand it to your courier prior to pickup) so the pharmacy can legally dispense it.',
-      q3: 'What if an item at Marjane, BIM, or Carrefour is out of stock?',
-      a3: 'Your courier reaches out immediately from the store by phone or message so you can choose a substitute or skip that item.',
-      q4: 'What are your operating hours?',
-      a4: 'Zaygo operates 24/7 across Marrakech, day and night, including weekends and holidays for meals, urgent errands, and on-duty pharmacies.'
+      q2: 'Do you deliver to Medina riads, hotels, and villas in Marrakech?',
+      a2: 'Yes. Our couriers deliver directly to your Medina riad, hotel reception, or villa (Guéliz, Hivernage, Palmeraie, Majorelle…) with no app download or Moroccan bank card required — one WhatsApp message is enough.',
+      q3: 'Can you deliver prescription medication from a pharmacy?',
+      a3: 'Yes. For prescription-only medicines, simply share a clear photo of the prescription (or hand it to your courier prior to pickup) so the pharmacy can legally dispense it.',
+      q4: 'What if an item at Marjane, BIM, or Carrefour is out of stock?',
+      a4: 'Your courier reaches out immediately from the store by phone or message so you can choose a substitute or skip that item.',
+      q5: 'What are your operating hours?',
+      a5: 'Zaygo operates 24/7 across Marrakech, day and night, including weekends and holidays for meals, urgent errands, and on-duty pharmacies.'
     },
     cta: {
       eyebrow: 'Ready to save time?',
       title: 'Leave your next errand to Zaygo.',
-      subtitle: 'Tell us what you need right now — we’ll prepare your courier dispatch immediately, 24/7 in Marrakech.'
+      subtitle: 'One quick WhatsApp message is all it takes — your courier heads out right away, 24/7 across Marrakech.'
     },
     footer: {
-      tagline: '24/7 personal on-demand delivery in Marrakech: restaurants, pharmacy, supermarkets, parcels, flowers, and custom errands.',
+      tagline: '24/7 express delivery in Marrakech: McDonald’s, KFC, Pizza Hut, groceries, pharmacy, and flowers — delivered to your home, hotel, or riad.',
       colServices: 'Services',
       colCompany: 'Navigation',
       colContact: 'Contact & Hours',
