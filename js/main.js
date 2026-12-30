@@ -63,7 +63,9 @@
     const greetingUrl = buildWhatsAppUrl(t('hero.whatsappGreeting'));
     ['header-whatsapp-cta', 'hero-whatsapp-btn', 'concierge-whatsapp-btn', 'faq-whatsapp-link', 'cta-whatsapp-btn', 'drawer-whatsapp-btn', 'footer-whatsapp-link'].forEach((id) => {
       const el = document.getElementById(id);
-      if (el) el.setAttribute('href', greetingUrl);
+      if (el && !el.hasAttribute('data-wa-message-key') && !el.hasAttribute('data-service-whatsapp')) {
+        el.setAttribute('href', greetingUrl);
+      }
     });
 
     const serviceTitleKeys = {
@@ -82,19 +84,21 @@
       link.setAttribute('href', buildWhatsAppUrl(msg));
     });
 
+    document.querySelectorAll('[data-wa-message-key]').forEach((link) => {
+      const msgKey = link.getAttribute('data-wa-message-key');
+      const msg = msgKey ? t(msgKey) : t('hero.whatsappGreeting');
+      link.setAttribute('href', buildWhatsAppUrl(msg));
+    });
+
     const footerWa = document.getElementById('footer-whatsapp-link');
     if (footerWa) footerWa.textContent = `WhatsApp : ${ZAYGO_CONTACT.whatsappDisplay}`;
   }
 
-  function updateEstimatorUI() {
+  function updateModalEstimateUI() {
     const { feeText, etaText } = computeEstimate(state.category, state.distance);
-    const feeEl = document.getElementById('estimate-fee-value');
-    const etaEl = document.getElementById('estimate-eta-value');
     const modalFee = document.getElementById('modal-fee-val');
     const modalEta = document.getElementById('modal-eta-val');
 
-    if (feeEl) feeEl.textContent = feeText;
-    if (etaEl) etaEl.textContent = etaText;
     if (modalFee) modalFee.textContent = feeText;
     if (modalEta) modalEta.textContent = etaText;
   }
@@ -109,12 +113,7 @@
       chip.setAttribute('aria-pressed', String(isSelected));
     });
 
-    const estSelect = document.getElementById('estimator-category');
-    if (estSelect && estSelect.value !== category) {
-      estSelect.value = category;
-    }
-
-    updateEstimatorUI();
+    updateModalEstimateUI();
   }
 
   function applyTranslations(lang) {
@@ -126,10 +125,14 @@
     }
 
     document.documentElement.lang = state.lang;
-    document.title = t('meta.title');
+    const pageMetaKey = document.body?.dataset?.pageMeta;
+    const titleKey = pageMetaKey ? `${pageMetaKey}.metaTitle` : 'meta.title';
+    const descKey = pageMetaKey ? `${pageMetaKey}.metaDesc` : 'meta.description';
+
+    document.title = t(titleKey);
     const metaDesc = document.querySelector('meta[name="description"]');
     if (metaDesc) {
-      metaDesc.setAttribute('content', t('meta.description'));
+      metaDesc.setAttribute('content', t(descKey));
     }
 
     document.querySelectorAll('[data-i18n]').forEach((el) => {
@@ -169,7 +172,7 @@
     });
 
     syncContactLinks();
-    updateEstimatorUI();
+    updateModalEstimateUI();
   }
 
   function closeLangDropdown() {
@@ -294,7 +297,7 @@
       lastTrigger = triggerEl;
       if (category) setSelectedCategory(category);
       clearErrors();
-      updateEstimatorUI();
+      updateModalEstimateUI();
 
       if (prefillSample && itemInput) {
         const brandSample = brandKey && BRAND_SAMPLES[brandKey]?.[state.lang];
@@ -378,34 +381,6 @@
     });
 
     return { openModal };
-  }
-
-  function initEstimator(orderModalApi) {
-    const estSelect = document.getElementById('estimator-category');
-    const distBtns = document.querySelectorAll('.segment-btn[data-distance]');
-    const useBtn = document.getElementById('use-estimate-btn');
-
-    estSelect?.addEventListener('change', () => {
-      setSelectedCategory(estSelect.value);
-    });
-
-    distBtns.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        state.distance = btn.dataset.distance;
-        distBtns.forEach((other) => {
-          const active = other === btn;
-          other.classList.toggle('is-active', active);
-          other.setAttribute('aria-pressed', String(active));
-        });
-        updateEstimatorUI();
-      });
-    });
-
-    useBtn?.addEventListener('click', () => {
-      orderModalApi.openModal(state.category, false, useBtn);
-    });
-
-    updateEstimatorUI();
   }
 
   function initFaq() {
@@ -497,8 +472,7 @@
     initHeader();
     initTestimonialsWall();
     initLanguageSwitcher();
-    const orderModalApi = initOrderModal();
-    initEstimator(orderModalApi);
+    initOrderModal();
     initFaq();
     initReveal();
   });

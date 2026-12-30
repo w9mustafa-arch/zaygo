@@ -15,4 +15,14 @@
       <image:title>Coursier ZAYGO à moto livrant une commande à Marrakech la nuit</image:title>
     </image:image>
   </url>
+  <url>
+    <loc>https://w9mustafa-arch.github.io/zaygo/services/mcdonalds.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://w9mustafa-arch.github.io/zaygo/assets/images/services/food.jpg</image:loc>
+      <image:title>Livraison McDonald’s à Marrakech 24h/24 par ZAYGO</image:title>
+    </image:image>
+  </url>
 </urlset>
