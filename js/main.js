@@ -61,7 +61,7 @@
 
   function syncContactLinks() {
     const greetingUrl = buildWhatsAppUrl(t('hero.whatsappGreeting'));
-    ['hero-whatsapp-btn', 'cta-whatsapp-btn', 'footer-whatsapp-link'].forEach((id) => {
+    ['hero-whatsapp-btn', 'cta-whatsapp-btn', 'drawer-whatsapp-btn', 'footer-whatsapp-link'].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.setAttribute('href', greetingUrl);
     });
@@ -165,16 +165,18 @@
     if (toggle && drawer) {
       const setOpen = (open) => {
         drawer.classList.toggle('is-open', open);
+        drawer.setAttribute('aria-hidden', String(!open));
         header?.classList.toggle('is-menu-open', open);
         toggle.setAttribute('aria-expanded', String(open));
         toggle.setAttribute('aria-label', t(open ? 'a11y.closeMenu' : 'a11y.openMenu'));
+        document.body.style.overflow = open ? 'hidden' : '';
       };
 
       toggle.addEventListener('click', () => {
         setOpen(!drawer.classList.contains('is-open'));
       });
 
-      drawer.querySelectorAll('a, button').forEach((item) => {
+      drawer.querySelectorAll('a, button, [data-close-drawer]').forEach((item) => {
         item.addEventListener('click', () => setOpen(false));
       });
 
@@ -182,6 +184,12 @@
         if (e.key === 'Escape' && drawer.classList.contains('is-open')) {
           setOpen(false);
           toggle.focus();
+        }
+      });
+
+      window.addEventListener('resize', () => {
+        if (window.innerWidth > 768 && drawer.classList.contains('is-open')) {
+          setOpen(false);
         }
       });
     }
