@@ -1825,7 +1825,7 @@ section[id] {
   }
 }
 
-@media (max-width: 768px) {
+@media (max-width: 899px) {
   .primary-nav,
   .header-cta {
     display: none;
@@ -1834,6 +1834,9 @@ section[id] {
   .menu-toggle {
     display: inline-flex;
   }
+}
+
+@media (max-width: 768px) {
 
   .section-header {
     margin-bottom: 1.75rem;

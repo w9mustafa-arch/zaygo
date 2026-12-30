@@ -93,7 +93,7 @@
           a3: 'Oui. Nous livrons quotidiennement McDonald’s aux voyageurs séjournant dans les riads de la Médina, les hôtels de Guéliz et Hivernage, ainsi que les villas de la Palmeraie.',
           q4: 'Combien de temps prend une livraison McDonald’s à Marrakech ?',
           a4: 'En moyenne entre 25 et 45 minutes selon l’affluence au restaurant et votre quartier à Marrakech, avec transport en sac isotherme pour préserver la chaleur.',
-          ctaEyebrow: 'Envie d’un McDonald’s maintenant ?',
+          ctaEyebrow: 'Envie d’un McDonald’s maintenant\u00A0?',
           ctaTitle: 'Commandez votre menu en un message WhatsApp.',
           ctaSubtitle: 'Votre coursier part au McDonald’s le plus proche immédiatement et vous livre chaud partout à Marrakech.'
         }
