@@ -48,7 +48,7 @@
     .hero-bg{background:#090b0f url("data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAAAQCgCdASpAACQAPpE8l0klo6IhN/qtULASCWUAvgQ4RSjGYEfDw7iQu2H1RrP/q/0R3TwGILnF20u/Z7knrskE+iS9ImgixDU8BnsA6t4m/7gFQoCMGtvzAAD++jobZ4GAh14j9yR7RmdC/KevPNWBcvgcbf6DfEuu1r1dBg0iTk3LOOfb0tYOQtDwqrV98dG+Wqh4A/Q9dHrfQ4cZTs6/upFK+XdY/yxtPJ6eRPVMKf/FwBuOA/OH1tPv4mf1aaKv4Rpzcfy5b1ZTgxmuXE7cpe23hUGRYhJMB80qQ1ygsSxXCxZEWjP3KPTQeoZ8wdxZsGmvOzyQpYBnpp3G7ArnSFAAAA==") 72% center/cover no-repeat}
     @media (max-width:768px){.hero-bg{background-position:76% 32%}}
   </style>
-  <link rel="stylesheet" href="css/styles.css?v=23">
+  <link rel="stylesheet" href="css/styles.css?v=24">
 
   <!-- Structured Data (Schema.org JSON-LD) -->
   <script type="application/ld+json">
@@ -230,7 +230,7 @@
         <a href="#top" class="nav-link" aria-current="page" data-i18n="nav.home">Accueil</a>
         <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
         <a href="#comment-ca-marche" class="nav-link" data-i18n="nav.howItWorks">Comment ça marche</a>
-        <a href="#tarifs" class="nav-link" data-i18n="nav.pricing">Tarifs</a>
+        <a href="#avis" class="nav-link" data-i18n="nav.reviews">Avis</a>
         <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
       </nav>
 
@@ -324,9 +324,9 @@
             <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
           </svg>
         </a>
-        <a href="#tarifs" class="drawer-link" style="--i: 3">
+        <a href="#avis" class="drawer-link" style="--i: 3">
           <span class="drawer-link-num">04</span>
-          <span class="drawer-link-text" data-i18n="nav.pricing">Tarifs</span>
+          <span class="drawer-link-text" data-i18n="nav.reviews">Avis</span>
           <svg class="drawer-link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
           </svg>
@@ -890,64 +890,111 @@
       </div>
     </section>
 
-    <!-- Fee Estimator -->
-    <section id="tarifs" class="section section--tinted">
+    <!-- Client Testimonials (Nova-style 3-Column Vertical Marquee Wall) -->
+    <section id="avis" class="section section--tinted testimonials-section">
       <div class="container">
-        <div class="section-header reveal">
-          <span class="eyebrow" data-i18n="estimator.eyebrow">Estimation rapide</span>
-          <h2 class="section-title" data-i18n="estimator.title">Estimez vos frais de livraison en un clic</h2>
-          <p class="section-subtitle" data-i18n="estimator.subtitle">Tarification claire selon le type de course et la distance en ville. Aucun frais caché.</p>
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow" data-i18n="reviews.eyebrow">Avis clients</span>
+          <h2 class="section-title" data-i18n="reviews.title">Des avis qui parlent d’eux-mêmes</h2>
+          <p class="section-subtitle" data-i18n="reviews.subtitle">
+            Découvrez pourquoi nos clients à Marrakech font confiance à Zaygo pour leurs repas, courses et urgences, 24h/24.
+          </p>
         </div>
 
-        <div class="estimator-shell reveal">
-          <div class="estimator-controls">
-            <div class="field">
-              <label for="estimator-category" class="field-label" data-i18n="estimator.categoryLabel">Catégorie de service</label>
-              <select id="estimator-category" class="input-control">
-                <option value="food" data-i18n="hero.catFood">Restaurants</option>
-                <option value="pharmacy" data-i18n="hero.catPharmacy">Pharmacie</option>
-                <option value="groceries" data-i18n="hero.catGroceries">Supermarchés</option>
-                <option value="parcels" data-i18n="hero.catParcels">Colis</option>
-                <option value="flowers" data-i18n="hero.catFlowers">Fleurs</option>
-                <option value="custom" data-i18n="hero.catCustom">Sur mesure</option>
-              </select>
-            </div>
+        <div class="testimonials-wall reveal" id="testimonials-wall" role="region" data-i18n-aria="reviews.eyebrow" aria-label="Avis clients">
+          <!-- Column 1 (Primary source for SEO & mobile, cloned for seamless loop) -->
+          <div class="testimonials-col testimonials-col--1">
+            <div class="testimonials-track testimonials-track--base" id="testimonials-track-1">
+              <div class="testimonials-group" data-testimonials-source>
+                <article class="testimonial-card">
+                  <p class="testimonial-quote" data-i18n="reviews.r1Quote">
+                    « Commande McDonald’s passée à 1h du matin sur WhatsApp, livrée en 30 minutes encore bien chaude. Service ultra réactif à Marrakech. »
+                  </p>
+                  <footer class="testimonial-footer">
+                    <span class="testimonial-avatar" aria-hidden="true">SB</span>
+                    <div>
+                      <cite class="testimonial-author">Salma B.</cite>
+                      <span class="testimonial-role" data-i18n="reviews.r1Role">Guéliz • McDonald’s</span>
+                    </div>
+                  </footer>
+                </article>
 
-            <div class="field">
-              <span class="field-label" data-i18n="estimator.distanceLabel">Distance estimée</span>
-              <div class="distance-options" role="group" data-i18n-aria="a11y.distanceGroup" aria-label="Distance estimée">
-                <button type="button" class="segment-btn is-active" data-distance="near" aria-pressed="true" data-i18n="estimator.distNear">Proche (&lt; 3 km)</button>
-                <button type="button" class="segment-btn" data-distance="mid" aria-pressed="false" data-i18n="estimator.distMid">Centre-ville (3–6 km)</button>
-                <button type="button" class="segment-btn" data-distance="far" aria-pressed="false" data-i18n="estimator.distFar">Étendue (6–10 km)</button>
+                <article class="testimonial-card">
+                  <p class="testimonial-quote" data-i18n="reviews.r2Quote">
+                    « Mon fils avait de la fièvre tard le soir. Le coursier est allé à la pharmacie de garde avec mon ordonnance et m’a remis le ticket exact. Un vrai soulagement. »
+                  </p>
+                  <footer class="testimonial-footer">
+                    <span class="testimonial-avatar" aria-hidden="true">YE</span>
+                    <div>
+                      <cite class="testimonial-author">Youssef E.</cite>
+                      <span class="testimonial-role" data-i18n="reviews.r2Role">Hivernage • Pharmacie 24h/24</span>
+                    </div>
+                  </footer>
+                </article>
+
+                <article class="testimonial-card">
+                  <p class="testimonial-quote" data-i18n="reviews.r3Quote">
+                    « J’envoie ma liste de courses chaque semaine. Le livreur m’appelle en cas de rupture pour un produit équivalent et tout arrive soigneusement emballé. »
+                  </p>
+                  <footer class="testimonial-footer">
+                    <span class="testimonial-avatar" aria-hidden="true">KM</span>
+                    <div>
+                      <cite class="testimonial-author">Kenza M.</cite>
+                      <span class="testimonial-role" data-i18n="reviews.r3Role">Palmeraie • Courses Marjane</span>
+                    </div>
+                  </footer>
+                </article>
+
+                <article class="testimonial-card">
+                  <p class="testimonial-quote" data-i18n="reviews.r4Quote">
+                    « Bucket KFC commandé entre amis un dimanche soir : aucun retard, frites encore croustillantes et livreur très poli. Je recommande Zaygo sans hésiter. »
+                  </p>
+                  <footer class="testimonial-footer">
+                    <span class="testimonial-avatar" aria-hidden="true">MR</span>
+                    <div>
+                      <cite class="testimonial-author">Mehdi R.</cite>
+                      <span class="testimonial-role" data-i18n="reviews.r4Role">Majorelle • KFC</span>
+                    </div>
+                  </footer>
+                </article>
+
+                <article class="testimonial-card">
+                  <p class="testimonial-quote" data-i18n="reviews.r5Quote">
+                    « J’avais besoin d’un bouquet de roses en urgence pour un anniversaire. Ils m’ont envoyé une photo avant le départ et la livraison a été parfaite. »
+                  </p>
+                  <footer class="testimonial-footer">
+                    <span class="testimonial-avatar" aria-hidden="true">NT</span>
+                    <div>
+                      <cite class="testimonial-author">Nadia T.</cite>
+                      <span class="testimonial-role" data-i18n="reviews.r5Role">Targa • Fleurs</span>
+                    </div>
+                  </footer>
+                </article>
+
+                <article class="testimonial-card">
+                  <p class="testimonial-quote" data-i18n="reviews.r6Quote">
+                    « Plus besoin de jongler entre plusieurs applications. Un seul message sur WhatsApp pour Pizza Hut et c’est devant la porte en moins de 40 minutes. »
+                  </p>
+                  <footer class="testimonial-footer">
+                    <span class="testimonial-avatar" aria-hidden="true">KA</span>
+                    <div>
+                      <cite class="testimonial-author">Karim A.</cite>
+                      <span class="testimonial-role" data-i18n="reviews.r6Role">Victor Hugo • Pizza Hut</span>
+                    </div>
+                  </footer>
+                </article>
               </div>
             </div>
           </div>
 
-          <div class="estimator-summary" aria-live="polite">
-            <div>
-              <div class="estimate-row">
-                <span class="field-label" data-i18n="estimator.feeLabel">Frais de livraison estimés</span>
-                <span id="estimate-fee-value" class="estimate-price">15 MAD</span>
-              </div>
-              <div class="estimate-meta" style="margin-top: 1rem;">
-                <div class="estimate-meta-line">
-                  <span data-i18n="estimator.etaRow">Temps estimé</span>
-                  <strong id="estimate-eta-value">25 – 40 min</strong>
-                </div>
-                <div class="estimate-meta-line">
-                  <span data-i18n="estimator.receiptRow">Prix des articles</span>
-                  <strong data-i18n="estimator.receiptVal">Selon ticket réel</strong>
-                </div>
-                <div class="estimate-meta-line">
-                  <span data-i18n="estimator.paymentRow">Paiement</span>
-                  <strong data-i18n="estimator.paymentVal">À la livraison (espèces / virement)</strong>
-                </div>
-              </div>
-            </div>
+          <!-- Column 2 (Tablet + Desktop staggered vertical scroll) -->
+          <div class="testimonials-col testimonials-col--2" aria-hidden="true">
+            <div class="testimonials-track testimonials-track--slow" id="testimonials-track-2"></div>
+          </div>
 
-            <button type="button" id="use-estimate-btn" class="btn btn--primary btn--full" data-i18n="estimator.useEstimateBtn">
-              Utiliser cette estimation
-            </button>
+          <!-- Column 3 (Desktop staggered vertical scroll) -->
+          <div class="testimonials-col testimonials-col--3" aria-hidden="true">
+            <div class="testimonials-track testimonials-track--fast" id="testimonials-track-3"></div>
           </div>
         </div>
       </div>
@@ -1079,7 +1126,7 @@
           <ul class="footer-links">
             <li><a href="#top" data-i18n="nav.home">Accueil</a></li>
             <li><a href="#comment-ca-marche" data-i18n="nav.howItWorks">Comment ça marche</a></li>
-            <li><a href="#tarifs" data-i18n="nav.pricing">Tarifs</a></li>
+            <li><a href="#avis" data-i18n="nav.reviews">Avis</a></li>
             <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
           </ul>
         </div>
@@ -1180,7 +1227,7 @@
     </div>
   </div>
 
-  <script src="js/i18n.js?v=17" defer></script>
-  <script src="js/main.js?v=14" defer></script>
+  <script src="js/i18n.js?v=18" defer></script>
+  <script src="js/main.js?v=15" defer></script>
 </body>
 </html>

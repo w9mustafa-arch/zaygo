@@ -25,6 +25,7 @@ window.ZAYGO_I18N = {
       services: 'Services',
       howItWorks: 'Comment ça marche',
       pricing: 'Tarifs',
+      reviews: 'Avis',
       faq: 'FAQ',
       orderNow: 'Commander',
       whatsappBtn: 'WhatsApp'
@@ -131,22 +132,29 @@ window.ZAYGO_I18N = {
       s3Title: 'Livré à votre porte',
       s3Desc: 'Recevez votre commande directement à votre adresse en ~45 min et payez simplement à la livraison, en toute transparence.'
     },
-    estimator: {
-      eyebrow: 'Estimation rapide',
-      title: 'Estimez vos frais de livraison en un clic',
-      subtitle: 'Tarification claire selon le type de course et la distance à Marrakech. Aucun frais caché.',
-      categoryLabel: 'Catégorie de service',
-      distanceLabel: 'Distance estimée',
-      distNear: 'Proche (< 3 km)',
-      distMid: 'Centre-ville (3–6 km)',
-      distFar: 'Étendue (6–10 km)',
-      feeLabel: 'Frais de livraison estimés',
-      etaRow: 'Temps estimé',
-      receiptRow: 'Prix des articles',
-      receiptVal: 'Selon ticket réel',
-      paymentRow: 'Paiement',
-      paymentVal: 'À la livraison (espèces / virement)',
-      useEstimateBtn: 'Utiliser cette estimation'
+    reviews: {
+      eyebrow: 'Avis clients',
+      title: 'Des avis qui parlent d’eux-mêmes',
+      subtitle:
+        'Découvrez pourquoi nos clients à Marrakech font confiance à Zaygo pour leurs repas, courses et urgences, 24h/24.',
+      r1Quote:
+        '« Commande McDonald’s passée à 1h du matin sur WhatsApp, livrée en 30 minutes encore bien chaude. Service ultra réactif à Marrakech. »',
+      r1Role: 'Guéliz • McDonald’s',
+      r2Quote:
+        '« Mon fils avait de la fièvre tard le soir. Le coursier est allé à la pharmacie de garde avec mon ordonnance et m’a remis le ticket exact. Un vrai soulagement. »',
+      r2Role: 'Hivernage • Pharmacie 24h/24',
+      r3Quote:
+        '« J’envoie ma liste de courses chaque semaine. Le livreur m’appelle en cas de rupture pour un produit équivalent et tout arrive soigneusement emballé. »',
+      r3Role: 'Palmeraie • Courses Marjane',
+      r4Quote:
+        '« Bucket KFC commandé entre amis un dimanche soir : aucun retard, frites encore croustillantes et livreur très poli. Je recommande Zaygo sans hésiter. »',
+      r4Role: 'Majorelle • KFC',
+      r5Quote:
+        '« J’avais besoin d’un bouquet de roses en urgence pour un anniversaire. Ils m’ont envoyé une photo avant le départ et la livraison a été parfaite. »',
+      r5Role: 'Targa • Fleurs',
+      r6Quote:
+        '« Plus besoin de jongler entre plusieurs applications. Un seul message sur WhatsApp pour Pizza Hut et c’est devant la porte en moins de 40 minutes. »',
+      r6Role: 'Victor Hugo • Pizza Hut'
     },
     faq: {
       eyebrow: 'Questions fréquentes',
@@ -206,6 +214,7 @@ window.ZAYGO_I18N = {
       services: 'Services',
       howItWorks: 'How it works',
       pricing: 'Pricing',
+      reviews: 'Reviews',
       faq: 'FAQ',
       orderNow: 'Order now',
       whatsappBtn: 'WhatsApp'
@@ -312,22 +321,29 @@ window.ZAYGO_I18N = {
       s3Title: 'Delivered to your address',
       s3Desc: 'Receive your order at your door in ~45 min and settle the exact receipt amount plus delivery fee right upon handoff.'
     },
-    estimator: {
-      eyebrow: 'Quick estimate',
-      title: 'Estimate your delivery fee instantly',
-      subtitle: 'Transparent pricing by service type and distance in Marrakech. Zero hidden markups.',
-      categoryLabel: 'Service category',
-      distanceLabel: 'Estimated distance',
-      distNear: 'Nearby (< 3 km)',
-      distMid: 'Mid-city (3–6 km)',
-      distFar: 'Extended (6–10 km)',
-      feeLabel: 'Estimated delivery fee',
-      etaRow: 'Estimated time',
-      receiptRow: 'Item cost',
-      receiptVal: 'Exact store receipt',
-      paymentRow: 'Payment',
-      paymentVal: 'On delivery (cash / transfer)',
-      useEstimateBtn: 'Use this estimate'
+    reviews: {
+      eyebrow: 'Client reviews',
+      title: 'Reviews that speak for themselves',
+      subtitle:
+        'See why customers across Marrakech trust Zaygo for hot meals, groceries, and urgent errands, 24/7.',
+      r1Quote:
+        '“Ordered McDonald’s at 1 AM on WhatsApp — arrived piping hot in 30 minutes. Super responsive delivery in Marrakech.”',
+      r1Role: 'Guéliz • McDonald’s',
+      r2Quote:
+        '“My son had a fever late at night. The courier went to the on-duty pharmacy with my prescription and brought the exact receipt. Huge relief.”',
+      r2Role: 'Hivernage • 24/7 Pharmacy',
+      r3Quote:
+        '“I send my grocery list every week. The courier calls if anything is out of stock to suggest a swap, and everything arrives neatly packed.”',
+      r3Role: 'Palmeraie • Marjane Groceries',
+      r4Quote:
+        '“Ordered a KFC bucket with friends on Sunday night — right on time, crispy fries, and a super polite courier. Highly recommend Zaygo.”',
+      r4Role: 'Majorelle • KFC',
+      r5Quote:
+        '“Needed a last-minute bouquet of roses for a birthday. They sent a photo before pickup and delivered it right on time.”',
+      r5Role: 'Targa • Flowers',
+      r6Quote:
+        '“No more juggling multiple apps. One quick WhatsApp message for Pizza Hut and it’s at my door in under 40 minutes.”',
+      r6Role: 'Victor Hugo • Pizza Hut'
     },
     faq: {
       eyebrow: 'Frequently asked questions',

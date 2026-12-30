@@ -452,8 +452,50 @@
     targets.forEach((el) => observer.observe(el));
   }
 
+  function initTestimonialsWall() {
+    const source = document.querySelector('[data-testimonials-source]');
+    const track1 = document.getElementById('testimonials-track-1');
+    const track2 = document.getElementById('testimonials-track-2');
+    const track3 = document.getElementById('testimonials-track-3');
+    if (!source || !track1) return;
+
+    const cards = Array.from(source.children);
+    if (!cards.length) return;
+
+    const buildGroup = (orderedCards, hidden) => {
+      const group = document.createElement('div');
+      group.className = 'testimonials-group';
+      if (hidden) group.setAttribute('aria-hidden', 'true');
+      orderedCards.forEach((card) => group.appendChild(card.cloneNode(true)));
+      return group;
+    };
+
+    const rotate = (arr, shift) => {
+      const n = arr.length;
+      const offset = ((shift % n) + n) % n;
+      return [...arr.slice(offset), ...arr.slice(0, offset)];
+    };
+
+    // Seamless duplicate for Column 1
+    track1.appendChild(buildGroup(cards, true));
+
+    // Staggered seamless loops for Columns 2 & 3
+    if (track2) {
+      const col2Cards = rotate(cards, 2);
+      track2.appendChild(buildGroup(col2Cards, true));
+      track2.appendChild(buildGroup(col2Cards, true));
+    }
+
+    if (track3) {
+      const col3Cards = rotate(cards, 4);
+      track3.appendChild(buildGroup(col3Cards, true));
+      track3.appendChild(buildGroup(col3Cards, true));
+    }
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
     initHeader();
+    initTestimonialsWall();
     initLanguageSwitcher();
     const orderModalApi = initOrderModal();
     initEstimator(orderModalApi);
