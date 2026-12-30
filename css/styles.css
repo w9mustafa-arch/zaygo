@@ -594,6 +594,8 @@ section[id] {
 .hero-metric {
   display: flex;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
   gap: 0.25rem;
 }
 
@@ -1366,10 +1368,9 @@ section[id] {
 
 @media (max-width: 640px) {
   .hero-metrics {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: 0.75rem;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
   }
 
   .hero-metric--hide-sm {
