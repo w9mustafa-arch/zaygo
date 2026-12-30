@@ -68,9 +68,9 @@ window.ZAYGO_I18N = {
     },
     services: {
       eyebrow: 'Livraison Marrakech • 24h/24',
-      title: 'Votre livraison à Marrakech, de vos enseignes préférées jusqu’à votre porte',
+      title: 'Votre livraison à Marrakech, en un message',
       subtitle:
-        'Fast-food chaud, courses du quotidien, pharmacie de garde ou bouquet de dernière minute : un coursier dédié achète votre commande sur place et vous la livre en moins de 45 minutes.',
+        'Fast-food chaud, courses, pharmacie de garde ou fleurs : un coursier achète sur place et vous livre en moins de 45 min.',
       orderAction: 'Commander ici',
       whatsappBtn: 'Commander sur WhatsApp',
       voirTitle: 'Voir',
@@ -249,9 +249,9 @@ window.ZAYGO_I18N = {
     },
     services: {
       eyebrow: 'Marrakech Delivery • 24/7',
-      title: 'Marrakech delivery, from your favorite spots straight to your door',
+      title: 'Marrakech delivery, just one message away',
       subtitle:
-        'Hot fast food, daily groceries, on-duty pharmacy runs, or last-minute bouquets — a dedicated courier buys your order in person and delivers it in under 45 minutes.',
+        'Hot fast food, groceries, on-duty pharmacy, or flowers — a courier buys in person and delivers in under 45 min.',
       orderAction: 'Order this',
       whatsappBtn: 'Order on WhatsApp',
       voirTitle: 'View',
