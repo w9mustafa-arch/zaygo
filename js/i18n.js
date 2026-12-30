@@ -123,14 +123,17 @@ window.ZAYGO_I18N = {
     },
     steps: {
       eyebrow: 'Comment ça marche',
-      title: 'Commandé en 3 étapes simples',
-      subtitle: 'Un parcours rapide conçu pour aller droit au but, sans friction.',
-      s1Title: 'Décrivez votre besoin',
-      s1Desc: 'Choisissez la catégorie (restaurant, pharmacie, supermarché, colis, fleurs ou sur mesure), notez vos articles et indiquez votre adresse.',
-      s2Title: 'Votre coursier achète pour vous',
-      s2Desc: 'Un livreur Zaygo se rend au point d’achat choisi, règle votre commande sur place et récupère le ticket de caisse officiel.',
-      s3Title: 'Livré à votre porte',
-      s3Desc: 'Recevez votre commande directement à votre adresse en ~45 min et payez simplement à la livraison, en toute transparence.'
+      title: 'Commandez en 3 étapes simples',
+      subtitle: 'Choisissez votre produit et envoyez-nous votre commande sur WhatsApp — on s’occupe du reste.',
+      s1Title: 'Choisissez et envoyez sur WhatsApp',
+      s1Desc:
+        'Choisissez le produit ou l’enseigne souhaitée (McDonald’s, KFC, Pizza Hut, courses, pharmacie ou fleurs) et envoyez-nous votre commande sur WhatsApp avec votre adresse.',
+      s2Title: 'Votre coursier achète sur place',
+      s2Desc:
+        'Un livreur Zaygo se rend immédiatement sur place, règle votre commande et récupère le ticket de caisse officiel.',
+      s3Title: 'Livré chez vous en moins de 45 min',
+      s3Desc:
+        'Recevez votre commande directement à votre adresse partout à Marrakech et payez simplement à la livraison, en toute transparence.'
     },
     reviews: {
       eyebrow: 'Avis clients',
@@ -308,14 +311,17 @@ window.ZAYGO_I18N = {
     },
     steps: {
       eyebrow: 'How it works',
-      title: 'From request to doorstep in 3 steps',
-      subtitle: 'A direct, friction-free flow built to save your time.',
-      s1Title: 'Describe your order',
-      s1Desc: 'Pick a category (restaurant, pharmacy, supermarket, parcel, flowers, or custom errand), list what you need, and enter your address.',
-      s2Title: 'Your courier shops for you',
-      s2Desc: 'A Zaygo courier goes to your chosen store or restaurant, purchases your items on site, and keeps the official receipt.',
-      s3Title: 'Delivered to your address',
-      s3Desc: 'Receive your order at your door in ~45 min and settle the exact receipt amount plus delivery fee right upon handoff.'
+      title: 'Order in 3 simple steps',
+      subtitle: 'Pick what you want and message us on WhatsApp — we take care of the rest.',
+      s1Title: 'Pick your product & message us on WhatsApp',
+      s1Desc:
+        'Choose your favorite product or brand (McDonald’s, KFC, Pizza Hut, groceries, pharmacy, or flowers) and send your order and address directly on WhatsApp.',
+      s2Title: 'Your courier buys it in person',
+      s2Desc:
+        'A Zaygo courier heads straight to the store or restaurant, purchases your items on site, and keeps the official receipt.',
+      s3Title: 'Delivered to your door in under 45 min',
+      s3Desc:
+        'Receive your order right at your door anywhere in Marrakech and pay transparently upon delivery.'
     },
     reviews: {
       eyebrow: 'Client reviews',
