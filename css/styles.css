@@ -575,84 +575,47 @@ section[id] {
   gap: 0.75rem;
 }
 
-/* ZAYGO Dark-Glass Bento Hero Stat Tiles (24h/24, 45min, 7+, 100%) */
+/* Minimalist Hero Key Metrics (clean typographic strip with subtle top hairline) */
 .hero-metrics-wrap {
   width: 100%;
   position: relative;
   z-index: 1;
-  padding-bottom: clamp(1.5rem, 3vw, 2.5rem);
+  padding-bottom: clamp(1.75rem, 3.5vw, 2.75rem);
 }
 
 .hero-metrics {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0.85rem;
+  gap: 1.5rem 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
 .hero-metric {
-  padding: 1.1rem 1.2rem;
   display: flex;
   flex-direction: column;
-  gap: 0.45rem;
-  border-radius: 16px;
-  background: linear-gradient(180deg, rgba(22, 27, 38, 0.78) 0%, rgba(12, 15, 22, 0.86) 100%);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border: 1px solid rgba(255, 255, 255, 0.09);
-  box-shadow: 0 14px 32px -18px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.07);
-  transition:
-    transform var(--dur-base) var(--ease-out),
-    border-color var(--dur-base) var(--ease-out),
-    background-color var(--dur-base) var(--ease-out);
-}
-
-.hero-metric:hover {
-  transform: translateY(-2px);
-  border-color: rgba(255, 255, 255, 0.16);
-}
-
-.hero-metric-head {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
+  gap: 0.25rem;
 }
 
 .hero-metric-value {
   font-family: var(--font-heading);
-  font-size: clamp(1.45rem, 2.3vw, 1.85rem);
+  font-size: clamp(1.55rem, 2.5vw, 2.05rem);
   font-weight: 700;
   color: var(--text-primary);
   letter-spacing: -0.03em;
-  line-height: 1.05;
+  line-height: 1.1;
   font-variant-numeric: tabular-nums;
-  white-space: nowrap;
 }
 
 .hero-metric-unit {
   color: var(--accent);
-  font-weight: 700;
-}
-
-.hero-metric-icon {
-  width: 32px;
-  height: 32px;
-  border-radius: 10px;
-  background: rgba(255, 98, 31, 0.12);
-  color: var(--accent);
-  display: grid;
-  place-items: center;
-  flex-shrink: 0;
 }
 
 .hero-metric-label {
   font-size: 0.88rem;
-  font-weight: 500;
-  color: #b8c2d3;
-  line-height: 1.3;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  font-weight: 400;
+  color: var(--text-secondary);
+  line-height: 1.35;
 }
 
 /* Shared Form Controls & Category Chips (Estimator & Order Modal) */
@@ -1301,7 +1264,7 @@ section[id] {
 
   .hero-metrics {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.75rem;
+    gap: 1.25rem 1.5rem;
   }
 
   .services-grid {
@@ -1371,36 +1334,20 @@ section[id] {
   }
 
   .hero-metrics-wrap {
-    padding-bottom: 1.5rem;
+    padding-bottom: 1.75rem;
   }
 
   .hero-metrics {
-    gap: 0.6rem;
-  }
-
-  .hero-metric {
-    padding: 0.9rem 0.95rem;
-    gap: 0.35rem;
-    border-radius: 14px;
+    padding-top: 1.35rem;
+    gap: 1.15rem 1.25rem;
   }
 
   .hero-metric-value {
-    font-size: 1.32rem;
-  }
-
-  .hero-metric-icon {
-    width: 28px;
-    height: 28px;
-    border-radius: 8px;
-  }
-
-  .hero-metric-icon svg {
-    width: 14px;
-    height: 14px;
+    font-size: 1.5rem;
   }
 
   .hero-metric-label {
-    font-size: 0.82rem;
+    font-size: 0.84rem;
   }
 
   .services-grid {
