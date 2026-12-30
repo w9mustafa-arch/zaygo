@@ -66,6 +66,22 @@
       if (el) el.setAttribute('href', greetingUrl);
     });
 
+    const serviceTitleKeys = {
+      food: 'services.foodTitle',
+      groceries: 'services.groceriesTitle',
+      pharmacy: 'services.pharmacyTitle',
+      parcels: 'services.parcelsTitle',
+      flowers: 'services.flowersTitle',
+      custom: 'services.customTitle'
+    };
+
+    document.querySelectorAll('[data-service-whatsapp]').forEach((link) => {
+      const slug = link.getAttribute('data-service-whatsapp');
+      const titleKey = serviceTitleKeys[slug];
+      const msg = titleKey ? `${t('services.waPrefix')} ${t(titleKey)}.` : t('hero.whatsappGreeting');
+      link.setAttribute('href', buildWhatsAppUrl(msg));
+    });
+
     const footerWa = document.getElementById('footer-whatsapp-link');
     if (footerWa) footerWa.textContent = `WhatsApp : ${ZAYGO_CONTACT.whatsappDisplay}`;
   }
