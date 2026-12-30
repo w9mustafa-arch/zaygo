@@ -202,6 +202,19 @@ p {
   justify-self: end;
 }
 
+.section-header--left {
+  max-width: 680px;
+  text-align: left;
+}
+
+.section-header--left .section-title {
+  margin-bottom: 0.65rem;
+}
+
+.section-header--left .section-subtitle {
+  max-width: 56ch;
+}
+
 .section-header--center {
   max-width: 660px;
   margin-inline: auto;
