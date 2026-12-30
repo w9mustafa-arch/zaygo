@@ -67,12 +67,12 @@
     });
 
     const serviceTitleKeys = {
-      food: 'services.foodTitle',
+      mcdonalds: 'services.mcdonaldsTitle',
+      kfc: 'services.kfcTitle',
+      pizzahut: 'services.pizzahutTitle',
       groceries: 'services.groceriesTitle',
       pharmacy: 'services.pharmacyTitle',
-      parcels: 'services.parcelsTitle',
-      flowers: 'services.flowersTitle',
-      custom: 'services.customTitle'
+      flowers: 'services.flowersTitle'
     };
 
     document.querySelectorAll('[data-service-whatsapp]').forEach((link) => {
@@ -283,16 +283,25 @@
       if (addressError) addressError.textContent = '';
     };
 
-    const openModal = (category, prefillSample = false, triggerEl = null) => {
+    const BRAND_SAMPLES = {
+      mcdonalds: { fr: 'Menu Big Mac — McDonald’s', en: 'Big Mac Meal — McDonald’s' },
+      kfc: { fr: 'Bucket Tenders — KFC', en: 'Tenders Bucket — KFC' },
+      pizzahut: { fr: 'Pizza Pan — Pizza Hut', en: 'Pan Pizza — Pizza Hut' }
+    };
+
+    const openModal = (category, prefillSample = false, triggerEl = null, brandKey = null) => {
       if (!modal) return;
       lastTrigger = triggerEl;
       if (category) setSelectedCategory(category);
       clearErrors();
       updateEstimatorUI();
 
-      if (prefillSample && itemInput && !itemInput.value.trim()) {
-        const sample = PRICING[state.category]?.sample[state.lang];
-        if (sample) itemInput.value = sample;
+      if (prefillSample && itemInput) {
+        const brandSample = brandKey && BRAND_SAMPLES[brandKey]?.[state.lang];
+        const sample = brandSample || PRICING[state.category]?.sample[state.lang];
+        if (sample && (!itemInput.value.trim() || brandSample)) {
+          itemInput.value = sample;
+        }
       }
 
       modal.hidden = false;
@@ -314,7 +323,8 @@
     document.querySelectorAll('[data-select-service]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const cat = btn.getAttribute('data-select-service');
-        openModal(cat, true, btn);
+        const brand = btn.getAttribute('data-prefill-brand');
+        openModal(cat, true, btn, brand);
       });
     });
 
