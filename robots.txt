@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://w9mustafa-arch.github.io/zaygo/sitemap.xml
