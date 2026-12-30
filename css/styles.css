@@ -1408,6 +1408,14 @@ section[id] {
   border-color: var(--border-strong);
 }
 
+.testimonial-stars {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  color: #f5b82e;
+  margin-bottom: 0.85rem;
+}
+
 .testimonial-quote {
   font-size: 0.94rem;
   line-height: 1.65;

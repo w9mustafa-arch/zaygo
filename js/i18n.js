@@ -137,24 +137,20 @@ window.ZAYGO_I18N = {
       title: 'Des avis qui parlent d’eux-mêmes',
       subtitle:
         'Découvrez pourquoi nos clients à Marrakech font confiance à Zaygo pour leurs repas, courses et urgences, 24h/24.',
+      googleLabel: 'Avis Google',
+      localGuideLabel: 'Local Guide • Avis Google',
       r1Quote:
-        '« Commande McDonald’s passée à 1h du matin sur WhatsApp, livrée en 30 minutes encore bien chaude. Service ultra réactif à Marrakech. »',
-      r1Role: 'Guéliz • McDonald’s',
+        '« Très bon service à Marrakech. Très rapide… service professionnel et de confiance. Je recommande vivement. »',
       r2Quote:
-        '« Mon fils avait de la fièvre tard le soir. Le coursier est allé à la pharmacie de garde avec mon ordonnance et m’a remis le ticket exact. Un vrai soulagement. »',
-      r2Role: 'Hivernage • Pharmacie 24h/24',
+        '« Le service est toujours à la hauteur, des livreurs respectueux et très professionnels. Ils veillent même sur la qualité du produit en cours de livraison, je ne les changerai jamais. »',
       r3Quote:
-        '« J’envoie ma liste de courses chaque semaine. Le livreur m’appelle en cas de rupture pour un produit équivalent et tout arrive soigneusement emballé. »',
-      r3Role: 'Palmeraie • Courses Marjane',
+        '« Très bon service, sérieux, ponctuel et réactif. Je le recommande. »',
       r4Quote:
-        '« Bucket KFC commandé entre amis un dimanche soir : aucun retard, frites encore croustillantes et livreur très poli. Je recommande Zaygo sans hésiter. »',
-      r4Role: 'Majorelle • KFC',
+        '« C’est très utile, engagement facile, livraison rapide et très bon service. »',
       r5Quote:
-        '« J’avais besoin d’un bouquet de roses en urgence pour un anniversaire. Ils m’ont envoyé une photo avant le départ et la livraison a été parfaite. »',
-      r5Role: 'Targa • Fleurs',
+        '« Le service était très bon. La nourriture est arrivée à l’heure et tout était parfait. Merci ! »',
       r6Quote:
-        '« Plus besoin de jongler entre plusieurs applications. Un seul message sur WhatsApp pour Pizza Hut et c’est devant la porte en moins de 40 minutes. »',
-      r6Role: 'Victor Hugo • Pizza Hut'
+        '« Je suis très satisfaite du service. Réponse rapide et arrivée en quelques minutes. »'
     },
     faq: {
       eyebrow: 'Questions fréquentes',
@@ -326,24 +322,20 @@ window.ZAYGO_I18N = {
       title: 'Reviews that speak for themselves',
       subtitle:
         'See why customers across Marrakech trust Zaygo for hot meals, groceries, and urgent errands, 24/7.',
+      googleLabel: 'Google Review',
+      localGuideLabel: 'Local Guide • Google Review',
       r1Quote:
-        '“Ordered McDonald’s at 1 AM on WhatsApp — arrived piping hot in 30 minutes. Super responsive delivery in Marrakech.”',
-      r1Role: 'Guéliz • McDonald’s',
+        '“Very good service in Marrakech. Very fast… professional and trustworthy service. I highly recommend it.”',
       r2Quote:
-        '“My son had a fever late at night. The courier went to the on-duty pharmacy with my prescription and brought the exact receipt. Huge relief.”',
-      r2Role: 'Hivernage • 24/7 Pharmacy',
+        '“The service always lives up to expectations — respectful and very professional couriers. They even check product quality during delivery; I would never switch.”',
       r3Quote:
-        '“I send my grocery list every week. The courier calls if anything is out of stock to suggest a swap, and everything arrives neatly packed.”',
-      r3Role: 'Palmeraie • Marjane Groceries',
+        '“Very good service — reliable, punctual, and responsive. I recommend it.”',
       r4Quote:
-        '“Ordered a KFC bucket with friends on Sunday night — right on time, crispy fries, and a super polite courier. Highly recommend Zaygo.”',
-      r4Role: 'Majorelle • KFC',
+        '“Very useful, easy to arrange, fast delivery, and very good service.”',
       r5Quote:
-        '“Needed a last-minute bouquet of roses for a birthday. They sent a photo before pickup and delivered it right on time.”',
-      r5Role: 'Targa • Flowers',
+        '“The service was very good. The food arrived on time and everything was perfect. Thank you!”',
       r6Quote:
-        '“No more juggling multiple apps. One quick WhatsApp message for Pizza Hut and it’s at my door in under 40 minutes.”',
-      r6Role: 'Victor Hugo • Pizza Hut'
+        '“I’m very pleased with the service. Responds quickly and arrives within minutes.”'
     },
     faq: {
       eyebrow: 'Frequently asked questions',
