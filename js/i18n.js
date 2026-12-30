@@ -51,14 +51,18 @@ window.ZAYGO_I18N = {
       heroImgAlt: 'Coursier Zaygo à moto livrant une commande à Marrakech la nuit'
     },
     proof: {
-      stat1Val: '24h/24',
-      stat1Label: 'Disponible jour et nuit',
-      stat2Val: '45 min',
-      stat2Label: 'Livraison rapide',
-      stat3Val: '6+',
-      stat3Label: 'Services à votre disposition',
-      stat4Val: 'Marrakech',
-      stat4Label: 'Votre ville, notre zone de livraison'
+      stat1Num: '24h',
+      stat1Unit: '/24',
+      stat1Label: 'Disponible',
+      stat2Num: '45',
+      stat2Unit: 'min',
+      stat2Label: 'Délai livraison',
+      stat3Num: '7',
+      stat3Unit: '+',
+      stat3Label: 'Services',
+      stat4Num: '100',
+      stat4Unit: '%',
+      stat4Label: 'Marrakech'
     },
     services: {
       eyebrow: 'Nos services',
@@ -237,14 +241,18 @@ window.ZAYGO_I18N = {
       heroImgAlt: 'Zaygo delivery courier riding a matte-black scooter through Marrakech at night'
     },
     proof: {
-      stat1Val: '24/7',
-      stat1Label: 'Available day and night',
-      stat2Val: '45 min',
-      stat2Label: 'Fast delivery',
-      stat3Val: '6+',
-      stat3Label: 'Services at your disposal',
-      stat4Val: 'Marrakech',
-      stat4Label: 'Your city, our delivery zone'
+      stat1Num: '24',
+      stat1Unit: '/7',
+      stat1Label: 'Available',
+      stat2Num: '45',
+      stat2Unit: 'min',
+      stat2Label: 'Delivery time',
+      stat3Num: '7',
+      stat3Unit: '+',
+      stat3Label: 'Services',
+      stat4Num: '100',
+      stat4Unit: '%',
+      stat4Label: 'Marrakech'
     },
     services: {
       eyebrow: 'Our services',

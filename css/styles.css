@@ -575,59 +575,84 @@ section[id] {
   gap: 0.75rem;
 }
 
-/* Full-Bleed Backgroundless Hero Stats (Nova-style centered stats + floating crosshair dividers) */
+/* ZAYGO Dark-Glass Bento Hero Stat Tiles (24h/24, 45min, 7+, 100%) */
 .hero-metrics-wrap {
   width: 100%;
   position: relative;
   z-index: 1;
+  padding-bottom: clamp(1.5rem, 3vw, 2.5rem);
 }
 
 .hero-metrics {
-  width: 100%;
-  max-width: var(--container-max);
-  margin-inline: auto;
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  padding: clamp(1.5rem, 2.8vw, 2.25rem) clamp(1rem, 3vw, 1.5rem) clamp(2rem, 3.5vw, 2.75rem);
-  background: transparent;
-  border: 0;
-  border-radius: 0;
+  gap: 0.85rem;
 }
 
 .hero-metric {
-  padding: 0.5rem clamp(0.75rem, 2.5vw, 2rem);
+  padding: 1.1rem 1.2rem;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: flex-start;
-  text-align: center;
-  gap: 0.65rem;
-  position: relative;
+  gap: 0.45rem;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(22, 27, 38, 0.78) 0%, rgba(12, 15, 22, 0.86) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  box-shadow: 0 14px 32px -18px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.07);
+  transition:
+    transform var(--dur-base) var(--ease-out),
+    border-color var(--dur-base) var(--ease-out),
+    background-color var(--dur-base) var(--ease-out);
 }
 
-.hero-metric + .hero-metric::before {
-  content: "";
-  position: absolute;
-  inset-block: 22%;
-  left: 0;
-  width: 1px;
-  background-color: rgba(245, 247, 250, 0.35);
+.hero-metric:hover {
+  transform: translateY(-2px);
+  border-color: rgba(255, 255, 255, 0.16);
+}
+
+.hero-metric-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
 }
 
 .hero-metric-value {
   font-family: var(--font-heading);
-  font-size: clamp(2rem, 3.5vw, 2.95rem);
+  font-size: clamp(1.45rem, 2.3vw, 1.85rem);
   font-weight: 700;
-  color: var(--accent);
-  letter-spacing: -0.04em;
+  color: var(--text-primary);
+  letter-spacing: -0.03em;
   line-height: 1.05;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.hero-metric-unit {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.hero-metric-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 10px;
+  background: rgba(255, 98, 31, 0.12);
+  color: var(--accent);
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
 }
 
 .hero-metric-label {
-  font-size: clamp(0.92rem, 1.15vw, 1.04rem);
-  color: #f5f7fa;
-  line-height: 1.45;
-  max-width: 19ch;
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: #b8c2d3;
+  line-height: 1.3;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
 }
 
 /* Shared Form Controls & Category Chips (Estimator & Order Modal) */
@@ -1276,35 +1301,7 @@ section[id] {
 
   .hero-metrics {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    padding: 1.5rem 1rem 2rem;
-  }
-
-  .hero-metric {
-    padding: 1.35rem 1rem;
-    gap: 0.65rem;
-  }
-
-  .hero-metric:nth-child(odd)::before {
-    display: none;
-  }
-
-  .hero-metric:nth-child(even)::before {
-    content: "";
-    position: absolute;
-    inset-block: 0.85rem;
-    left: 0;
-    width: 1px;
-    background-color: rgba(245, 247, 250, 0.35);
-  }
-
-  .hero-metric:nth-child(-n + 2)::after {
-    content: "";
-    position: absolute;
-    left: 0.85rem;
-    right: 0.85rem;
-    bottom: 0;
-    height: 1px;
-    background-color: rgba(245, 247, 250, 0.35);
+    gap: 0.75rem;
   }
 
   .services-grid {
@@ -1333,7 +1330,7 @@ section[id] {
   .hero {
     min-height: 100svh;
     padding-top: 6.5rem;
-    padding-bottom: 1.25rem;
+    padding-bottom: 0;
   }
 
   .hero-bg img {
@@ -1373,21 +1370,37 @@ section[id] {
     font-size: 0.95rem;
   }
 
+  .hero-metrics-wrap {
+    padding-bottom: 1.5rem;
+  }
+
   .hero-metrics {
-    padding: 1.25rem 0.75rem 1.5rem;
+    gap: 0.6rem;
   }
 
   .hero-metric {
-    padding: 1.25rem 0.75rem;
-    gap: 0.55rem;
+    padding: 0.9rem 0.95rem;
+    gap: 0.35rem;
+    border-radius: 14px;
   }
 
   .hero-metric-value {
-    font-size: clamp(1.68rem, 6.8vw, 2.2rem);
+    font-size: 1.32rem;
+  }
+
+  .hero-metric-icon {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+  }
+
+  .hero-metric-icon svg {
+    width: 14px;
+    height: 14px;
   }
 
   .hero-metric-label {
-    font-size: 0.92rem;
+    font-size: 0.82rem;
   }
 
   .services-grid {
