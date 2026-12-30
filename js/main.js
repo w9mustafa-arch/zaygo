@@ -61,7 +61,7 @@
 
   function syncContactLinks() {
     const greetingUrl = buildWhatsAppUrl(t('hero.whatsappGreeting'));
-    ['hero-whatsapp-btn', 'cta-whatsapp-btn', 'drawer-whatsapp-btn', 'footer-whatsapp-link'].forEach((id) => {
+    ['header-whatsapp-cta', 'hero-whatsapp-btn', 'cta-whatsapp-btn', 'drawer-whatsapp-btn', 'footer-whatsapp-link'].forEach((id) => {
       const el = document.getElementById(id);
       if (el) el.setAttribute('href', greetingUrl);
     });

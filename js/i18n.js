@@ -26,7 +26,8 @@ window.ZAYGO_I18N = {
       howItWorks: 'Comment ça marche',
       pricing: 'Tarifs',
       faq: 'FAQ',
-      orderNow: 'Commander'
+      orderNow: 'Commander',
+      whatsappBtn: 'WhatsApp'
     },
     hero: {
       kicker: 'Marrakech • Livraison 24h/24',
@@ -216,7 +217,8 @@ window.ZAYGO_I18N = {
       howItWorks: 'How it works',
       pricing: 'Pricing',
       faq: 'FAQ',
-      orderNow: 'Order now'
+      orderNow: 'Order now',
+      whatsappBtn: 'WhatsApp'
     },
     hero: {
       kicker: 'Marrakech • 24/7 Delivery',
