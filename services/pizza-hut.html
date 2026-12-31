@@ -45,7 +45,7 @@
     html,body{background-color:#090b0f;color:#f5f7fa}
   </style>
   <link rel="stylesheet" href="../css/styles.css?v=28">
-  <link rel="stylesheet" href="../css/service-page.css?v=5">
+  <link rel="stylesheet" href="../css/service-page.css?v=7">
 
   <!-- Structured Data (BreadcrumbList + Service + FAQPage) -->
   <script type="application/ld+json">
@@ -293,8 +293,24 @@
 
   <main id="main-content">
     <!-- Service Hero -->
-    <section id="top" class="service-top">
-      <div class="container">
+    <section id="top" class="service-hero-bleed">
+      <div class="service-hero-bg" aria-hidden="true">
+        <picture>
+              <source srcset="../assets/images/services/pizza-hut.webp?v=2" type="image/webp">
+              <img
+                src="../assets/images/services/pizza-hut.jpg?v=2"
+                data-i18n-alt="services.pizzahutImgAlt"
+                alt="Livraison Pizza Hut à Marrakech : pizza pâte Pan chaude et fromage fondant livrée rapidement chez vous"
+                width="960"
+                height="540"
+                decoding="sync"
+                fetchpriority="high"
+              >
+            </picture>
+      </div>
+      <div class="service-hero-scrim" aria-hidden="true"></div>
+
+      <div class="container service-hero-inner">
         <nav class="breadcrumb" aria-label="Fil d’Ariane">
           <ol class="breadcrumb-list">
             <li><a href="../index.html" data-i18n="serviceCommon.breadcrumbHome">Accueil</a></li>
@@ -305,9 +321,8 @@
           </ol>
         </nav>
 
-        <div class="service-hero-grid">
-          <div>
-            <span class="eyebrow" data-i18n="servicePages.pizzahut.eyebrow">Livraison Marrakech • 24h/24</span>
+        <div class="service-hero-content">
+          <span class="eyebrow" data-i18n="servicePages.pizzahut.eyebrow">Livraison Marrakech • 24h/24</span>
             <h1 class="service-hero-title" data-i18n="servicePages.pizzahut.heroTitle">
               Livraison Pizza Hut à Marrakech, chaude en moins de 45 min
             </h1>
@@ -348,22 +363,6 @@
                 <span class="service-highlight-label" data-i18n="serviceCommon.highlightReceiptLabel">Marrakech</span>
               </div>
             </div>
-          </div>
-
-          <div class="service-hero-media">
-            <picture>
-              <source srcset="../assets/images/services/pizza-hut.webp?v=2" type="image/webp">
-              <img
-                src="../assets/images/services/pizza-hut.jpg?v=2"
-                data-i18n-alt="services.pizzahutImgAlt"
-                alt="Livraison Pizza Hut à Marrakech : pizza pâte Pan chaude et fromage fondant livrée rapidement chez vous"
-                width="960"
-                height="540"
-                decoding="sync"
-                fetchpriority="high"
-              >
-            </picture>
-          </div>
         </div>
       </div>
     </section>
