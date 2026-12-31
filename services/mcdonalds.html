@@ -45,7 +45,7 @@
     html,body{background-color:#090b0f;color:#f5f7fa}
   </style>
   <link rel="stylesheet" href="../css/styles.css?v=28">
-  <link rel="stylesheet" href="../css/service-page.css?v=10">
+  <link rel="stylesheet" href="../css/service-page.css?v=12">
 
   <!-- Structured Data (BreadcrumbList + Service + FAQPage) -->
   <script type="application/ld+json">
@@ -535,53 +535,128 @@
 
     <!-- Marrakech Coverage & Riads -->
     <section class="section">
-      <div class="container zones-layout">
-        <div class="reveal">
+      <div class="container">
+        <div class="section-header reveal">
           <span class="eyebrow" data-i18n="serviceCommon.zonesEyebrow">Zones desservies</span>
-          <h2 class="section-title" data-i18n="serviceCommon.zonesTitle">Livré partout à Marrakech, sans exception</h2>
+          <h2 class="section-title" data-i18n="serviceCommon.zonesTitle">Livré partout à Marrakech</h2>
           <p class="section-subtitle" data-i18n="serviceCommon.zonesSubtitle">
-            Que vous soyez chez vous, au bureau, dans un hôtel ou dans un riad de la Médina, votre coursier Zaygo vient jusqu’à votre porte.
+            Maison, bureau, hôtel ou riad de la Médina : votre coursier Zaygo livre jusqu’à votre porte.
           </p>
-
-          <div class="zones-pills" aria-label="Quartiers de Marrakech">
-            <span class="zone-pill"><span class="zone-pill-dot" aria-hidden="true"></span>Guéliz</span>
-            <span class="zone-pill"><span class="zone-pill-dot" aria-hidden="true"></span>Hivernage</span>
-            <span class="zone-pill"><span class="zone-pill-dot" aria-hidden="true"></span>Médina &amp; Riads</span>
-            <span class="zone-pill"><span class="zone-pill-dot" aria-hidden="true"></span>Palmeraie</span>
-            <span class="zone-pill"><span class="zone-pill-dot" aria-hidden="true"></span>Majorelle</span>
-            <span class="zone-pill"><span class="zone-pill-dot" aria-hidden="true"></span>Agdal</span>
-            <span class="zone-pill"><span class="zone-pill-dot" aria-hidden="true"></span>Targa</span>
-            <span class="zone-pill"><span class="zone-pill-dot" aria-hidden="true"></span>Massira</span>
-            <span class="zone-pill"><span class="zone-pill-dot" aria-hidden="true"></span>Mhamid</span>
-            <span class="zone-pill"><span class="zone-pill-dot" aria-hidden="true"></span>Route de l’Ourika</span>
-          </div>
         </div>
 
-        <div class="zones-info-card reveal">
-          <h3 class="zones-info-title" data-i18n="serviceCommon.riadBoxTitle">Livraison dans les riads &amp; hôtels de Marrakech</h3>
-          <p class="zones-info-text" data-i18n="serviceCommon.riadBoxText">
-            En séjour à Marrakech ? Aucune application locale ni carte bancaire marocaine n’est nécessaire. Envoyez votre commande et le nom de votre riad ou hôtel sur WhatsApp — votre coursier s’occupe du reste.
-          </p>
-          <ul class="zones-checklist">
-            <li>
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M20 6 9 17l-5-5"/>
+        <div class="zones-bento">
+          <div class="zones-coverage-card reveal">
+            <div class="zones-coverage-head">
+              <span class="zones-live-label">
+                <span class="zones-live-dot" aria-hidden="true"></span>
+                <span data-i18n="serviceCommon.zonesCardLabel">Couverture complète • 10+ quartiers</span>
+              </span>
+              <span class="zones-coverage-badge" data-i18n="serviceCommon.zonesCardBadge">24h/24 • 7j/7</span>
+            </div>
+
+            <div class="zones-grid" aria-label="Quartiers de Marrakech">
+              <div class="zone-item">
+                <svg class="zone-item-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span class="zone-item-name">Guéliz</span>
+              </div>
+              <div class="zone-item">
+                <svg class="zone-item-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span class="zone-item-name">Hivernage</span>
+              </div>
+              <div class="zone-item">
+                <svg class="zone-item-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span class="zone-item-name">Médina &amp; Riads</span>
+              </div>
+              <div class="zone-item">
+                <svg class="zone-item-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span class="zone-item-name">Palmeraie</span>
+              </div>
+              <div class="zone-item">
+                <svg class="zone-item-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span class="zone-item-name">Majorelle</span>
+              </div>
+              <div class="zone-item">
+                <svg class="zone-item-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span class="zone-item-name">Agdal</span>
+              </div>
+              <div class="zone-item">
+                <svg class="zone-item-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span class="zone-item-name">Targa</span>
+              </div>
+              <div class="zone-item">
+                <svg class="zone-item-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span class="zone-item-name">Massira</span>
+              </div>
+              <div class="zone-item">
+                <svg class="zone-item-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span class="zone-item-name">Mhamid</span>
+              </div>
+              <div class="zone-item">
+                <svg class="zone-item-icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span class="zone-item-name">Route de l’Ourika</span>
+              </div>
+            </div>
+
+            <p class="zones-coverage-foot">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
+              <span data-i18n="serviceCommon.zonesFooterNote">Un autre quartier ? Partagez votre position GPS sur WhatsApp — nous livrons tout Marrakech.</span>
+            </p>
+          </div>
+
+          <div class="zones-riad-card reveal">
+            <div class="zones-riad-head">
+              <span class="zones-riad-icon" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/><path d="M9 9h.01"/><path d="M9 12h.01"/><path d="M9 15h.01"/><path d="M9 18h.01"/>
+                </svg>
+              </span>
+              <span class="zones-riad-tag" data-i18n="serviceCommon.riadBadge">Hôtels &amp; Riads</span>
+            </div>
+
+            <h3 class="zones-info-title" data-i18n="serviceCommon.riadBoxTitle">Livraison directe en riad, hôtel &amp; villa</h3>
+            <p class="zones-info-text" data-i18n="serviceCommon.riadBoxText">
+              En séjour à Marrakech ? Aucune application locale ni carte bancaire marocaine n’est nécessaire. Indiquez simplement le nom de votre établissement sur WhatsApp.
+            </p>
+
+            <ul class="zones-checklist">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"/>
+                </svg>
+                <span data-i18n="serviceCommon.riadCheck1">Remise à la réception de l’hôtel ou porte du riad</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"/>
+                </svg>
+                <span data-i18n="serviceCommon.riadCheck2">Aucune application ni carte marocaine requise</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"/>
+                </svg>
+                <span data-i18n="serviceCommon.riadCheck3">Service actif 24h/24, y compris tard le soir</span>
+              </li>
+            </ul>
+
+            <a
+              href="https://wa.me/212600000000"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="zones-riad-cta"
+              data-wa-message-key="servicePages.mcdonalds.heroWaMsg"
+            >
+              <span class="zones-riad-cta-main">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
+                </svg>
+                <span data-i18n="serviceCommon.riadCta">Envoyer ma position sur WhatsApp</span>
+              </span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/><path d="m12 5 7 7-7 7"/>
               </svg>
-              <span data-i18n="serviceCommon.riadCheck1">Livraison directe à la réception de votre hôtel ou porte du riad</span>
-            </li>
-            <li>
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M20 6 9 17l-5-5"/>
-              </svg>
-              <span data-i18n="serviceCommon.riadCheck2">Aucune application ni carte bancaire marocaine requise</span>
-            </li>
-            <li>
-              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M20 6 9 17l-5-5"/>
-              </svg>
-              <span data-i18n="serviceCommon.riadCheck3">Service disponible 24h/24, y compris tard le soir</span>
-            </li>
-          </ul>
+            </a>
+          </div>
         </div>
       </div>
     </section>
@@ -802,7 +877,7 @@
   </footer>
 
   <script src="../js/i18n.js?v=21" defer></script>
-  <script src="../js/service-i18n.js?v=6" defer></script>
+  <script src="../js/service-i18n.js?v=7" defer></script>
   <script src="../js/main.js?v=18" defer></script>
 </body>
 </html>
