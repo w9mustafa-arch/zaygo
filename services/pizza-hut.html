@@ -45,7 +45,7 @@
     html,body{background-color:#090b0f;color:#f5f7fa}
   </style>
   <link rel="stylesheet" href="../css/styles.css?v=28">
-  <link rel="stylesheet" href="../css/service-page.css?v=9">
+  <link rel="stylesheet" href="../css/service-page.css?v=10">
 
   <!-- Structured Data (BreadcrumbList + Service + FAQPage) -->
   <script type="application/ld+json">
@@ -341,20 +341,35 @@
         </div>
 
 
-          <div class="service-highlights">
-            <div class="service-highlight-item">
-              <span class="service-highlight-val" data-i18n="serviceCommon.highlightTimeVal">24h/24</span>
-              <span class="service-highlight-label" data-i18n="serviceCommon.highlightTimeLabel">Jour et nuit</span>
-            </div>
-            <div class="service-highlight-item">
-              <span class="service-highlight-val" data-i18n="serviceCommon.highlightEtaVal">&lt; 45 min</span>
-              <span class="service-highlight-label" data-i18n="serviceCommon.highlightEtaLabel">Livraison express</span>
-            </div>
-            <div class="service-highlight-item">
-              <span class="service-highlight-val" data-i18n="serviceCommon.highlightReceiptVal">100%</span>
-              <span class="service-highlight-label" data-i18n="serviceCommon.highlightReceiptLabel">Marrakech</span>
-            </div>
+        <div class="hero-metrics service-hero-metrics" role="region" data-i18n-aria="a11y.keyMetrics" aria-label="Points clés">
+          <div class="hero-metric">
+            <span class="hero-metric-value">
+              <span class="hero-metric-num" data-i18n="proof.stat1NumA">24</span><span data-i18n="proof.stat1Sep">h/</span><span class="hero-metric-num" data-i18n="proof.stat1NumB">24</span>
+            </span>
+            <span class="hero-metric-label" data-i18n="proof.stat1Label">Disponible</span>
           </div>
+
+          <div class="hero-metric">
+            <span class="hero-metric-value">
+              <span class="hero-metric-num" data-i18n="proof.stat2Num">45</span><span data-i18n="proof.stat2Unit">min</span>
+            </span>
+            <span class="hero-metric-label" data-i18n="proof.stat2Label">Délai livraison</span>
+          </div>
+
+          <div class="hero-metric">
+            <span class="hero-metric-value">
+              <span class="hero-metric-num" data-i18n="proof.stat3Num">7</span><span data-i18n="proof.stat3Unit">+</span>
+            </span>
+            <span class="hero-metric-label" data-i18n="proof.stat3Label">Services</span>
+          </div>
+
+          <div class="hero-metric hero-metric--hide-sm">
+            <span class="hero-metric-value">
+              <span class="hero-metric-num" data-i18n="proof.stat4Num">100</span><span data-i18n="proof.stat4Unit">%</span>
+            </span>
+            <span class="hero-metric-label" data-i18n="proof.stat4Label">Marrakech</span>
+          </div>
+        </div>
       </div>
     </section>
 
