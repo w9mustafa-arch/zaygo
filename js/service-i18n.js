@@ -41,10 +41,10 @@
           metaTitle: 'Livraison McDonald’s à Marrakech 24h/24 — ZAYGO (< 45 min)',
           metaDesc:
             'Commandez McDonald’s à Marrakech 24h/24 avec ZAYGO : Big Mac, McChicken, Nuggets, frites chaudes et McFlurry achetés sur place et livrés en moins de 45 min.',
-          eyebrow: 'Livraison Marrakech • 24h/24',
-          heroTitle: 'Livraison McDonald’s à Marrakech, chaud en moins de 45 min',
+          eyebrow: 'Service express • 24h/24',
+          heroTitle: 'Livraison McDonald’s à Marrakech',
           heroLead:
-            'Big Mac, McChicken, Chicken McNuggets, frites croustillantes ou McFlurry : un coursier Zaygo commande fraîchement au comptoir à Marrakech et vous livre en sac isotherme, de jour comme de nuit.',
+            'Big Mac, McChicken, Nuggets, frites ou McFlurry : votre coursier Zaygo commande au comptoir et vous livre chaud, de jour comme de nuit.',
           heroCta: 'Commander sur WhatsApp',
           heroWaMsg: 'Bonjour Zaygo Marrakech, je souhaite commander chez McDonald’s.',
           popularEyebrow: 'Les plus commandés',
@@ -101,10 +101,10 @@
           metaTitle: 'Livraison KFC à Marrakech 24h/24 — ZAYGO (< 45 min)',
           metaDesc:
             'Commandez KFC à Marrakech 24h/24 avec ZAYGO : Buckets de poulet croustillant, Tenders, Zinger, Boxmaster et frites chaudes livrés en sac isotherme en moins de 45 min.',
-          eyebrow: 'Livraison Marrakech • 24h/24',
-          heroTitle: 'Livraison KFC à Marrakech, croustillant en moins de 45 min',
+          eyebrow: 'Service express • 24h/24',
+          heroTitle: 'Livraison KFC à Marrakech',
           heroLead:
-            'Buckets à partager, Tenders dorés, Zinger épicé, Boxmaster ou Hot Wings : un coursier Zaygo récupère votre commande fraîche au comptoir KFC à Marrakech et vous livre bien chaud, jour et nuit.',
+            'Buckets à partager, Tenders dorés, Zinger ou Hot Wings : commandé frais au comptoir KFC et livré bien chaud partout en ville.',
           heroCta: 'Commander sur WhatsApp',
           heroWaMsg: 'Bonjour Zaygo Marrakech, je souhaite commander chez KFC.',
           popularEyebrow: 'Les plus commandés',
@@ -161,10 +161,10 @@
           metaTitle: 'Livraison Pizza Hut à Marrakech 24h/24 — ZAYGO (< 45 min)',
           metaDesc:
             'Commandez Pizza Hut à Marrakech avec ZAYGO : pizzas pâte Pan, Cheesy Crust, Garlic Bread, ailes de poulet et pâtes chaudes livrées en moins de 45 min.',
-          eyebrow: 'Livraison Marrakech • 24h/24',
-          heroTitle: 'Livraison Pizza Hut à Marrakech, chaude en moins de 45 min',
+          eyebrow: 'Service express • 24h/24',
+          heroTitle: 'Livraison Pizza Hut à Marrakech',
           heroLead:
-            'Pâte Pan dorée, Cheesy Crust fondante, Garlic Bread gratiné ou Wings épicées : un coursier Zaygo récupère votre Pizza Hut tout juste sortie du four à Marrakech et la livre brûlante chez vous.',
+            'Pâte Pan, Cheesy Crust, Garlic Bread ou Wings : récupéré à la sortie du four et livré bien chaud directement chez vous.',
           heroCta: 'Commander sur WhatsApp',
           heroWaMsg: 'Bonjour Zaygo Marrakech, je souhaite commander chez Pizza Hut.',
           popularEyebrow: 'Les plus commandés',
@@ -257,10 +257,10 @@
           metaTitle: 'McDonald’s Delivery in Marrakech 24/7 — ZAYGO (< 45 min)',
           metaDesc:
             'Order McDonald’s delivery in Marrakech 24/7 with ZAYGO: Big Mac, McChicken, Nuggets, crispy fries, and McFlurry picked up fresh and delivered hot in under 45 min.',
-          eyebrow: 'Marrakech Delivery • 24/7',
-          heroTitle: 'McDonald’s delivery in Marrakech, hot in under 45 min',
+          eyebrow: 'Express delivery • 24/7',
+          heroTitle: 'McDonald’s delivery in Marrakech',
           heroLead:
-            'Big Mac, McChicken, Chicken McNuggets, crispy fries, or McFlurry — a Zaygo courier orders fresh at the counter in Marrakech and delivers hot in an insulated bag, day or night.',
+            'Big Mac, McChicken, Nuggets, fries, or McFlurry — your Zaygo courier orders fresh at the counter and delivers hot, day or night.',
           heroCta: 'Order on WhatsApp',
           heroWaMsg: 'Hello Zaygo Marrakech, I would like to order from McDonald’s.',
           popularEyebrow: 'Most ordered',
@@ -317,10 +317,10 @@
           metaTitle: 'KFC Delivery in Marrakech 24/7 — ZAYGO (< 45 min)',
           metaDesc:
             'Order KFC delivery in Marrakech 24/7 with ZAYGO: crispy chicken buckets, tenders, Zinger burgers, Boxmaster, and hot fries delivered in under 45 min.',
-          eyebrow: 'Marrakech Delivery • 24/7',
-          heroTitle: 'KFC delivery in Marrakech, hot & crispy in under 45 min',
+          eyebrow: 'Express delivery • 24/7',
+          heroTitle: 'KFC delivery in Marrakech',
           heroLead:
-            'Shareable buckets, golden tenders, spicy Zinger burgers, Boxmaster, or Hot Wings — a Zaygo courier picks up fresh at the KFC counter in Marrakech and delivers hot, day or night.',
+            'Shareable buckets, golden tenders, Zinger burgers, or Hot Wings — picked up fresh at KFC and delivered hot anywhere in town.',
           heroCta: 'Order on WhatsApp',
           heroWaMsg: 'Hello Zaygo Marrakech, I would like to order from KFC.',
           popularEyebrow: 'Most ordered',
@@ -377,10 +377,10 @@
           metaTitle: 'Pizza Hut Delivery in Marrakech 24/7 — ZAYGO (< 45 min)',
           metaDesc:
             'Order Pizza Hut delivery in Marrakech with ZAYGO: signature Pan crust, Cheesy Crust pizzas, Garlic Bread, chicken wings, and baked pasta delivered hot in under 45 min.',
-          eyebrow: 'Marrakech Delivery • 24/7',
-          heroTitle: 'Pizza Hut delivery in Marrakech, oven-hot in under 45 min',
+          eyebrow: 'Express delivery • 24/7',
+          heroTitle: 'Pizza Hut delivery in Marrakech',
           heroLead:
-            'Golden Pan crust, melty Cheesy Crust, cheesy Garlic Bread, or glazed wings — a Zaygo courier picks up your Pizza Hut straight from the oven in Marrakech and delivers it piping hot.',
+            'Pan crust, Cheesy Crust, Garlic Bread, or wings — picked up fresh from the oven and delivered piping hot straight to your door.',
           heroCta: 'Order on WhatsApp',
           heroWaMsg: 'Hello Zaygo Marrakech, I would like to order from Pizza Hut.',
           popularEyebrow: 'Most ordered',
