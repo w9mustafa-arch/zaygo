@@ -69,42 +69,6 @@
   z-index: 2;
 }
 
-.breadcrumb {
-  margin-bottom: 1.5rem;
-}
-
-.breadcrumb-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.45rem;
-  font-size: 0.85rem;
-  color: var(--text-muted);
-}
-
-.breadcrumb-list a {
-  color: var(--text-secondary);
-  transition: color var(--dur-fast) var(--ease-out);
-}
-
-.breadcrumb-list a:hover {
-  color: var(--text-primary);
-}
-
-.breadcrumb-sep {
-  color: var(--text-muted);
-  opacity: 0.55;
-  user-select: none;
-}
-
-.breadcrumb-current {
-  color: var(--text-primary);
-  font-weight: 500;
-}
-
 .service-hero-content {
   max-width: 600px;
 }
@@ -468,10 +432,10 @@
     inset: 0;
     background: linear-gradient(
       180deg,
-      rgba(9, 11, 15, 0.88) 0%,
-      rgba(9, 11, 15, 0.52) 26%,
-      rgba(9, 11, 15, 0.1) 46%,
-      rgba(9, 11, 15, 0.55) 72%,
+      rgba(9, 11, 15, 0.76) 0%,
+      rgba(9, 11, 15, 0.16) 24%,
+      rgba(9, 11, 15, 0.08) 46%,
+      rgba(9, 11, 15, 0.58) 72%,
       #090b0f 96%,
       #090b0f 100%
     );
@@ -483,7 +447,7 @@
 
   .service-hero-content {
     max-width: 100%;
-    padding-top: 230px;
+    padding-top: 270px;
   }
 
   .zones-layout {
@@ -527,7 +491,7 @@
   }
 
   .service-hero-content {
-    padding-top: 205px;
+    padding-top: 242px;
   }
 
   .service-hero-actions {
