@@ -1743,8 +1743,12 @@ section[id] {
     grid-template-columns: 1fr;
   }
 
-  .testimonials-col--3 {
-    display: none;
+  .testimonials-wall {
+    gap: 0.95rem;
+  }
+
+  .testimonial-card {
+    padding: 1.2rem;
   }
 
   .footer-grid {
@@ -1861,7 +1865,8 @@ section[id] {
     max-width: 100%;
   }
 
-  .testimonials-col--2 {
+  .testimonials-col--2,
+  .testimonials-col--3 {
     display: none;
   }
 
