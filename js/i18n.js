@@ -119,6 +119,9 @@ window.ZAYGO_I18N = {
       p2Text: 'Vous réglez le montant réel affiché sur le ticket de caisse du magasin, plus uniquement les frais de livraison Zaygo.',
       p3Title: 'Livraison directe jusqu’à votre adresse',
       p3Text: 'Remise en main propre à domicile, au bureau, à votre hôtel ou votre riad partout à Marrakech, 24h/24.',
+      captionTitle: 'Repas, pharmacie, colis & fleurs',
+      captionSub: 'Acheté sur place par votre coursier',
+      captionBadge: '24h/24',
       cta: 'Commander sur WhatsApp'
     },
     steps: {
@@ -314,6 +317,9 @@ window.ZAYGO_I18N = {
       p2Text: 'You pay the exact store receipt price for your items plus a clear, upfront Zaygo delivery fee.',
       p3Title: 'Direct doorstep handoff',
       p3Text: 'Delivered directly to your home, office, hotel, or riad anywhere in Marrakech, 24/7.',
+      captionTitle: 'Food, pharmacy, parcels & flowers',
+      captionSub: 'Purchased in person by your courier',
+      captionBadge: '24/7',
       cta: 'Order on WhatsApp'
     },
     steps: {
