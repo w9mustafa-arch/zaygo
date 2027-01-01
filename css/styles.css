@@ -1468,15 +1468,44 @@ section[id] {
 }
 
 .faq-item {
+  position: relative;
   border-radius: var(--radius-md);
   background: linear-gradient(180deg, var(--bg-elevated) 0%, #0d1118 100%);
   border: 1px solid var(--border-subtle);
   overflow: hidden;
-  transition: border-color var(--dur-fast) var(--ease-out);
+  transition:
+    border-color 0.24s var(--ease-out),
+    box-shadow 0.24s var(--ease-out);
 }
 
+.faq-item::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 12px;
+  bottom: 12px;
+  width: 3px;
+  border-radius: 99px;
+  background: var(--accent);
+  transform: scaleY(0);
+  opacity: 0;
+  transition:
+    transform 0.3s cubic-bezier(0.22, 1, 0.36, 1),
+    opacity 0.22s ease;
+}
+
+.faq-item.is-open,
 .faq-item:has(.faq-trigger[aria-expanded="true"]) {
-  border-color: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 98, 31, 0.42);
+  box-shadow:
+    0 8px 28px rgba(0, 0, 0, 0.32),
+    0 0 0 3px rgba(255, 98, 31, 0.06);
+}
+
+.faq-item.is-open::before,
+.faq-item:has(.faq-trigger[aria-expanded="true"])::before {
+  transform: scaleY(1);
+  opacity: 1;
 }
 
 .faq-trigger {
@@ -1485,7 +1514,8 @@ section[id] {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
-  padding: 1.2rem 1.35rem;
+  min-height: 58px;
+  padding: 1.15rem 1.35rem;
   background: transparent;
   border: 0;
   text-align: left;
@@ -1493,6 +1523,14 @@ section[id] {
   font-size: 1rem;
   font-weight: 600;
   line-height: 1.38;
+  color: #e6ebf2;
+  transition:
+    background-color var(--dur-fast) var(--ease-out),
+    color var(--dur-fast) var(--ease-out);
+}
+
+.faq-item.is-open .faq-trigger,
+.faq-trigger[aria-expanded="true"] {
   color: var(--text-primary);
 }
 
@@ -1500,26 +1538,96 @@ section[id] {
   background: rgba(255, 255, 255, 0.025);
 }
 
-.faq-chevron {
-  flex-shrink: 0;
-  color: var(--text-secondary);
-  transition: transform var(--dur-base) var(--ease-out), color var(--dur-fast) ease;
+.faq-trigger:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+  border-radius: var(--radius-md);
 }
 
-.faq-trigger[aria-expanded="true"] .faq-chevron {
-  transform: rotate(180deg);
-  color: var(--accent);
+.faq-icon {
+  position: relative;
+  flex-shrink: 0;
+  width: 30px;
+  height: 30px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.03);
+  transition:
+    background-color 0.22s ease,
+    border-color 0.22s ease,
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-icon::before,
+.faq-icon::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 11px;
+  height: 1.7px;
+  border-radius: 2px;
+  background: #cbd4df;
+  transform: translate(-50%, -50%);
+  transition:
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    background-color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.faq-icon::after {
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.faq-trigger[aria-expanded="true"] .faq-icon {
+  background: var(--accent);
+  border-color: var(--accent);
+  transform: rotate(90deg);
+}
+
+.faq-trigger[aria-expanded="true"] .faq-icon::before {
+  background: #090b0f;
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.faq-trigger[aria-expanded="true"] .faq-icon::after {
+  background: #090b0f;
+  transform: translate(-50%, -50%) rotate(90deg);
+  opacity: 0;
 }
 
 .faq-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.faq-item.is-open .faq-panel,
+.faq-item:has(.faq-trigger[aria-expanded="true"]) .faq-panel {
+  grid-template-rows: 1fr;
+}
+
+.faq-panel-inner {
+  overflow: hidden;
+  min-height: 0;
+}
+
+.faq-panel-inner p {
   padding: 0 1.35rem 1.3rem;
   font-size: 0.94rem;
   color: var(--text-secondary);
   line-height: 1.66;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition:
+    opacity 0.24s ease,
+    transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-.faq-panel[hidden] {
-  display: none;
+.faq-item.is-open .faq-panel-inner p,
+.faq-item:has(.faq-trigger[aria-expanded="true"]) .faq-panel-inner p {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 /* ---------- Final CTA Band ---------- */

@@ -384,23 +384,49 @@
   }
 
   function initFaq() {
-    const triggers = document.querySelectorAll('.faq-trigger');
+    const triggers = Array.from(document.querySelectorAll('.faq-trigger'));
+    if (!triggers.length) return;
+
+    function setItemState(trigger, open) {
+      const item = trigger.closest('.faq-item');
+      const panelId = trigger.getAttribute('aria-controls');
+      const panel = panelId ? document.getElementById(panelId) : null;
+
+      trigger.setAttribute('aria-expanded', String(open));
+      if (item) item.classList.toggle('is-open', open);
+      if (panel) {
+        panel.removeAttribute('hidden');
+        panel.setAttribute('aria-hidden', String(!open));
+      }
+    }
+
+    // Sync initial visual/accessibility state on load
     triggers.forEach((trigger) => {
+      setItemState(trigger, trigger.getAttribute('aria-expanded') === 'true');
+    });
+
+    triggers.forEach((trigger, index) => {
       trigger.addEventListener('click', () => {
-        const panelId = trigger.getAttribute('aria-controls');
-        const panel = panelId ? document.getElementById(panelId) : null;
-        const expanded = trigger.getAttribute('aria-expanded') === 'true';
+        const willOpen = trigger.getAttribute('aria-expanded') !== 'true';
 
         triggers.forEach((other) => {
-          if (other !== trigger) {
-            other.setAttribute('aria-expanded', 'false');
-            const otherPanel = document.getElementById(other.getAttribute('aria-controls'));
-            if (otherPanel) otherPanel.hidden = true;
-          }
+          if (other !== trigger) setItemState(other, false);
         });
 
-        trigger.setAttribute('aria-expanded', String(!expanded));
-        if (panel) panel.hidden = expanded;
+        setItemState(trigger, willOpen);
+      });
+
+      trigger.addEventListener('keydown', (e) => {
+        let nextIndex = null;
+        if (e.key === 'ArrowDown') nextIndex = (index + 1) % triggers.length;
+        else if (e.key === 'ArrowUp') nextIndex = (index - 1 + triggers.length) % triggers.length;
+        else if (e.key === 'Home') nextIndex = 0;
+        else if (e.key === 'End') nextIndex = triggers.length - 1;
+
+        if (nextIndex !== null) {
+          e.preventDefault();
+          triggers[nextIndex].focus();
+        }
       });
     });
   }
