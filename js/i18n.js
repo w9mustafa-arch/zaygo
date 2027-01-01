@@ -133,7 +133,10 @@ window.ZAYGO_I18N = {
         'Un livreur Zaygo se rend immédiatement sur place, règle votre commande et récupère le ticket de caisse officiel.',
       s3Title: 'Livré chez vous en moins de 45 min',
       s3Desc:
-        'Recevez votre commande directement à votre adresse partout à Marrakech et payez simplement à la livraison, en toute transparence.'
+        'Recevez votre commande directement à votre adresse partout à Marrakech et payez simplement à la livraison, en toute transparence.',
+      s1Badge: '1 min • WhatsApp',
+      s2Badge: 'Ticket officiel',
+      s3Badge: '< 45 min • Marrakech'
     },
     reviews: {
       eyebrow: 'Avis clients',
@@ -325,7 +328,10 @@ window.ZAYGO_I18N = {
         'A Zaygo courier heads straight to the store or restaurant, purchases your items on site, and keeps the official receipt.',
       s3Title: 'Delivered to your door in under 45 min',
       s3Desc:
-        'Receive your order right at your door anywhere in Marrakech and pay transparently upon delivery.'
+        'Receive your order right at your door anywhere in Marrakech and pay transparently upon delivery.',
+      s1Badge: '1 min • WhatsApp',
+      s2Badge: 'Official receipt',
+      s3Badge: '< 45 min • Marrakech'
     },
     reviews: {
       eyebrow: 'Client reviews',
