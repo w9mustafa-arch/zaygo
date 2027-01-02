@@ -184,13 +184,19 @@ window.ZAYGO_I18N = {
     },
     footer: {
       tagline: 'Livraison express 24h/24 à Marrakech : McDonald’s, KFC, Pizza Hut, courses, pharmacie et fleurs — livrés à domicile, à l’hôtel ou au riad.',
+      liveBadge: 'En ligne 24h/24 • Marrakech',
       colServices: 'Services',
       colCompany: 'Navigation',
       colContact: 'Contact & Horaires',
+      cardTitle: 'Commander 24h/24',
+      cardSubtitle: 'Un coursier Zaygo répond immédiatement sur WhatsApp.',
+      waBtn: 'Écrire sur WhatsApp',
       hours: '24h/24 — Disponible jour et nuit',
+      hoursShort: '24h/24 — 7j/7',
       city: 'Marrakech • Maroc',
       rights: '© 2026 Zaygo. Tous droits réservés.',
-      langNote: 'Disponible en Français & English'
+      langNote: 'Disponible en Français & English',
+      backToTop: 'Retour en haut'
     },
     modal: {
       title: 'Commander rapidement',
@@ -382,13 +388,19 @@ window.ZAYGO_I18N = {
     },
     footer: {
       tagline: '24/7 express delivery in Marrakech: McDonald’s, KFC, Pizza Hut, groceries, pharmacy, and flowers — delivered to your home, hotel, or riad.',
+      liveBadge: 'Online 24/7 • Marrakech',
       colServices: 'Services',
       colCompany: 'Navigation',
       colContact: 'Contact & Hours',
+      cardTitle: 'Order 24/7',
+      cardSubtitle: 'A Zaygo courier replies right away on WhatsApp.',
+      waBtn: 'Message on WhatsApp',
       hours: '24/7 — Available day and night',
+      hoursShort: '24/7 — Every day',
       city: 'Marrakech • Morocco',
       rights: '© 2026 Zaygo. All rights reserved.',
-      langNote: 'Available in Français & English'
+      langNote: 'Available in Français & English',
+      backToTop: 'Back to top'
     },
     modal: {
       title: 'Quick order',

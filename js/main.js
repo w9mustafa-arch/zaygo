@@ -89,9 +89,6 @@
       const msg = msgKey ? t(msgKey) : t('hero.whatsappGreeting');
       link.setAttribute('href', buildWhatsAppUrl(msg));
     });
-
-    const footerWa = document.getElementById('footer-whatsapp-link');
-    if (footerWa) footerWa.textContent = `WhatsApp : ${ZAYGO_CONTACT.whatsappDisplay}`;
   }
 
   function updateModalEstimateUI() {
