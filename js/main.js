@@ -63,7 +63,7 @@
     const greetingUrl = buildWhatsAppUrl(t('hero.whatsappGreeting'));
     ['header-whatsapp-cta', 'hero-whatsapp-btn', 'concierge-whatsapp-btn', 'faq-whatsapp-link', 'cta-whatsapp-btn', 'drawer-whatsapp-btn', 'footer-whatsapp-link'].forEach((id) => {
       const el = document.getElementById(id);
-      if (el && !el.hasAttribute('data-wa-message-key') && !el.hasAttribute('data-service-whatsapp')) {
+      if (el && !el.hasAttribute('data-service-whatsapp')) {
         el.setAttribute('href', greetingUrl);
       }
     });
@@ -81,12 +81,6 @@
       const slug = link.getAttribute('data-service-whatsapp');
       const titleKey = serviceTitleKeys[slug];
       const msg = titleKey ? `${t('services.waPrefix')} ${t(titleKey)}.` : t('hero.whatsappGreeting');
-      link.setAttribute('href', buildWhatsAppUrl(msg));
-    });
-
-    document.querySelectorAll('[data-wa-message-key]').forEach((link) => {
-      const msgKey = link.getAttribute('data-wa-message-key');
-      const msg = msgKey ? t(msgKey) : t('hero.whatsappGreeting');
       link.setAttribute('href', buildWhatsAppUrl(msg));
     });
   }

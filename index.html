@@ -483,9 +483,11 @@
                   </svg>
                   <span data-i18n="services.whatsappBtn">Commander sur WhatsApp</span>
                 </a>
-                <a
-                  href="services/mcdonalds.html"
+                <button
+                  type="button"
                   class="service-voir-btn"
+                  data-select-service="food"
+                  data-prefill-brand="mcdonalds"
                   data-i18n-title="services.voirTitle"
                   data-i18n-aria="services.voirMcdonaldsAria"
                   title="Voir"
@@ -495,7 +497,7 @@
                     <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/>
                     <circle cx="12" cy="12" r="3"/>
                   </svg>
-                </a>
+                </button>
               </div>
             </div>
           </article>
@@ -536,9 +538,11 @@
                   </svg>
                   <span data-i18n="services.whatsappBtn">Commander sur WhatsApp</span>
                 </a>
-                <a
-                  href="services/kfc.html"
+                <button
+                  type="button"
                   class="service-voir-btn"
+                  data-select-service="food"
+                  data-prefill-brand="kfc"
                   data-i18n-title="services.voirTitle"
                   data-i18n-aria="services.voirKfcAria"
                   title="Voir"
@@ -548,7 +552,7 @@
                     <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/>
                     <circle cx="12" cy="12" r="3"/>
                   </svg>
-                </a>
+                </button>
               </div>
             </div>
           </article>
@@ -589,9 +593,11 @@
                   </svg>
                   <span data-i18n="services.whatsappBtn">Commander sur WhatsApp</span>
                 </a>
-                <a
-                  href="services/pizza-hut.html"
+                <button
+                  type="button"
                   class="service-voir-btn"
+                  data-select-service="food"
+                  data-prefill-brand="pizzahut"
                   data-i18n-title="services.voirTitle"
                   data-i18n-aria="services.voirPizzahutAria"
                   title="Voir"
@@ -601,7 +607,7 @@
                     <path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/>
                     <circle cx="12" cy="12" r="3"/>
                   </svg>
-                </a>
+                </button>
               </div>
             </div>
           </article>
@@ -646,7 +652,6 @@
                   type="button"
                   class="service-voir-btn"
                   data-select-service="groceries"
-                  data-service-page="services/courses.html"
                   data-i18n-title="services.voirTitle"
                   data-i18n-aria="services.voirGroceriesAria"
                   title="Voir"
@@ -701,7 +706,6 @@
                   type="button"
                   class="service-voir-btn"
                   data-select-service="pharmacy"
-                  data-service-page="services/pharmacie.html"
                   data-i18n-title="services.voirTitle"
                   data-i18n-aria="services.voirPharmacyAria"
                   title="Voir"
@@ -756,7 +760,6 @@
                   type="button"
                   class="service-voir-btn"
                   data-select-service="flowers"
-                  data-service-page="services/fleurs.html"
                   data-i18n-title="services.voirTitle"
                   data-i18n-aria="services.voirFlowersAria"
                   title="Voir"
@@ -1203,9 +1206,9 @@
           <div>
             <h3 class="footer-heading" data-i18n="footer.colServices">Services</h3>
             <ul class="footer-links">
-              <li><a href="services/mcdonalds.html" data-i18n="services.mcdonaldsTitle">McDonald’s</a></li>
-              <li><a href="services/kfc.html" data-i18n="services.kfcTitle">KFC</a></li>
-              <li><a href="services/pizza-hut.html" data-i18n="services.pizzahutTitle">Pizza Hut</a></li>
+              <li><a href="#services" data-i18n="services.mcdonaldsTitle">McDonald’s</a></li>
+              <li><a href="#services" data-i18n="services.kfcTitle">KFC</a></li>
+              <li><a href="#services" data-i18n="services.pizzahutTitle">Pizza Hut</a></li>
               <li><a href="#services" data-i18n="services.groceriesTitle">Courses</a></li>
               <li><a href="#services" data-i18n="services.pharmacyTitle">Pharmacie</a></li>
               <li><a href="#services" data-i18n="services.flowersTitle">Fleurs</a></li>
@@ -1350,6 +1353,6 @@
   </div>
 
   <script src="js/i18n.js?v=24" defer></script>
-  <script src="js/main.js?v=20" defer></script>
+  <script src="js/main.js?v=21" defer></script>
 </body>
 </html>
