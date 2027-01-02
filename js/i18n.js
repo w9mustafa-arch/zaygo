@@ -197,13 +197,6 @@ window.ZAYGO_I18N = {
       rights: '© 2026 Zaygo. Tous droits réservés.',
       langNote: 'Disponible en Français & English',
       backToTop: 'Retour en haut'
-    },
-    modal: {
-      title: 'Commander rapidement',
-      subtitle: 'Précisez votre demande puis envoyez-la directement sur WhatsApp à un coursier Zaygo.',
-      fee: 'Frais estimés',
-      eta: 'Délai estimé',
-      sendWhatsappBtn: 'Envoyer sur WhatsApp'
     }
   },
 
@@ -401,13 +394,6 @@ window.ZAYGO_I18N = {
       rights: '© 2026 Zaygo. All rights reserved.',
       langNote: 'Available in Français & English',
       backToTop: 'Back to top'
-    },
-    modal: {
-      title: 'Quick order',
-      subtitle: 'Add your order details, then send directly on WhatsApp to a Zaygo courier.',
-      fee: 'Estimated fee',
-      eta: 'Estimated time',
-      sendWhatsappBtn: 'Send on WhatsApp'
     }
   }
 };

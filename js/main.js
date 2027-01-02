@@ -13,25 +13,8 @@
   const STORAGE_KEY = 'zaygo_lang';
   const DEFAULT_LANG = 'fr';
 
-  const PRICING = {
-    food: { base: 15, etaBase: 25, labelKey: 'hero.catFood', sample: { fr: 'Menu Big Mac — McDonald’s', en: 'Big Mac Meal — McDonald’s' } },
-    pharmacy: { base: 18, etaBase: 25, labelKey: 'hero.catPharmacy', sample: { fr: 'Médicaments — Pharmacie de quartier', en: 'Pharmacy essentials — Local pharmacy' } },
-    groceries: { base: 22, etaBase: 35, labelKey: 'hero.catGroceries', sample: { fr: 'Courses de la semaine — Marjane', en: 'Weekly groceries — Marjane' } },
-    parcels: { base: 20, etaBase: 30, labelKey: 'hero.catParcels', sample: { fr: 'Récupération et livraison de colis express', en: 'Express city parcel pickup & drop-off' } },
-    flowers: { base: 20, etaBase: 30, labelKey: 'hero.catFlowers', sample: { fr: 'Bouquet de fleurs fraîches', en: 'Fresh seasonal flower bouquet' } },
-    custom: { base: 20, etaBase: 30, labelKey: 'hero.catCustom', sample: { fr: 'Achat sur mesure en boutique à Marrakech', en: 'Custom shop pickup in Marrakech' } }
-  };
-
-  const DISTANCE_ADDON = {
-    near: { fee: 0, etaAdd: 0 },
-    mid: { fee: 8, etaAdd: 10 },
-    far: { fee: 16, etaAdd: 20 }
-  };
-
   const state = {
-    lang: DEFAULT_LANG,
-    category: 'food',
-    distance: 'near'
+    lang: DEFAULT_LANG
   };
 
   function getByPath(obj, path) {
@@ -45,18 +28,6 @@
 
   function buildWhatsAppUrl(message) {
     return `https://wa.me/${ZAYGO_CONTACT.whatsappNumber}?text=${encodeURIComponent(message)}`;
-  }
-
-  function computeEstimate(category, distance) {
-    const cat = PRICING[category] || PRICING.food;
-    const dist = DISTANCE_ADDON[distance] || DISTANCE_ADDON.near;
-    const fee = cat.base + dist.fee;
-    const minEta = cat.etaBase + dist.etaAdd;
-    const maxEta = minEta + 15;
-    return {
-      feeText: `${fee} MAD`,
-      etaText: `${minEta} – ${maxEta} min`
-    };
   }
 
   function syncContactLinks() {
@@ -83,28 +54,6 @@
       const msg = titleKey ? `${t('services.waPrefix')} ${t(titleKey)}.` : t('hero.whatsappGreeting');
       link.setAttribute('href', buildWhatsAppUrl(msg));
     });
-  }
-
-  function updateModalEstimateUI() {
-    const { feeText, etaText } = computeEstimate(state.category, state.distance);
-    const modalFee = document.getElementById('modal-fee-val');
-    const modalEta = document.getElementById('modal-eta-val');
-
-    if (modalFee) modalFee.textContent = feeText;
-    if (modalEta) modalEta.textContent = etaText;
-  }
-
-  function setSelectedCategory(category) {
-    if (!PRICING[category]) return;
-    state.category = category;
-
-    document.querySelectorAll('.chip[data-category]').forEach((chip) => {
-      const isSelected = chip.dataset.category === category;
-      chip.classList.toggle('is-selected', isSelected);
-      chip.setAttribute('aria-pressed', String(isSelected));
-    });
-
-    updateModalEstimateUI();
   }
 
   function applyTranslations(lang) {
@@ -163,7 +112,6 @@
     });
 
     syncContactLinks();
-    updateModalEstimateUI();
   }
 
   function closeLangDropdown() {
@@ -260,118 +208,6 @@
     });
 
     applyTranslations(saved);
-  }
-
-  function initOrderModal() {
-    const modal = document.getElementById('order-modal');
-    const modalClose = document.getElementById('modal-close');
-    const form = document.getElementById('modal-order-form');
-    const itemInput = document.getElementById('order-item-input');
-    const addressInput = document.getElementById('order-address-input');
-    const itemError = document.getElementById('order-item-error');
-    const addressError = document.getElementById('order-address-error');
-    let lastTrigger = null;
-
-    const clearErrors = () => {
-      if (itemError) itemError.textContent = '';
-      if (addressError) addressError.textContent = '';
-    };
-
-    const BRAND_SAMPLES = {
-      mcdonalds: { fr: 'Menu Big Mac — McDonald’s', en: 'Big Mac Meal — McDonald’s' },
-      kfc: { fr: 'Bucket Tenders — KFC', en: 'Tenders Bucket — KFC' },
-      pizzahut: { fr: 'Pizza Pan — Pizza Hut', en: 'Pan Pizza — Pizza Hut' }
-    };
-
-    const openModal = (category, prefillSample = false, triggerEl = null, brandKey = null) => {
-      if (!modal) return;
-      lastTrigger = triggerEl;
-      if (category) setSelectedCategory(category);
-      clearErrors();
-      updateModalEstimateUI();
-
-      if (prefillSample && itemInput) {
-        const brandSample = brandKey && BRAND_SAMPLES[brandKey]?.[state.lang];
-        const sample = brandSample || PRICING[state.category]?.sample[state.lang];
-        if (sample && (!itemInput.value.trim() || brandSample)) {
-          itemInput.value = sample;
-        }
-      }
-
-      modal.hidden = false;
-      itemInput?.focus();
-    };
-
-    const closeModal = () => {
-      if (!modal) return;
-      modal.hidden = true;
-      if (lastTrigger && typeof lastTrigger.focus === 'function') {
-        lastTrigger.focus();
-      }
-    };
-
-    document.querySelectorAll('[data-open-order]').forEach((btn) => {
-      btn.addEventListener('click', () => openModal(state.category, false, btn));
-    });
-
-    document.querySelectorAll('[data-select-service]').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const cat = btn.getAttribute('data-select-service');
-        const brand = btn.getAttribute('data-prefill-brand');
-        openModal(cat, true, btn, brand);
-      });
-    });
-
-    document.querySelectorAll('.chip[data-category]').forEach((chip) => {
-      chip.addEventListener('click', () => {
-        setSelectedCategory(chip.dataset.category);
-      });
-    });
-
-    itemInput?.addEventListener('input', () => {
-      if (itemError) itemError.textContent = '';
-    });
-    addressInput?.addEventListener('input', () => {
-      if (addressError) addressError.textContent = '';
-    });
-
-    form?.addEventListener('submit', (e) => {
-      e.preventDefault();
-      clearErrors();
-
-      let valid = true;
-      if (!itemInput.value.trim()) {
-        if (itemError) itemError.textContent = t('hero.errItem');
-        itemInput.focus();
-        valid = false;
-      }
-      if (!addressInput.value.trim()) {
-        if (addressError) addressError.textContent = t('hero.errAddress');
-        if (valid) addressInput.focus();
-        valid = false;
-      }
-      if (!valid) return;
-
-      const { feeText } = computeEstimate(state.category, state.distance);
-      const catLabel = t(PRICING[state.category].labelKey);
-      const msg =
-        state.lang === 'en'
-          ? `Hello Zaygo,\nCategory: ${catLabel}\nOrder: ${itemInput.value.trim()}\nAddress: ${addressInput.value.trim()}\nEstimated delivery fee: ${feeText}`
-          : `Bonjour Zaygo,\nCatégorie : ${catLabel}\nCommande : ${itemInput.value.trim()}\nAdresse : ${addressInput.value.trim()}\nFrais estimés : ${feeText}`;
-
-      window.open(buildWhatsAppUrl(msg), '_blank', 'noopener,noreferrer');
-      closeModal();
-    });
-
-    modalClose?.addEventListener('click', closeModal);
-    modal?.addEventListener('click', (e) => {
-      if (e.target === modal) closeModal();
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape' && modal && !modal.hidden) closeModal();
-    });
-
-    return { openModal };
   }
 
   function initFaq() {
@@ -489,7 +325,6 @@
     initHeader();
     initTestimonialsWall();
     initLanguageSwitcher();
-    initOrderModal();
     initFaq();
     initReveal();
   });
