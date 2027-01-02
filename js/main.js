@@ -10,108 +10,68 @@
     whatsappDisplay: '+212 6 00 00 00 00'
   };
 
-  const STORAGE_KEY = 'zaygo_lang';
-  const DEFAULT_LANG = 'fr';
+  const LANG = (document.documentElement.lang || 'fr').toLowerCase().startsWith('en') ? 'en' : 'fr';
 
-  const state = {
-    lang: DEFAULT_LANG
+  const UI_COPY = {
+    fr: {
+      openMenu: 'Ouvrir le menu',
+      closeMenu: 'Fermer le menu',
+      whatsappGreeting: 'Bonjour Zaygo Marrakech, je souhaite passer une commande de livraison.',
+      waPrefix: 'Bonjour Zaygo Marrakech, je souhaite commander :',
+      services: {
+        mcdonalds: 'McDonald’s',
+        kfc: 'KFC',
+        pizzahut: 'Pizza Hut',
+        groceries: 'Courses',
+        pharmacy: 'Pharmacie',
+        flowers: 'Fleurs'
+      }
+    },
+    en: {
+      openMenu: 'Open navigation menu',
+      closeMenu: 'Close navigation menu',
+      whatsappGreeting: 'Hello Zaygo Marrakech, I would like to place a delivery order.',
+      waPrefix: 'Hello Zaygo Marrakech, I would like to order:',
+      services: {
+        mcdonalds: 'McDonald’s',
+        kfc: 'KFC',
+        pizzahut: 'Pizza Hut',
+        groceries: 'Groceries',
+        pharmacy: 'Pharmacy',
+        flowers: 'Flowers'
+      }
+    }
   };
 
-  function getByPath(obj, path) {
-    return path.split('.').reduce((acc, part) => (acc && acc[part] !== undefined ? acc[part] : null), obj);
-  }
-
-  function t(key) {
-    const dict = window.ZAYGO_I18N && window.ZAYGO_I18N[state.lang];
-    return getByPath(dict, key) || getByPath(window.ZAYGO_I18N[DEFAULT_LANG], key) || key;
-  }
+  const copy = UI_COPY[LANG];
 
   function buildWhatsAppUrl(message) {
     return `https://wa.me/${ZAYGO_CONTACT.whatsappNumber}?text=${encodeURIComponent(message)}`;
   }
 
   function syncContactLinks() {
-    const greetingUrl = buildWhatsAppUrl(t('hero.whatsappGreeting'));
-    ['header-whatsapp-cta', 'hero-whatsapp-btn', 'concierge-whatsapp-btn', 'faq-whatsapp-link', 'cta-whatsapp-btn', 'drawer-whatsapp-btn', 'footer-whatsapp-link'].forEach((id) => {
+    const greetingUrl = buildWhatsAppUrl(copy.whatsappGreeting);
+    [
+      'header-whatsapp-cta',
+      'hero-whatsapp-btn',
+      'concierge-whatsapp-btn',
+      'faq-whatsapp-link',
+      'cta-whatsapp-btn',
+      'drawer-whatsapp-btn',
+      'footer-whatsapp-link'
+    ].forEach((id) => {
       const el = document.getElementById(id);
       if (el && !el.hasAttribute('data-service-whatsapp')) {
         el.setAttribute('href', greetingUrl);
       }
     });
 
-    const serviceTitleKeys = {
-      mcdonalds: 'services.mcdonaldsTitle',
-      kfc: 'services.kfcTitle',
-      pizzahut: 'services.pizzahutTitle',
-      groceries: 'services.groceriesTitle',
-      pharmacy: 'services.pharmacyTitle',
-      flowers: 'services.flowersTitle'
-    };
-
     document.querySelectorAll('[data-service-whatsapp]').forEach((link) => {
       const slug = link.getAttribute('data-service-whatsapp');
-      const titleKey = serviceTitleKeys[slug];
-      const msg = titleKey ? `${t('services.waPrefix')} ${t(titleKey)}.` : t('hero.whatsappGreeting');
+      const title = copy.services[slug];
+      const msg = title ? `${copy.waPrefix} ${title}.` : copy.whatsappGreeting;
       link.setAttribute('href', buildWhatsAppUrl(msg));
     });
-  }
-
-  function applyTranslations(lang) {
-    state.lang = lang === 'en' ? 'en' : 'fr';
-    try {
-      localStorage.setItem(STORAGE_KEY, state.lang);
-    } catch {
-      // Storage may be unavailable in restricted contexts
-    }
-
-    document.documentElement.lang = state.lang;
-    const pageMetaKey = document.body?.dataset?.pageMeta;
-    const titleKey = pageMetaKey ? `${pageMetaKey}.metaTitle` : 'meta.title';
-    const descKey = pageMetaKey ? `${pageMetaKey}.metaDesc` : 'meta.description';
-
-    document.title = t(titleKey);
-    const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc) {
-      metaDesc.setAttribute('content', t(descKey));
-    }
-
-    document.querySelectorAll('[data-i18n]').forEach((el) => {
-      const val = t(el.getAttribute('data-i18n'));
-      if (val !== null) el.textContent = val;
-    });
-
-    document.querySelectorAll('[data-i18n-placeholder]').forEach((el) => {
-      const val = t(el.getAttribute('data-i18n-placeholder'));
-      if (val !== null) el.setAttribute('placeholder', val);
-    });
-
-    document.querySelectorAll('[data-i18n-aria]').forEach((el) => {
-      const val = t(el.getAttribute('data-i18n-aria'));
-      if (val !== null) el.setAttribute('aria-label', val);
-    });
-
-    document.querySelectorAll('[data-i18n-title]').forEach((el) => {
-      const val = t(el.getAttribute('data-i18n-title'));
-      if (val !== null) el.setAttribute('title', val);
-    });
-
-    document.querySelectorAll('[data-i18n-alt]').forEach((el) => {
-      const val = t(el.getAttribute('data-i18n-alt'));
-      if (val !== null) el.setAttribute('alt', val);
-    });
-
-    const currentCode = document.getElementById('lang-current-code');
-    if (currentCode) {
-      currentCode.textContent = state.lang.toUpperCase();
-    }
-
-    document.querySelectorAll('.lang-option').forEach((btn) => {
-      const active = btn.dataset.lang === state.lang;
-      btn.classList.toggle('is-active', active);
-      btn.setAttribute('aria-checked', String(active));
-    });
-
-    syncContactLinks();
   }
 
   function closeLangDropdown() {
@@ -139,7 +99,7 @@
         drawer.setAttribute('aria-hidden', String(!open));
         header?.classList.toggle('is-menu-open', open);
         toggle.setAttribute('aria-expanded', String(open));
-        toggle.setAttribute('aria-label', t(open ? 'a11y.closeMenu' : 'a11y.openMenu'));
+        toggle.setAttribute('aria-label', open ? copy.closeMenu : copy.openMenu);
         document.body.style.overflow = open ? 'hidden' : '';
       };
 
@@ -166,48 +126,30 @@
     }
   }
 
-  function initLanguageSwitcher() {
+  function initLanguageDropdown() {
     const dropdown = document.getElementById('lang-dropdown');
     const trigger = document.getElementById('lang-trigger');
+    if (!dropdown || !trigger) return;
 
-    let saved = DEFAULT_LANG;
-    try {
-      const stored = localStorage.getItem(STORAGE_KEY);
-      if (stored === 'fr' || stored === 'en') saved = stored;
-    } catch {
-      // Ignore storage errors
-    }
-
-    if (dropdown && trigger) {
-      trigger.addEventListener('click', (e) => {
-        e.stopPropagation();
-        const willOpen = !dropdown.classList.contains('is-open');
-        dropdown.classList.toggle('is-open', willOpen);
-        trigger.setAttribute('aria-expanded', String(willOpen));
-      });
-
-      document.addEventListener('click', (e) => {
-        if (dropdown.classList.contains('is-open') && !dropdown.contains(e.target)) {
-          closeLangDropdown();
-        }
-      });
-
-      document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape' && dropdown.classList.contains('is-open')) {
-          closeLangDropdown();
-          trigger.focus();
-        }
-      });
-    }
-
-    document.querySelectorAll('.lang-option').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        applyTranslations(btn.dataset.lang);
-        closeLangDropdown();
-      });
+    trigger.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const willOpen = !dropdown.classList.contains('is-open');
+      dropdown.classList.toggle('is-open', willOpen);
+      trigger.setAttribute('aria-expanded', String(willOpen));
     });
 
-    applyTranslations(saved);
+    document.addEventListener('click', (e) => {
+      if (dropdown.classList.contains('is-open') && !dropdown.contains(e.target)) {
+        closeLangDropdown();
+      }
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && dropdown.classList.contains('is-open')) {
+        closeLangDropdown();
+        trigger.focus();
+      }
+    });
   }
 
   function initFaq() {
@@ -322,9 +264,10 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+    syncContactLinks();
     initHeader();
     initTestimonialsWall();
-    initLanguageSwitcher();
+    initLanguageDropdown();
     initFaq();
     initReveal();
   });

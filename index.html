@@ -12,6 +12,9 @@
   <meta name="geo.position" content="31.6295;-7.9811">
   <meta name="ICBM" content="31.6295, -7.9811">
   <link rel="canonical" href="https://w9mustafa-arch.github.io/zaygo/">
+  <link rel="alternate" hreflang="fr" href="https://w9mustafa-arch.github.io/zaygo/">
+  <link rel="alternate" hreflang="en" href="https://w9mustafa-arch.github.io/zaygo/en/">
+  <link rel="alternate" hreflang="x-default" href="https://w9mustafa-arch.github.io/zaygo/">
 
   <!-- Open Graph / WhatsApp & Social Preview -->
   <meta property="og:type" content="website">
@@ -48,7 +51,7 @@
     .hero-bg{background:#090b0f url("data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAAAQCgCdASpAACQAPpE8l0klo6IhN/qtULASCWUAvgQ4RSjGYEfDw7iQu2H1RrP/q/0R3TwGILnF20u/Z7knrskE+iS9ImgixDU8BnsA6t4m/7gFQoCMGtvzAAD++jobZ4GAh14j9yR7RmdC/KevPNWBcvgcbf6DfEuu1r1dBg0iTk3LOOfb0tYOQtDwqrV98dG+Wqh4A/Q9dHrfQ4cZTs6/upFK+XdY/yxtPJ6eRPVMKf/FwBuOA/OH1tPv4mf1aaKv4Rpzcfy5b1ZTgxmuXE7cpe23hUGRYhJMB80qQ1ygsSxXCxZEWjP3KPTQeoZ8wdxZsGmvOzyQpYBnpp3G7ArnSFAAAA==") 72% center/cover no-repeat}
     @media (max-width:768px){.hero-bg{background-position:76% 32%}}
   </style>
-  <link rel="stylesheet" href="css/styles.css?v=38">
+  <link rel="stylesheet" href="css/styles.css?v=39">
 
   <!-- Structured Data (Schema.org JSON-LD) -->
   <script type="application/ld+json">
@@ -61,7 +64,7 @@
         "url": "https://w9mustafa-arch.github.io/zaygo/",
         "name": "ZAYGO Marrakech",
         "description": "Service de livraison express personnelle 24h/24 à Marrakech : restaurants, pharmacie, supermarchés, colis, fleurs et achats sur mesure.",
-        "inLanguage": ["fr-MA", "en"]
+        "inLanguage": "fr"
       },
       {
         "@type": "LocalBusiness",
@@ -165,6 +168,7 @@
       {
         "@type": "FAQPage",
         "@id": "https://w9mustafa-arch.github.io/zaygo/#faq",
+        "inLanguage": "fr",
         "mainEntity": [
           {
             "@type": "Question",
@@ -213,7 +217,7 @@
   </script>
 </head>
 <body>
-  <a href="#main-content" class="skip-link" data-i18n="a11y.skipToContent">Aller au contenu principal</a>
+  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
 
   <!-- Header -->
   <header id="site-header" class="site-header">
@@ -222,12 +226,12 @@
         <img src="assets/brand/zaygo-logo-dark.svg?v=2" alt="ZAYGO" class="brand-lockup-img" width="133" height="26" decoding="sync">
       </a>
 
-      <nav class="primary-nav" data-i18n-aria="a11y.mainNav" aria-label="Navigation principale">
-        <a href="#top" class="nav-link" aria-current="page" data-i18n="nav.home">Accueil</a>
-        <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
-        <a href="#comment-ca-marche" class="nav-link" data-i18n="nav.howItWorks">Comment ça marche</a>
-        <a href="#avis" class="nav-link" data-i18n="nav.reviews">Avis</a>
-        <a href="#faq" class="nav-link" data-i18n="nav.faq">FAQ</a>
+      <nav class="primary-nav" aria-label="Navigation principale">
+        <a href="#top" class="nav-link" aria-current="page">Accueil</a>
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#comment-ca-marche" class="nav-link">Comment ça marche</a>
+        <a href="#avis" class="nav-link">Avis</a>
+        <a href="#faq" class="nav-link">FAQ</a>
       </nav>
 
       <div class="header-actions">
@@ -239,7 +243,6 @@
             aria-haspopup="menu"
             aria-expanded="false"
             aria-controls="lang-menu"
-            data-i18n-aria="a11y.languageSwitch"
             aria-label="Changer de langue"
           >
             <svg class="lang-globe" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -254,20 +257,20 @@
           </button>
 
           <div id="lang-menu" class="lang-menu" role="menu" aria-labelledby="lang-trigger">
-            <button type="button" id="lang-fr" class="lang-option is-active" role="menuitemradio" data-lang="fr" aria-checked="true">
+            <a id="lang-fr" href="./" hreflang="fr" lang="fr" class="lang-option is-active" role="menuitem" aria-current="page">
               <span>Français</span>
               <span class="lang-option-dot" aria-hidden="true"></span>
-            </button>
-            <button type="button" id="lang-en" class="lang-option" role="menuitemradio" data-lang="en" aria-checked="false">
+            </a>
+            <a id="lang-en" href="en/" hreflang="en" lang="en" class="lang-option" role="menuitem">
               <span>English</span>
               <span class="lang-option-dot" aria-hidden="true"></span>
-            </button>
+            </a>
           </div>
         </div>
 
         <a
           id="header-whatsapp-cta"
-          href="https://wa.me/212600000000"
+          href="https://wa.me/212600000000?text=Bonjour%20Zaygo%20Marrakech%2C%20je%20souhaite%20passer%20une%20commande%20de%20livraison."
           target="_blank"
           rel="noopener noreferrer"
           class="btn btn--whatsapp btn--sm header-cta"
@@ -275,10 +278,10 @@
           <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
           </svg>
-          <span data-i18n="nav.whatsappBtn">WhatsApp</span>
+          <span>WhatsApp</span>
         </a>
 
-        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" data-i18n-aria="a11y.openMenu" aria-label="Ouvrir le menu">
+        <button type="button" id="menu-toggle" class="menu-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Ouvrir le menu">
           <span class="menu-bars" aria-hidden="true">
             <span class="menu-bar menu-bar--top"></span>
             <span class="menu-bar menu-bar--mid"></span>
@@ -298,38 +301,38 @@
     </div>
 
     <div class="mobile-drawer-sheet">
-      <nav class="mobile-drawer-links" data-i18n-aria="a11y.mainNav" aria-label="Navigation principale">
+      <nav class="mobile-drawer-links" aria-label="Navigation principale">
         <a href="#top" class="drawer-link" style="--i: 0">
           <span class="drawer-link-num">01</span>
-          <span class="drawer-link-text" data-i18n="nav.home">Accueil</span>
+          <span class="drawer-link-text">Accueil</span>
           <svg class="drawer-link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
           </svg>
         </a>
         <a href="#services" class="drawer-link" style="--i: 1">
           <span class="drawer-link-num">02</span>
-          <span class="drawer-link-text" data-i18n="nav.services">Services</span>
+          <span class="drawer-link-text">Services</span>
           <svg class="drawer-link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
           </svg>
         </a>
         <a href="#comment-ca-marche" class="drawer-link" style="--i: 2">
           <span class="drawer-link-num">03</span>
-          <span class="drawer-link-text" data-i18n="nav.howItWorks">Comment ça marche</span>
+          <span class="drawer-link-text">Comment ça marche</span>
           <svg class="drawer-link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
           </svg>
         </a>
         <a href="#avis" class="drawer-link" style="--i: 3">
           <span class="drawer-link-num">04</span>
-          <span class="drawer-link-text" data-i18n="nav.reviews">Avis</span>
+          <span class="drawer-link-text">Avis</span>
           <svg class="drawer-link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
           </svg>
         </a>
         <a href="#faq" class="drawer-link" style="--i: 4">
           <span class="drawer-link-num">05</span>
-          <span class="drawer-link-text" data-i18n="nav.faq">FAQ</span>
+          <span class="drawer-link-text">FAQ</span>
           <svg class="drawer-link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M7 17 17 7"/><path d="M7 7h10v10"/>
           </svg>
@@ -339,7 +342,7 @@
       <div class="mobile-drawer-footer">
         <a
           id="drawer-whatsapp-btn"
-          href="https://wa.me/212600000000"
+          href="https://wa.me/212600000000?text=Bonjour%20Zaygo%20Marrakech%2C%20je%20souhaite%20passer%20une%20commande%20de%20livraison."
           target="_blank"
           rel="noopener noreferrer"
           class="btn btn--whatsapp btn--lg btn--full"
@@ -347,9 +350,9 @@
           <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
           </svg>
-          <span data-i18n="hero.whatsappBtn">Commander sur WhatsApp</span>
+          <span>Commander sur WhatsApp</span>
         </a>
-        <p class="mobile-drawer-meta" data-i18n="hero.kicker">Marrakech • Livraison 24h/24</p>
+        <p class="mobile-drawer-meta">Marrakech • Livraison 24h/24</p>
       </div>
     </div>
   </div>
@@ -362,7 +365,6 @@
           <source srcset="assets/images/hero-rider-bg.webp" type="image/webp">
           <img
             src="assets/images/hero-rider-bg.jpg"
-            data-i18n-alt="hero.heroImgAlt"
             alt="Coursier Zaygo à moto livrant une commande à Marrakech la nuit"
             width="1344"
             height="756"
@@ -376,16 +378,16 @@
       <div class="hero-main">
         <div class="container">
           <div class="hero-content">
-            <p class="hero-kicker" data-i18n="hero.kicker">Marrakech • Livraison 24h/24</p>
-            <h1 class="hero-title" data-i18n="hero.title">Livraison rapide, partout à Marrakech!</h1>
-            <p class="hero-lead" data-i18n="hero.lead">
+            <p class="hero-kicker">Marrakech • Livraison 24h/24</p>
+            <h1 class="hero-title">Livraison rapide, partout à Marrakech!</h1>
+            <p class="hero-lead">
               Repas, courses, pharmacie, fleurs et bien plus encore. Profitez d’une livraison en moins de 45 minutes, de jour comme de nuit, partout à Marrakech.
             </p>
 
             <div class="hero-actions">
               <a
                 id="hero-whatsapp-btn"
-                href="https://wa.me/212600000000"
+                href="https://wa.me/212600000000?text=Bonjour%20Zaygo%20Marrakech%2C%20je%20souhaite%20passer%20une%20commande%20de%20livraison."
                 target="_blank"
                 rel="noopener noreferrer"
                 class="btn btn--whatsapp btn--lg"
@@ -393,7 +395,7 @@
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                   <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
                 </svg>
-                <span data-i18n="hero.whatsappBtn">Commander sur WhatsApp</span>
+                <span>Commander sur WhatsApp</span>
               </a>
             </div>
           </div>
@@ -402,33 +404,33 @@
 
       <div class="hero-metrics-wrap">
         <div class="container">
-          <div class="hero-metrics" role="region" data-i18n-aria="a11y.keyMetrics" aria-label="Chiffres clés">
+          <div class="hero-metrics" role="region" aria-label="Chiffres clés">
             <div class="hero-metric">
               <span class="hero-metric-value">
-                <span class="hero-metric-num" data-i18n="proof.stat1NumA">24</span><span data-i18n="proof.stat1Sep">h/</span><span class="hero-metric-num" data-i18n="proof.stat1NumB">24</span>
+                <span class="hero-metric-num">24</span><span>h/</span><span class="hero-metric-num">24</span>
               </span>
-              <span class="hero-metric-label" data-i18n="proof.stat1Label">Disponible</span>
+              <span class="hero-metric-label">Disponible</span>
             </div>
 
             <div class="hero-metric">
               <span class="hero-metric-value">
-                <span class="hero-metric-num" data-i18n="proof.stat2Num">45</span><span data-i18n="proof.stat2Unit">min</span>
+                <span class="hero-metric-num">45</span><span>min</span>
               </span>
-              <span class="hero-metric-label" data-i18n="proof.stat2Label">Délai livraison</span>
+              <span class="hero-metric-label">Délai livraison</span>
             </div>
 
             <div class="hero-metric">
               <span class="hero-metric-value">
-                <span class="hero-metric-num" data-i18n="proof.stat3Num">7</span><span data-i18n="proof.stat3Unit">+</span>
+                <span class="hero-metric-num">7</span><span>+</span>
               </span>
-              <span class="hero-metric-label" data-i18n="proof.stat3Label">Services</span>
+              <span class="hero-metric-label">Services</span>
             </div>
 
             <div class="hero-metric hero-metric--hide-sm">
               <span class="hero-metric-value">
-                <span class="hero-metric-num" data-i18n="proof.stat4Num">100</span><span data-i18n="proof.stat4Unit">%</span>
+                <span class="hero-metric-num">100</span><span>%</span>
               </span>
-              <span class="hero-metric-label" data-i18n="proof.stat4Label">Marrakech</span>
+              <span class="hero-metric-label">Marrakech</span>
             </div>
           </div>
         </div>
@@ -439,9 +441,9 @@
     <section id="services" class="section">
       <div class="container">
         <div class="section-header section-header--left reveal">
-          <span class="eyebrow" data-i18n="services.eyebrow">Nos services</span>
-          <h2 class="section-title" data-i18n="services.title">Votre livraison à Marrakech, en un message</h2>
-          <p class="section-subtitle" data-i18n="services.subtitle">
+          <span class="eyebrow">Nos services</span>
+          <h2 class="section-title">Votre livraison à Marrakech, en un message</h2>
+          <p class="section-subtitle">
             Fast-food chaud, courses, pharmacie de garde ou fleurs : un coursier achète sur place et vous livre en moins de 45 min.
           </p>
         </div>
@@ -454,7 +456,6 @@
                 <source srcset="assets/images/services/food.webp?v=4" type="image/webp">
                 <img
                   src="assets/images/services/food.jpg?v=4"
-                  data-i18n-alt="services.mcdonaldsImgAlt"
                   alt="Livraison McDonald’s à Marrakech : burger chaud, frites croustillantes et commande rapide avec Zaygo"
                   width="960"
                   height="540"
@@ -465,14 +466,14 @@
             </div>
             <div class="service-card-body">
               <div class="service-card-copy">
-                <h3 class="service-title" data-i18n="services.mcdonaldsTitle">McDonald’s</h3>
-                <p class="service-desc" data-i18n="services.mcdonaldsDesc">
+                <h3 class="service-title">McDonald’s</h3>
+                <p class="service-desc">
                   Big Mac, McChicken, frites chaudes ou McFlurry : votre menu est récupéré au comptoir et livré chez vous encore chaud, de jour comme de nuit.
                 </p>
               </div>
               <div class="service-card-actions">
                 <a
-                  href="https://wa.me/212600000000"
+                  href="https://wa.me/212600000000?text=Bonjour%20Zaygo%20Marrakech%2C%20je%20souhaite%20commander%20%3A%20McDonald%E2%80%99s."
                   target="_blank"
                   rel="noopener noreferrer"
                   class="service-wa-btn"
@@ -481,13 +482,11 @@
                   <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
                   </svg>
-                  <span data-i18n="services.whatsappBtn">Commander sur WhatsApp</span>
+                  <span>Commander sur WhatsApp</span>
                 </a>
                 <button
                   type="button"
                   class="service-voir-btn"
-                  data-i18n-title="services.voirTitle"
-                  data-i18n-aria="services.voirMcdonaldsAria"
                   title="Voir"
                   aria-label="Voir — McDonald’s"
                 >
@@ -507,7 +506,6 @@
                 <source srcset="assets/images/services/kfc.webp?v=2" type="image/webp">
                 <img
                   src="assets/images/services/kfc.jpg?v=2"
-                  data-i18n-alt="services.kfcImgAlt"
                   alt="Livraison KFC à Marrakech : bucket de poulet croustillant, tenders et frites livrés chauds par Zaygo"
                   width="960"
                   height="540"
@@ -518,14 +516,14 @@
             </div>
             <div class="service-card-body">
               <div class="service-card-copy">
-                <h3 class="service-title" data-i18n="services.kfcTitle">KFC</h3>
-                <p class="service-desc" data-i18n="services.kfcDesc">
+                <h3 class="service-title">KFC</h3>
+                <p class="service-desc">
                   Buckets, tenders croustillants et burgers fraîchement préparés. Commandez en un message et profitez d’une livraison express en sac isotherme.
                 </p>
               </div>
               <div class="service-card-actions">
                 <a
-                  href="https://wa.me/212600000000"
+                  href="https://wa.me/212600000000?text=Bonjour%20Zaygo%20Marrakech%2C%20je%20souhaite%20commander%20%3A%20KFC."
                   target="_blank"
                   rel="noopener noreferrer"
                   class="service-wa-btn"
@@ -534,13 +532,11 @@
                   <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
                   </svg>
-                  <span data-i18n="services.whatsappBtn">Commander sur WhatsApp</span>
+                  <span>Commander sur WhatsApp</span>
                 </a>
                 <button
                   type="button"
                   class="service-voir-btn"
-                  data-i18n-title="services.voirTitle"
-                  data-i18n-aria="services.voirKfcAria"
                   title="Voir"
                   aria-label="Voir — KFC"
                 >
@@ -560,7 +556,6 @@
                 <source srcset="assets/images/services/pizza-hut.webp?v=2" type="image/webp">
                 <img
                   src="assets/images/services/pizza-hut.jpg?v=2"
-                  data-i18n-alt="services.pizzahutImgAlt"
                   alt="Livraison Pizza Hut à Marrakech : pizza Pan chaude et fromage fondant livrée rapidement chez vous"
                   width="960"
                   height="540"
@@ -571,14 +566,14 @@
             </div>
             <div class="service-card-body">
               <div class="service-card-copy">
-                <h3 class="service-title" data-i18n="services.pizzahutTitle">Pizza Hut</h3>
-                <p class="service-desc" data-i18n="services.pizzahutDesc">
+                <h3 class="service-title">Pizza Hut</h3>
+                <p class="service-desc">
                   Pâte Pan généreuse, Cheesy Crust et entrées chaudes sorties du four. Votre coursier récupère votre pizza à Marrakech et vous l’apporte rapidement.
                 </p>
               </div>
               <div class="service-card-actions">
                 <a
-                  href="https://wa.me/212600000000"
+                  href="https://wa.me/212600000000?text=Bonjour%20Zaygo%20Marrakech%2C%20je%20souhaite%20commander%20%3A%20Pizza%20Hut."
                   target="_blank"
                   rel="noopener noreferrer"
                   class="service-wa-btn"
@@ -587,13 +582,11 @@
                   <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
                   </svg>
-                  <span data-i18n="services.whatsappBtn">Commander sur WhatsApp</span>
+                  <span>Commander sur WhatsApp</span>
                 </a>
                 <button
                   type="button"
                   class="service-voir-btn"
-                  data-i18n-title="services.voirTitle"
-                  data-i18n-aria="services.voirPizzahutAria"
                   title="Voir"
                   aria-label="Voir — Pizza Hut"
                 >
@@ -613,7 +606,6 @@
                 <source srcset="assets/images/services/groceries.webp" type="image/webp">
                 <img
                   src="assets/images/services/groceries.jpg"
-                  data-i18n-alt="services.groceriesImgAlt"
                   alt="Livraison courses à Marrakech : achats Marjane, Carrefour et BIM livrés à domicile avec ticket officiel"
                   width="960"
                   height="540"
@@ -624,14 +616,14 @@
             </div>
             <div class="service-card-body">
               <div class="service-card-copy">
-                <h3 class="service-title" data-i18n="services.groceriesTitle">Courses</h3>
-                <p class="service-desc" data-i18n="services.groceriesDesc">
+                <h3 class="service-title">Courses</h3>
+                <p class="service-desc">
                   Marjane, Carrefour, BIM ou épicerie de quartier : envoyez votre liste, nous faisons vos courses avec soin et vous remettons le ticket officiel.
                 </p>
               </div>
               <div class="service-card-actions">
                 <a
-                  href="https://wa.me/212600000000"
+                  href="https://wa.me/212600000000?text=Bonjour%20Zaygo%20Marrakech%2C%20je%20souhaite%20commander%20%3A%20Courses."
                   target="_blank"
                   rel="noopener noreferrer"
                   class="service-wa-btn"
@@ -640,13 +632,11 @@
                   <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
                   </svg>
-                  <span data-i18n="services.whatsappBtn">Commander sur WhatsApp</span>
+                  <span>Commander sur WhatsApp</span>
                 </a>
                 <button
                   type="button"
                   class="service-voir-btn"
-                  data-i18n-title="services.voirTitle"
-                  data-i18n-aria="services.voirGroceriesAria"
                   title="Voir"
                   aria-label="Voir — Courses"
                 >
@@ -666,7 +656,6 @@
                 <source srcset="assets/images/services/pharmacy.webp" type="image/webp">
                 <img
                   src="assets/images/services/pharmacy.jpg"
-                  data-i18n-alt="services.pharmacyImgAlt"
                   alt="Livraison pharmacie à Marrakech 24h/24 : médicaments et parapharmacie livrés avec soin"
                   width="960"
                   height="540"
@@ -677,14 +666,14 @@
             </div>
             <div class="service-card-body">
               <div class="service-card-copy">
-                <h3 class="service-title" data-i18n="services.pharmacyTitle">Pharmacie</h3>
-                <p class="service-desc" data-i18n="services.pharmacyDesc">
+                <h3 class="service-title">Pharmacie</h3>
+                <p class="service-desc">
                   Médicaments, parapharmacie et pharmacies de garde 24h/24 à Marrakech. Un service prioritaire, discret et fiable dès que vous en avez besoin.
                 </p>
               </div>
               <div class="service-card-actions">
                 <a
-                  href="https://wa.me/212600000000"
+                  href="https://wa.me/212600000000?text=Bonjour%20Zaygo%20Marrakech%2C%20je%20souhaite%20commander%20%3A%20Pharmacie."
                   target="_blank"
                   rel="noopener noreferrer"
                   class="service-wa-btn"
@@ -693,13 +682,11 @@
                   <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
                   </svg>
-                  <span data-i18n="services.whatsappBtn">Commander sur WhatsApp</span>
+                  <span>Commander sur WhatsApp</span>
                 </a>
                 <button
                   type="button"
                   class="service-voir-btn"
-                  data-i18n-title="services.voirTitle"
-                  data-i18n-aria="services.voirPharmacyAria"
                   title="Voir"
                   aria-label="Voir — Pharmacie"
                 >
@@ -719,7 +706,6 @@
                 <source srcset="assets/images/services/flowers.webp" type="image/webp">
                 <img
                   src="assets/images/services/flowers.jpg"
-                  data-i18n-alt="services.flowersImgAlt"
                   alt="Livraison fleurs à Marrakech : bouquets frais, roses et compositions sur mesure par Zaygo"
                   width="960"
                   height="540"
@@ -730,14 +716,14 @@
             </div>
             <div class="service-card-body">
               <div class="service-card-copy">
-                <h3 class="service-title" data-i18n="services.flowersTitle">Fleurs</h3>
-                <p class="service-desc" data-i18n="services.flowersDesc">
+                <h3 class="service-title">Fleurs</h3>
+                <p class="service-desc">
                   Bouquets frais, roses élégantes et compositions sur mesure sélectionnés chez les meilleurs fleuristes pour marquer chaque attention à temps.
                 </p>
               </div>
               <div class="service-card-actions">
                 <a
-                  href="https://wa.me/212600000000"
+                  href="https://wa.me/212600000000?text=Bonjour%20Zaygo%20Marrakech%2C%20je%20souhaite%20commander%20%3A%20Fleurs."
                   target="_blank"
                   rel="noopener noreferrer"
                   class="service-wa-btn"
@@ -746,13 +732,11 @@
                   <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                     <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
                   </svg>
-                  <span data-i18n="services.whatsappBtn">Commander sur WhatsApp</span>
+                  <span>Commander sur WhatsApp</span>
                 </a>
                 <button
                   type="button"
                   class="service-voir-btn"
-                  data-i18n-title="services.voirTitle"
-                  data-i18n-aria="services.voirFlowersAria"
                   title="Voir"
                   aria-label="Voir — Fleurs"
                 >
@@ -776,7 +760,6 @@
             <source srcset="assets/images/service-spread.webp" type="image/webp">
             <img
               src="assets/images/service-spread.jpg"
-              data-i18n-alt="concierge.imgAlt"
               alt="Assortiment de livraisons Zaygo sur pierre sombre : sac repas, pochette pharmacie, colis scellé et bouquet de fleurs"
               width="1344"
               height="756"
@@ -786,17 +769,17 @@
           </picture>
           <div class="showcase-caption">
             <div>
-              <strong data-i18n="concierge.captionTitle">Repas, pharmacie, colis &amp; fleurs</strong>
-              <span data-i18n="concierge.captionSub">Acheté sur place par votre coursier</span>
+              <strong>Repas, pharmacie, colis &amp; fleurs</strong>
+              <span>Acheté sur place par votre coursier</span>
             </div>
-            <span class="showcase-badge" data-i18n="concierge.captionBadge">24h/24</span>
+            <span class="showcase-badge">24h/24</span>
           </div>
         </div>
 
         <div class="reveal">
-          <span class="eyebrow" data-i18n="concierge.eyebrow">Notre modèle</span>
-          <h2 class="section-title" data-i18n="concierge.title">Un acheteur personnel dédié à chaque commande</h2>
-          <p class="section-subtitle" data-i18n="concierge.subtitle">
+          <span class="eyebrow">Notre modèle</span>
+          <h2 class="section-title">Un acheteur personnel dédié à chaque commande</h2>
+          <p class="section-subtitle">
             Contrairement aux plateformes limitées à un catalogue fermé, Zaygo achète exactement ce que vous demandez dans l’enseigne de votre choix.
           </p>
 
@@ -808,8 +791,8 @@
                 </svg>
               </span>
               <div>
-                <h3 class="point-title" data-i18n="concierge.p1Title">Achat sur mesure sans catalogue bloqué</h3>
-                <p class="point-text" data-i18n="concierge.p1Text">Précisez la marque, la taille ou l’alternative souhaitée. En cas de rupture, le coursier vous appelle avant d’acheter.</p>
+                <h3 class="point-title">Achat sur mesure sans catalogue bloqué</h3>
+                <p class="point-text">Précisez la marque, la taille ou l’alternative souhaitée. En cas de rupture, le coursier vous appelle avant d’acheter.</p>
               </div>
             </li>
             <li>
@@ -819,8 +802,8 @@
                 </svg>
               </span>
               <div>
-                <h3 class="point-title" data-i18n="concierge.p2Title">Transparence totale sur le prix en magasin</h3>
-                <p class="point-text" data-i18n="concierge.p2Text">Vous réglez le montant réel affiché sur le ticket de caisse du magasin, plus uniquement les frais de livraison Zaygo.</p>
+                <h3 class="point-title">Transparence totale sur le prix en magasin</h3>
+                <p class="point-text">Vous réglez le montant réel affiché sur le ticket de caisse du magasin, plus uniquement les frais de livraison Zaygo.</p>
               </div>
             </li>
             <li>
@@ -830,15 +813,15 @@
                 </svg>
               </span>
               <div>
-                <h3 class="point-title" data-i18n="concierge.p3Title">Livraison directe jusqu’à votre adresse</h3>
-                <p class="point-text" data-i18n="concierge.p3Text">Remise en main propre à domicile, au bureau, à votre hôtel ou votre riad partout à Marrakech, 24h/24.</p>
+                <h3 class="point-title">Livraison directe jusqu’à votre adresse</h3>
+                <p class="point-text">Remise en main propre à domicile, au bureau, à votre hôtel ou votre riad partout à Marrakech, 24h/24.</p>
               </div>
             </li>
           </ul>
 
           <a
             id="concierge-whatsapp-btn"
-            href="https://wa.me/212600000000"
+            href="https://wa.me/212600000000?text=Bonjour%20Zaygo%20Marrakech%2C%20je%20souhaite%20passer%20une%20commande%20de%20livraison."
             target="_blank"
             rel="noopener noreferrer"
             class="btn btn--whatsapp"
@@ -846,7 +829,7 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
             </svg>
-            <span data-i18n="hero.whatsappBtn">Commander sur WhatsApp</span>
+            <span>Commander sur WhatsApp</span>
           </a>
         </div>
       </div>
@@ -856,9 +839,9 @@
     <section id="comment-ca-marche" class="section">
       <div class="container">
         <div class="section-header section-header--left reveal">
-          <span class="eyebrow" data-i18n="steps.eyebrow">Comment ça marche</span>
-          <h2 class="section-title" data-i18n="steps.title">Commandez en 3 étapes simples</h2>
-          <p class="section-subtitle" data-i18n="steps.subtitle">Choisissez votre produit et envoyez-nous votre commande sur WhatsApp — on s’occupe du reste.</p>
+          <span class="eyebrow">Comment ça marche</span>
+          <h2 class="section-title">Commandez en 3 étapes simples</h2>
+          <p class="section-subtitle">Choisissez votre produit et envoyez-nous votre commande sur WhatsApp — on s’occupe du reste.</p>
         </div>
 
         <div class="steps-grid">
@@ -872,12 +855,12 @@
                 </span>
                 <span class="step-num">01</span>
               </div>
-              <h3 class="step-title" data-i18n="steps.s1Title">Choisissez et envoyez sur WhatsApp</h3>
-              <p class="step-desc" data-i18n="steps.s1Desc">
+              <h3 class="step-title">Choisissez et envoyez sur WhatsApp</h3>
+              <p class="step-desc">
                 Choisissez le produit ou l’enseigne souhaitée (McDonald’s, KFC, Pizza Hut, courses, pharmacie ou fleurs) et envoyez-nous votre commande sur WhatsApp avec votre adresse.
               </p>
             </div>
-            <span class="step-meta step-meta--green"><span class="step-meta-dot" aria-hidden="true"></span><span data-i18n="steps.s1Badge">1 min • WhatsApp</span></span>
+            <span class="step-meta step-meta--green"><span class="step-meta-dot" aria-hidden="true"></span><span>1 min • WhatsApp</span></span>
           </article>
 
           <article class="step-card reveal">
@@ -888,12 +871,12 @@
                 </span>
                 <span class="step-num">02</span>
               </div>
-              <h3 class="step-title" data-i18n="steps.s2Title">Votre coursier achète sur place</h3>
-              <p class="step-desc" data-i18n="steps.s2Desc">
+              <h3 class="step-title">Votre coursier achète sur place</h3>
+              <p class="step-desc">
                 Un livreur Zaygo se rend immédiatement sur place, règle votre commande et récupère le ticket de caisse officiel.
               </p>
             </div>
-            <span class="step-meta"><span class="step-meta-dot" aria-hidden="true"></span><span data-i18n="steps.s2Badge">Ticket officiel</span></span>
+            <span class="step-meta"><span class="step-meta-dot" aria-hidden="true"></span><span>Ticket officiel</span></span>
           </article>
 
           <article class="step-card reveal">
@@ -904,12 +887,12 @@
                 </span>
                 <span class="step-num">03</span>
               </div>
-              <h3 class="step-title" data-i18n="steps.s3Title">Livré chez vous en moins de 45 min</h3>
-              <p class="step-desc" data-i18n="steps.s3Desc">
+              <h3 class="step-title">Livré chez vous en moins de 45 min</h3>
+              <p class="step-desc">
                 Recevez votre commande directement à votre adresse partout à Marrakech et payez simplement à la livraison, en toute transparence.
               </p>
             </div>
-            <span class="step-meta"><span class="step-meta-dot" aria-hidden="true"></span><span data-i18n="steps.s3Badge">&lt; 45 min • Marrakech</span></span>
+            <span class="step-meta"><span class="step-meta-dot" aria-hidden="true"></span><span>&lt; 45 min • Marrakech</span></span>
           </article>
         </div>
       </div>
@@ -919,14 +902,14 @@
     <section id="avis" class="section section--tinted testimonials-section">
       <div class="container">
         <div class="section-header section-header--left reveal">
-          <span class="eyebrow" data-i18n="reviews.eyebrow">Avis clients</span>
-          <h2 class="section-title" data-i18n="reviews.title">Des avis qui parlent d’eux-mêmes</h2>
-          <p class="section-subtitle" data-i18n="reviews.subtitle">
+          <span class="eyebrow">Avis clients</span>
+          <h2 class="section-title">Des avis qui parlent d’eux-mêmes</h2>
+          <p class="section-subtitle">
             Découvrez pourquoi nos clients à Marrakech font confiance à Zaygo pour leurs repas, courses et urgences, 24h/24.
           </p>
         </div>
 
-        <div class="testimonials-wall reveal" id="testimonials-wall" role="region" data-i18n-aria="reviews.eyebrow" aria-label="Avis clients">
+        <div class="testimonials-wall reveal" id="testimonials-wall" role="region" aria-label="Avis clients">
           <!-- Column 1 (Primary source for SEO & mobile, cloned for seamless loop) -->
           <div class="testimonials-col testimonials-col--1">
             <div class="testimonials-track testimonials-track--base" id="testimonials-track-1">
@@ -939,14 +922,14 @@
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                   </div>
-                  <p class="testimonial-quote" data-i18n="reviews.r1Quote">
+                  <p class="testimonial-quote">
                     « Très bon service à Marrakech. Très rapide… service professionnel et de confiance. Je recommande vivement. »
                   </p>
                   <footer class="testimonial-footer">
                     <span class="testimonial-avatar" aria-hidden="true">M</span>
                     <div>
                       <cite class="testimonial-author">Mjid</cite>
-                      <span class="testimonial-role" data-i18n="reviews.googleLabel">Avis Google</span>
+                      <span class="testimonial-role">Avis Google</span>
                     </div>
                   </footer>
                 </article>
@@ -959,14 +942,14 @@
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                   </div>
-                  <p class="testimonial-quote" data-i18n="reviews.r2Quote">
+                  <p class="testimonial-quote">
                     « Le service est toujours à la hauteur, des livreurs respectueux et très professionnels. Ils veillent même sur la qualité du produit en cours de livraison, je ne les changerai jamais. »
                   </p>
                   <footer class="testimonial-footer">
                     <span class="testimonial-avatar" aria-hidden="true">NB</span>
                     <div>
                       <cite class="testimonial-author">Nada Bardia</cite>
-                      <span class="testimonial-role" data-i18n="reviews.localGuideLabel">Local Guide • Avis Google</span>
+                      <span class="testimonial-role">Local Guide • Avis Google</span>
                     </div>
                   </footer>
                 </article>
@@ -979,14 +962,14 @@
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                   </div>
-                  <p class="testimonial-quote" data-i18n="reviews.r3Quote">
+                  <p class="testimonial-quote">
                     « Très bon service, sérieux, ponctuel et réactif. Je le recommande. »
                   </p>
                   <footer class="testimonial-footer">
                     <span class="testimonial-avatar" aria-hidden="true">MC</span>
                     <div>
                       <cite class="testimonial-author">Mayara Comedy</cite>
-                      <span class="testimonial-role" data-i18n="reviews.googleLabel">Avis Google</span>
+                      <span class="testimonial-role">Avis Google</span>
                     </div>
                   </footer>
                 </article>
@@ -999,14 +982,14 @@
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                   </div>
-                  <p class="testimonial-quote" data-i18n="reviews.r4Quote">
+                  <p class="testimonial-quote">
                     « C’est très utile, engagement facile, livraison rapide et très bon service. »
                   </p>
                   <footer class="testimonial-footer">
                     <span class="testimonial-avatar" aria-hidden="true">NN</span>
                     <div>
                       <cite class="testimonial-author">Nock Nock</cite>
-                      <span class="testimonial-role" data-i18n="reviews.googleLabel">Avis Google</span>
+                      <span class="testimonial-role">Avis Google</span>
                     </div>
                   </footer>
                 </article>
@@ -1019,14 +1002,14 @@
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                   </div>
-                  <p class="testimonial-quote" data-i18n="reviews.r5Quote">
+                  <p class="testimonial-quote">
                     « Le service était très bon. La nourriture est arrivée à l’heure et tout était parfait. Merci ! »
                   </p>
                   <footer class="testimonial-footer">
                     <span class="testimonial-avatar" aria-hidden="true">NH</span>
                     <div>
                       <cite class="testimonial-author">Najma H</cite>
-                      <span class="testimonial-role" data-i18n="reviews.googleLabel">Avis Google</span>
+                      <span class="testimonial-role">Avis Google</span>
                     </div>
                   </footer>
                 </article>
@@ -1039,14 +1022,14 @@
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
                   </div>
-                  <p class="testimonial-quote" data-i18n="reviews.r6Quote">
+                  <p class="testimonial-quote">
                     « Je suis très satisfaite du service. Réponse rapide et arrivée en quelques minutes. »
                   </p>
                   <footer class="testimonial-footer">
                     <span class="testimonial-avatar" aria-hidden="true">BM</span>
                     <div>
                       <cite class="testimonial-author">Best Moshwe</cite>
-                      <span class="testimonial-role" data-i18n="reviews.googleLabel">Avis Google</span>
+                      <span class="testimonial-role">Avis Google</span>
                     </div>
                   </footer>
                 </article>
@@ -1071,76 +1054,76 @@
     <section id="faq" class="section">
       <div class="container faq-layout">
         <div class="faq-intro reveal">
-          <span class="eyebrow" data-i18n="faq.eyebrow">Questions fréquentes</span>
-          <h2 class="section-title" data-i18n="faq.title">Tout savoir avant votre première commande</h2>
-          <p class="section-subtitle" data-i18n="faq.subtitle">
+          <span class="eyebrow">Questions fréquentes</span>
+          <h2 class="section-title">Tout savoir avant votre première commande</h2>
+          <p class="section-subtitle">
             Une question précise sur votre quartier, votre riad ou une commande urgente ? Écrivez-nous directement sur WhatsApp.
           </p>
-          <a id="faq-whatsapp-link" href="https://wa.me/212600000000" target="_blank" rel="noopener noreferrer" class="faq-help-link">
+          <a id="faq-whatsapp-link" href="https://wa.me/212600000000?text=Bonjour%20Zaygo%20Marrakech%2C%20je%20souhaite%20passer%20une%20commande%20de%20livraison." target="_blank" rel="noopener noreferrer" class="faq-help-link">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
             </svg>
-            <span data-i18n="faq.helpLink">Poser une question sur WhatsApp</span>
+            <span>Poser une question sur WhatsApp</span>
           </a>
         </div>
 
         <div class="faq-list reveal">
           <div class="faq-item is-open">
             <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1">
-              <span data-i18n="faq.q1">Comment fonctionne le paiement des articles achetés par le coursier ?</span>
+              <span>Comment fonctionne le paiement des articles achetés par le coursier ?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div id="faq-panel-1" class="faq-panel" aria-hidden="false">
               <div class="faq-panel-inner">
-                <p data-i18n="faq.a1">Le coursier avance ou règle l’achat au restaurant, à la pharmacie ou au supermarché et vous remet le ticket de caisse original. À la livraison, vous payez simplement le total du ticket plus les frais de livraison Zaygo.</p>
+                <p>Le coursier avance ou règle l’achat au restaurant, à la pharmacie ou au supermarché et vous remet le ticket de caisse original. À la livraison, vous payez simplement le total du ticket plus les frais de livraison Zaygo.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2">
-              <span data-i18n="faq.q2">Livrez-vous dans les riads de la Médina, hôtels et villas à Marrakech ?</span>
+              <span>Livrez-vous dans les riads de la Médina, hôtels et villas à Marrakech ?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div id="faq-panel-2" class="faq-panel" aria-hidden="true">
               <div class="faq-panel-inner">
-                <p data-i18n="faq.a2">Oui. Nos coursiers livrent directement à votre riad dans la Médina, à la réception de votre hôtel ou à votre villa (Guéliz, Hivernage, Palmeraie, Majorelle…), sans application ni carte marocaine : un message sur WhatsApp suffit.</p>
+                <p>Oui. Nos coursiers livrent directement à votre riad dans la Médina, à la réception de votre hôtel ou à votre villa (Guéliz, Hivernage, Palmeraie, Majorelle…), sans application ni carte marocaine : un message sur WhatsApp suffit.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3">
-              <span data-i18n="faq.q3">Pouvez-vous livrer des médicaments qui nécessitent une ordonnance ?</span>
+              <span>Pouvez-vous livrer des médicaments qui nécessitent une ordonnance ?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div id="faq-panel-3" class="faq-panel" aria-hidden="true">
               <div class="faq-panel-inner">
-                <p data-i18n="faq.a3">Oui. Pour tout médicament soumis à ordonnance, il suffit de transmettre une photo claire de l’ordonnance (ou de la remettre au coursier avant passage en pharmacie) afin de respecter la réglementation.</p>
+                <p>Oui. Pour tout médicament soumis à ordonnance, il suffit de transmettre une photo claire de l’ordonnance (ou de la remettre au coursier avant passage en pharmacie) afin de respecter la réglementation.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4">
-              <span data-i18n="faq.q4">Et si un produit chez Marjane, BIM ou Carrefour n’est pas disponible ?</span>
+              <span>Et si un produit chez Marjane, BIM ou Carrefour n’est pas disponible ?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div id="faq-panel-4" class="faq-panel" aria-hidden="true">
               <div class="faq-panel-inner">
-                <p data-i18n="faq.a4">Votre coursier vous contacte immédiatement par téléphone ou message depuis le rayon pour vous proposer un produit équivalent ou retirer l’article de votre liste.</p>
+                <p>Votre coursier vous contacte immédiatement par téléphone ou message depuis le rayon pour vous proposer un produit équivalent ou retirer l’article de votre liste.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item">
             <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5">
-              <span data-i18n="faq.q5">Quels sont vos horaires de livraison ?</span>
+              <span>Quels sont vos horaires de livraison ?</span>
               <span class="faq-icon" aria-hidden="true"></span>
             </button>
             <div id="faq-panel-5" class="faq-panel" aria-hidden="true">
               <div class="faq-panel-inner">
-                <p data-i18n="faq.a5">Zaygo est disponible 24h/24 et 7j/7 partout à Marrakech, de jour comme de nuit, y compris les week-ends et jours fériés pour vos repas, courses urgentes et pharmacies de garde.</p>
+                <p>Zaygo est disponible 24h/24 et 7j/7 partout à Marrakech, de jour comme de nuit, y compris les week-ends et jours fériés pour vos repas, courses urgentes et pharmacies de garde.</p>
               </div>
             </div>
           </div>
@@ -1153,18 +1136,18 @@
       <div class="container">
         <div class="cta-band reveal">
           <div class="cta-band-copy">
-            <span class="eyebrow" data-i18n="cta.eyebrow">Prêt à gagner du temps ?</span>
-            <h2 class="cta-band-title" data-i18n="cta.title">Confiez votre prochaine course à Zaygo.</h2>
-            <p class="section-subtitle" data-i18n="cta.subtitle">
+            <span class="eyebrow">Prêt à gagner du temps ?</span>
+            <h2 class="cta-band-title">Confiez votre prochaine course à Zaygo.</h2>
+            <p class="section-subtitle">
               Un simple message sur WhatsApp suffit — votre coursier part immédiatement, 24h/24 à Marrakech.
             </p>
           </div>
           <div class="cta-band-actions">
-            <a id="cta-whatsapp-btn" href="https://wa.me/212600000000" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--lg">
+            <a id="cta-whatsapp-btn" href="https://wa.me/212600000000?text=Bonjour%20Zaygo%20Marrakech%2C%20je%20souhaite%20passer%20une%20commande%20de%20livraison." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp btn--lg">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                 <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
               </svg>
-              <span data-i18n="hero.whatsappBtn">Commander sur WhatsApp</span>
+              <span>Commander sur WhatsApp</span>
             </a>
           </div>
         </div>
@@ -1180,12 +1163,12 @@
           <a href="#top" class="brand-logo" aria-label="ZAYGO">
             <img src="assets/brand/zaygo-logo-dark.svg?v=2" alt="ZAYGO" class="brand-lockup-img" width="133" height="26" decoding="sync">
           </a>
-          <p class="footer-tagline" data-i18n="footer.tagline">
+          <p class="footer-tagline">
             Livraison express 24h/24 à Marrakech : McDonald’s, KFC, Pizza Hut, courses, pharmacie et fleurs — livrés à domicile, à l’hôtel ou au riad.
           </p>
           <span class="footer-live-pill">
             <span class="footer-live-dot" aria-hidden="true"></span>
-            <span data-i18n="footer.liveBadge">En ligne 24h/24 • Marrakech</span>
+            <span>En ligne 24h/24 • Marrakech</span>
           </span>
           <div class="footer-zones" aria-label="Quartiers desservis">
             <span class="footer-zone-chip">Guéliz</span>
@@ -1197,38 +1180,38 @@
 
         <div class="footer-links-pair">
           <div>
-            <h3 class="footer-heading" data-i18n="footer.colServices">Services</h3>
+            <h3 class="footer-heading">Services</h3>
             <ul class="footer-links">
-              <li><a href="#services" data-i18n="services.mcdonaldsTitle">McDonald’s</a></li>
-              <li><a href="#services" data-i18n="services.kfcTitle">KFC</a></li>
-              <li><a href="#services" data-i18n="services.pizzahutTitle">Pizza Hut</a></li>
-              <li><a href="#services" data-i18n="services.groceriesTitle">Courses</a></li>
-              <li><a href="#services" data-i18n="services.pharmacyTitle">Pharmacie</a></li>
-              <li><a href="#services" data-i18n="services.flowersTitle">Fleurs</a></li>
+              <li><a href="#services">McDonald’s</a></li>
+              <li><a href="#services">KFC</a></li>
+              <li><a href="#services">Pizza Hut</a></li>
+              <li><a href="#services">Courses</a></li>
+              <li><a href="#services">Pharmacie</a></li>
+              <li><a href="#services">Fleurs</a></li>
             </ul>
           </div>
 
           <div>
-            <h3 class="footer-heading" data-i18n="footer.colCompany">Navigation</h3>
+            <h3 class="footer-heading">Navigation</h3>
             <ul class="footer-links">
-              <li><a href="#top" data-i18n="nav.home">Accueil</a></li>
-              <li><a href="#comment-ca-marche" data-i18n="nav.howItWorks">Comment ça marche</a></li>
-              <li><a href="#avis" data-i18n="nav.reviews">Avis</a></li>
-              <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+              <li><a href="#top">Accueil</a></li>
+              <li><a href="#comment-ca-marche">Comment ça marche</a></li>
+              <li><a href="#avis">Avis</a></li>
+              <li><a href="#faq">FAQ</a></li>
             </ul>
           </div>
         </div>
 
         <div class="footer-card">
           <div>
-            <h3 class="footer-heading" data-i18n="footer.cardTitle">Commander 24h/24</h3>
-            <p class="footer-card-desc" data-i18n="footer.cardSubtitle">Un coursier Zaygo répond immédiatement sur WhatsApp.</p>
+            <h3 class="footer-heading">Commander 24h/24</h3>
+            <p class="footer-card-desc">Un coursier Zaygo répond immédiatement sur WhatsApp.</p>
           </div>
-          <a id="footer-whatsapp-link" href="https://wa.me/212600000000" target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp footer-wa-btn">
+          <a id="footer-whatsapp-link" href="https://wa.me/212600000000?text=Bonjour%20Zaygo%20Marrakech%2C%20je%20souhaite%20passer%20une%20commande%20de%20livraison." target="_blank" rel="noopener noreferrer" class="btn btn--whatsapp footer-wa-btn">
             <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
               <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.18-3.47-8.42ZM12.07 21.8h-.01a9.88 9.88 0 0 1-5.04-1.38l-.36-.21-3.73.98.99-3.64-.24-.37a9.87 9.87 0 0 1-1.52-5.26c0-5.46 4.45-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.88-9.9 9.88Zm5.43-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35Z"/>
             </svg>
-            <span data-i18n="footer.waBtn">Écrire sur WhatsApp</span>
+            <span>Écrire sur WhatsApp</span>
           </a>
           <div class="footer-card-meta">
             <div class="footer-card-row">
@@ -1241,23 +1224,23 @@
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
               </svg>
-              <span data-i18n="footer.city">Marrakech • Maroc</span>
+              <span>Marrakech • Maroc</span>
             </div>
             <div class="footer-card-row">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
               </svg>
-              <span data-i18n="footer.hoursShort">24h/24 — 7j/7</span>
+              <span>24h/24 — 7j/7</span>
             </div>
           </div>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span data-i18n="footer.rights">© 2026 Zaygo. Tous droits réservés.</span>
+        <span>© 2026 Zaygo. Tous droits réservés.</span>
         <div class="footer-bottom-right">
-          <span data-i18n="footer.langNote">Disponible en Français &amp; English</span>
-          <a href="#top" class="footer-top-btn" aria-label="Retour en haut" data-i18n-aria="footer.backToTop">
+          <span>Disponible en Français &amp; English</span>
+          <a href="#top" class="footer-top-btn" aria-label="Retour en haut">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="m18 15-6-6-6 6"/>
             </svg>
@@ -1267,7 +1250,6 @@
     </div>
   </footer>
 
-  <script src="js/i18n.js?v=25" defer></script>
-  <script src="js/main.js?v=22" defer></script>
+  <script src="js/main.js?v=23" defer></script>
 </body>
 </html>
